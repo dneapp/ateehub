@@ -1,0 +1,289 @@
+{
+  "message": "သစ်တောပြုန်းတီးမှု၊ ရေအခက်အခဲနှင့် နိုင်ငံရေးဖုံးကွယ်မှုများကို သတိပြုပြီး လူသားမျိုးနွယ်နှင့် သဘာဝတရားကို ရေရှည်တည်တံ့အောင် ထိန်းသိမ်းကြပါစေ။",
+  "bgm": "story/war_finale/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/war_finale/char/narrator.png",
+      "voice": "story/war_finale/voice/narrator.mp3"
+    },
+    {
+      "id": "planner",
+      "name": "စီမံကိန်းတာဝန်ခံ",
+      "color": "#4FC3F7",
+      "side": "left",
+      "image": "https://example.com/war_finale/char/planner.png",
+      "voice": "story/war_finale/voice/planner.mp3",
+      "moods": {
+        "happy": "https://example.com/war_finale/char/planner_happy.png"
+      }
+    },
+    {
+      "id": "politician",
+      "name": "နိုင်ငံရေးသမား",
+      "color": "#EF5350",
+      "side": "right",
+      "image": "https://example.com/war_finale/char/politician.png",
+      "voice": "story/war_finale/voice/politician.mp3"
+    },
+    {
+      "id": "villager",
+      "name": "ဒေသခံ",
+      "color": "#81C784",
+      "side": "right",
+      "image": "https://example.com/war_finale/char/villager.png",
+      "voice": "story/war_finale/voice/villager.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_war_finale",
+      "title": "လူဦးရေ၊ ရေနှင့် မြေယာ",
+      "image": "https://example.com/war_finale/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "war_finale_start",
+      "type": "chapter_title",
+      "subtitle": "ဇာတ်သိမ်းပိုင်း - ဘေးဒုက္ခနှင့် မျှော်လင့်ချက်",
+      "next_scene": "war_finale_s01"
+    },
+    {
+      "id": "war_finale_s01",
+      "image": "story/war_finale/bg/dry_river.jpg",
+      "video_file": "story/war_finale/vid/s01.mp4",
+      "sound": "story/war_finale/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကမ္ဘာ့လူဦးရေ တိုးပွားမှုက ၃၀-၄၀ ရာခိုင်နှုန်းအထိ တိုးလာပြီး ၅ ဘီလျံကနေ ၇ ဘီလျံ ရှိမယ်တဲ့။"
+        },
+        {
+          "who": "villager",
+          "text": "ဒေသတစ်ဝက်မှာ ရေကို နှစ်ဆ ပိုလိုအပ်လာရင် သောက်သုံးရေနဲ့ အစားအစာ ဘယ်လိုလုပ်မလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကုလသမဂ္ဂအရ မြေယာဆုံးရှုံးမှုက တစ်နှစ် ဟက်တာသန်း ၂၀ နှုန်းနဲ့ သုညအဆင့် လျော့ကျနေတယ်။"
+        }
+      ],
+      "next_scene": "war_finale_s02"
+    },
+    {
+      "id": "war_finale_s02",
+      "image": "story/war_finale/bg/dry_river.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "တစ်နှစ်မှာ သစ်ပင် ၁,၀၀၀ နဲ့ တိရစ္ဆာန် ၁,၀၀၀ မျိုးပြုန်းနေပြီး ထပ်တိုးလာဦးမယ်။"
+        },
+        {
+          "who": "planner",
+          "text": "မြစ်ရေတွေ ခန်းခြောက်နေပုံအရ နောက်ဆယ်စုနှစ်အနည်းငယ်မှာ အိန္ဒိယလည်း အာဖရိကလို ကြုံရမယ်။",
+          "mood": "happy"
+        }
+      ],
+      "next_scene": "war_finale_s03"
+    },
+    {
+      "id": "war_finale_s03",
+      "image": "story/war_finale/bg/flood_delta.jpg",
+      "lines": [
+        {
+          "who": "villager",
+          "text": "နီပေါကနေ ဘင်္ဂလားဒေ့ရှ်ကို စီးတဲ့မြစ်တွေ ရေကြီးပြီး ကျေးရွာထောင်ချီ ပျောက်ကုန်ပြီ။"
+        },
+        {
+          "who": "narrator",
+          "text": "သစ်တောတွေရှိရင် ရေစီးနှေးပေမဲ့ အခုတော့ ရေကန်လာပြီး ရေလွှမ်းမိုးမှုတွေ ဖြစ်နေတယ်။"
+        }
+      ],
+      "next_scene": "war_finale_s04"
+    },
+    {
+      "id": "war_finale_s04",
+      "image": "story/war_finale/bg/press_pile.jpg",
+      "video_file": "story/war_finale/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "politician",
+          "text": "သတင်းစာနဲ့ မဂ္ဂဇင်းတွေ အများကြီး ထုတ်နေတာပဲ၊ အချက်အလက်တွေတော့ ဖုံးထားရမှာပေါ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "နှစ်ပေါင်း ၁၅၀-၂၀၀ ကြာ ကြီးပြင်းလာတဲ့ သစ်ပင်တွေကို ခုတ်လှဲပြီးမှ သတင်းစာ ရတာနော်။"
+        }
+      ],
+      "hint": "မြေယာဆုံးရှုံးမှုနှုန်းက တစ်နှစ် ဘယ်လောက်လဲ။",
+      "next_scene": "war_finale_q1"
+    },
+    {
+      "id": "war_finale_q1",
+      "type": "quiz",
+      "question": "ကမ္ဘာလုံးဆိုင်ရာ မြေယာဆုံးရှုံးမှုက တစ်နှစ် ဘယ်လောက်လဲ။",
+      "options": [
+        "ဟက်တာသန်း ၂၀",
+        "ဟက်တာသန်း ၅",
+        "ဟက်တာသန်း ၅၀",
+        "ဟက်တာသန်း ၁၀"
+      ],
+      "answer": 0,
+      "hint": "ကုလသမဂ္ဂ သတင်းအချက်အလက်ထဲက နှစ်စဉ်နှုန်းပါ။",
+      "reward_jigsaw": "p_war_finale:1",
+      "next_scene": "war_finale_s05"
+    },
+    {
+      "id": "war_finale_s05",
+      "image": "story/war_finale/bg/flood_delta.jpg",
+      "lines": [
+        {
+          "who": "planner",
+          "text": "လယ်ယာမြေ ဖြစ်ထွန်းမှု ဆုတ်ယုတ်လာပြီး သောက်သုံးရေ ရရှိမှုလည်း နည်းလာနေတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိန္ဒိယနဲ့ နီပေါ နိုင်ငံရေးသမားတွေက သစ်တောခုတ်တာကို ရပ်ဆိုင်းလိုဟန် မရှိကြဘူး။"
+        }
+      ],
+      "summary": "သတင်းစာထုတ်ဖို့ သစ်ပင်တွေ ဘယ်နှနှစ်လောက် ကြာအောင် ကြီးပြင်းလာရလဲ။",
+      "choices": [
+        {
+          "text": "နှစ်ပေါင်း ၁၅၀-၂၀၀ 🌲",
+          "next_scene": "war_finale_s06"
+        },
+        {
+          "text": "နှစ်ပေါင်း ၅-၁၀ 🌱",
+          "next_scene": "war_finale_s05a",
+          "note": "၅-၁၀ နှစ်တည်းနဲ့တော့ မရဘူး၊ နှစ်ပေါင်း ၁၅၀-၂၀၀ ကြာ ကြီးပြင်းရတာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "war_finale_s05a",
+      "image": "story/war_finale/bg/flood_delta.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ နှစ်ပေါင်း ၁၅၀-၂၀၀ ကြာတဲ့ သစ်ပင်ကို ခုတ်ပြီးမှ သတင်းစာရတာ နှမြောစရာပဲ။"
+        }
+      ],
+      "next_scene": "war_finale_s06"
+    },
+    {
+      "id": "war_finale_s06",
+      "image": "story/war_finale/bg/forest_wild.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "တစ်နှစ်မှာ သစ်ပင်အမျိုးပေါင်း တစ်ထောင်နဲ့ တိရစ္ဆာန်အမျိုးပေါင်း တစ်ထောင် မျိုးပြုန်းနေတယ်။"
+        },
+        {
+          "who": "villager",
+          "text": "ဒီနှုန်းက ထပ်တိုးလာဦးမယ်ဆိုတော့ သဘာဝတရားအတွက် စိုးရိမ်စရာပဲ။"
+        }
+      ],
+      "next_scene": "war_finale_q2"
+    },
+    {
+      "id": "war_finale_q2",
+      "type": "quiz",
+      "question": "တစ်နှစ်မှာ သစ်ပင်နဲ့ တိရစ္ဆာန် ဘယ်နှမျိုးစီ မျိုးပြုန်းနေလဲ။",
+      "options": [
+        "မျိုးပေါင်း ၅၀၀",
+        "မျိုးပေါင်း ၁,၀၀၀",
+        "မျိုးပေါင်း ၂,၀၀၀",
+        "မျိုးပေါင်း ၁၀၀"
+      ],
+      "answer": 1,
+      "hint": "သစ်ပင်တစ်ထောင်နဲ့ တိရစ္ဆာန်တစ်ထောင်ဆိုတဲ့ အရေအတွက်ပါ။",
+      "reward_jigsaw": "p_war_finale:2",
+      "next_scene": "war_finale_s07"
+    },
+    {
+      "id": "war_finale_s07",
+      "image": "story/war_finale/bg/dry_river.jpg",
+      "video_file": "story/war_finale/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူဦးရေ တိုးပွားမှုက ၃၀-၄၀ ရာခိုင်နှုန်းအထိ ရှိလာနိုင်တယ်လို့ ခန့်မှန်းရတယ်။"
+        },
+        {
+          "who": "planner",
+          "text": "အရေအတွက်အားဖြင့် ၅ ဘီလျံကနေ ၇ ဘီလျံအထိ ရှိလာနိုင်ပါတယ်။"
+        }
+      ],
+      "next_scene": "war_finale_q3"
+    },
+    {
+      "id": "war_finale_q3",
+      "type": "quiz",
+      "question": "လူဦးရေ တိုးပွားမှုနှုန်းက ဘယ်နှရာခိုင်နှုန်းအထိ တိုးလာနိုင်လဲ။",
+      "options": [
+        "၃၀-၄၀ ရာခိုင်နှုန်း",
+        "၁၀-၁၅ ရာခိုင်နှုန်း",
+        "၅-၁၀ ရာခိုင်နှုန်း",
+        "၆၀-၇၀ ရာခိုင်နှုန်း"
+      ],
+      "answer": 0,
+      "hint": "သုံးဆယ်မှ လေးဆယ်ရာခိုင်နှုန်းအထိ ခန့်မှန်းထားတဲ့ နှုန်းပါ။",
+      "reward_jigsaw": "p_war_finale:3",
+      "next_scene": "war_finale_s08"
+    },
+    {
+      "id": "war_finale_s08",
+      "image": "story/war_finale/bg/press_pile.jpg",
+      "lines": [
+        {
+          "who": "politician",
+          "text": "အချက်အလက်အမှန်တွေကို တတ်နိုင်သမျှ ဖုံးထားကြတာပဲလေ။"
+        },
+        {
+          "who": "narrator",
+          "text": "အချက်အလက်တွေ ဖုံးထားရုံနဲ့ ပြဿနာတွေက ပြီးဆုံးသွားပါ့မလား။"
+        }
+      ],
+      "next_scene": "war_finale_q4"
+    },
+    {
+      "id": "war_finale_q4",
+      "type": "quiz",
+      "question": "နိုင်ငံရေးသမားတွေက ဘာတွေကို ဖုံးထားကြတာ များလဲ။",
+      "options": [
+        "အချက်အလက်အမှန်တွေ",
+        "သတင်းစာစောင်ရေတွေ",
+        "မြစ်ရေစီးဆင်းမှုတွေ",
+        "စိုက်ပျိုးမြေတွေ"
+      ],
+      "answer": 0,
+      "hint": "ပြဿနာတွေကို ဖုံးဖိဖို့ ဝှက်ထားတတ်တဲ့ အရာပါ။",
+      "reward_jigsaw": "p_war_finale:4",
+      "next_scene": "war_finale_s09"
+    },
+    {
+      "id": "war_finale_s09",
+      "image": "story/war_finale/bg/forest_wild.jpg",
+      "sound": "story/war_finale/audio/s09.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အချက်အလက်တွေ ဖုံးထားရုံနဲ့ ပြဿနာ မပြီးသွားဘူး၊ ကိုယ်ပိုင်အသိနဲ့ စဉ်းစားကြရအောင်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဇာတ်သိမ်းပိုင်းလေး ဒီမှာပဲ ပြီးဆုံးသွားပါပြီ။"
+        }
+      ],
+      "next_scene": "war_finale_end"
+    },
+    {
+      "id": "war_finale_end",
+      "type": "chapter_end",
+      "subtitle": "ဇာတ်သိမ်းပိုင်း ပြီးပါပြီ"
+    }
+  ]
+}
