@@ -6,7 +6,7 @@
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/ego_slate/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=102T0W0UlOii9KzhaAm2M42yMnhiOwalB&export=download",
       "voice": "story/ego_slate/voice/narrator.mp3"
     },
     {
@@ -25,7 +25,7 @@
       "name": "ကလေးငယ်",
       "color": "#4FC3F7",
       "side": "right",
-      "image": "https://example.com/ego_slate/char/child.png",
+      "image": "https://drive.usercontent.google.com/download?id=1lvmmehF0tKr6ig0f2hTT4P_CDbYCRHl1&export=download",
       "voice": "story/ego_slate/voice/child.mp3"
     },
     {
