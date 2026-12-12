@@ -14,10 +14,10 @@
       "name": "ဗင်းဆန့်",
       "color": "#FFB74D",
       "side": "right",
-      "image": "https://example.com/japonisme_muse/char/vangogh.png",
+      "image": "https://drive.usercontent.google.com/download?id=1T0hDgWKWCmYMebEwb8S-eeQkUJMxw8gT&export=download",
       "voice": "story/japonisme_muse/voice/vangogh.mp3",
       "moods": {
-        "happy": "https://example.com/japonisme_muse/char/vangogh_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1QB7_PzqRpr-QStPbQGwN-RUQwIjBFytP&export=download"
       }
     },
     {
@@ -25,7 +25,7 @@
       "name": "ဟိုကူဆိုး",
       "color": "#4FC3F7",
       "side": "left",
-      "image": "https://example.com/japonisme_muse/char/hokusai.png",
+      "image": "https://drive.usercontent.google.com/download?id=1pZAAZq7JGmZiKhGc7wIasvjFD5WK_JY0&export=download",
       "voice": "story/japonisme_muse/voice/hokusai.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "name": "ဟီရိုရှီဂျေ",
       "color": "#81C784",
       "side": "left",
-      "image": "https://example.com/japonisme_muse/char/hiroshige.png",
+      "image": "https://drive.usercontent.google.com/download?id=1hU6PykNT0XTZIJQ5i5igoOr5YBWBR4b1&export=download",
       "voice": "story/japonisme_muse/voice/hiroshige.mp3"
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "p_japonisme_muse",
       "title": "ဂျပန်လွှမ်းမိုးမှုနှင့် မူရင်း",
-      "image": "https://example.com/japonisme_muse/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1p126yO5Ea33vxRKyPeiwNylIBLvBRgVb&export=download",
       "grid": 2
     }
   ],
@@ -54,7 +54,7 @@
     },
     {
       "id": "japonisme_muse_s01",
-      "image": "story/japonisme_muse/bg/antwerp.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1w0H4sKsLx7TPqDnDIx8bC65YmXVavxNt&export=download",
       "video_file": "story/japonisme_muse/vid/s01.mp4",
       "sound": "story/japonisme_muse/audio/s01.mp3",
       "lines": [
@@ -76,7 +76,7 @@
     },
     {
       "id": "japonisme_muse_s02",
-      "image": "story/japonisme_muse/bg/paris.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1c28Mj4A9rZoIIDFs36ulfpi7KWO9BfS5&export=download",
       "lines": [
         {
           "who": "hiroshige",
@@ -96,7 +96,7 @@
     },
     {
       "id": "japonisme_muse_s03",
-      "image": "story/japonisme_muse/bg/paris.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1yxKxzyCd4aUWrMcTIuAKI5szcck7m6eX&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -127,7 +127,7 @@
     },
     {
       "id": "japonisme_muse_s04",
-      "image": "story/japonisme_muse/bg/arles.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1sGpOyMz8neb2-WoHHjngraTVH_FczfXd&export=download",
       "video_file": "story/japonisme_muse/vid/s04.mp4",
       "lines": [
         {
@@ -159,7 +159,7 @@
     },
     {
       "id": "japonisme_muse_s04a",
-      "image": "story/japonisme_muse/bg/arles.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1zXz3JWQijPWrmutfWZjcgu9l56qEAJjj&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -170,7 +170,7 @@
     },
     {
       "id": "japonisme_muse_s05",
-      "image": "story/japonisme_muse/bg/gallery.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1-19WfulVRuv_MrJgjfxs6AehhB75Roug&export=download",
       "lines": [
         {
           "who": "hiroshige",
@@ -200,7 +200,7 @@
     },
     {
       "id": "japonisme_muse_s06",
-      "image": "story/japonisme_muse/bg/gallery.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1zXz3JWQijPWrmutfWZjcgu9l56qEAJjj&export=download",
       "lines": [
         {
           "who": "hokusai",
@@ -230,7 +230,7 @@
     },
     {
       "id": "japonisme_muse_s07",
-      "image": "story/japonisme_muse/bg/garden.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1-19WfulVRuv_MrJgjfxs6AehhB75Roug&export=download",
       "video_file": "story/japonisme_muse/vid/s07.mp4",
       "lines": [
         {
@@ -262,7 +262,7 @@
     },
     {
       "id": "japonisme_muse_s08",
-      "image": "story/japonisme_muse/bg/garden.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1-19WfulVRuv_MrJgjfxs6AehhB75Roug&export=download",
       "sound": "story/japonisme_muse/audio/s08.mp3",
       "lines": [
         {
