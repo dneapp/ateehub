@@ -1,0 +1,290 @@
+{
+  "message": "အသေးအမွှားပြဿနာများနောက်ကွယ်မှ လက်နက်ဈေးကွက်နှင့် နိုင်ငံရေးအကျိုးစီးပွားကို ပိုင်းခြားသိမြင်ပြီး အချင်းချင်း သတ်ဖြတ်မှုများကို ရှောင်ရှားနိုင်ကြပါစေ။",
+  "bgm": "story/war_part2/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/war_part2/char/narrator.png",
+      "voice": "story/war_part2/voice/narrator.mp3"
+    },
+    {
+      "id": "politician",
+      "name": "နိုင်ငံရေးသမား",
+      "color": "#EF5350",
+      "side": "left",
+      "image": "https://example.com/war_part2/char/politician.png",
+      "voice": "story/war_part2/voice/politician.mp3",
+      "moods": {
+        "happy": "https://example.com/war_part2/char/politician_happy.png"
+      }
+    },
+    {
+      "id": "citizen",
+      "name": "ပြည်သူ",
+      "color": "#64B5F6",
+      "side": "right",
+      "image": "https://example.com/war_part2/char/citizen.png",
+      "voice": "story/war_part2/voice/citizen.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_war_part2",
+      "title": "လက်နက်ဈေးကွက်နှင့် နယ်နိမိတ်",
+      "image": "https://example.com/war_part2/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "war_part2_start",
+      "type": "chapter_title",
+      "subtitle": "အပိုင်း (၂) - လက်နက်နှင့် ပြဿနာ",
+      "next_scene": "war_part2_s01"
+    },
+    {
+      "id": "war_part2_s01",
+      "image": "story/war_part2/bg/volcano.jpg",
+      "video_file": "story/war_part2/vid/s01.mp4",
+      "sound": "story/war_part2/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၄၅ ခုနှစ်ကတည်းက ဖြစ်ပျက်နေတာတွေကို လူတွေမသိအောင် ဖုံးကွယ်ထားခဲ့ကြတယ်။"
+        },
+        {
+          "who": "citizen",
+          "text": "ကျွန်တော်တို့က အချိန်မရွေး ပေါက်ကွဲနိုင်တဲ့ မီးတောင်ကြီးပေါ် ထိုင်နေမိတာလား။"
+        },
+        {
+          "who": "narrator",
+          "text": "အသေးအမွှားပြဿနာတွေထဲ တဝဲလည်လည်ဖြစ်အောင် လမ်းလွှဲထားတာကိုး။"
+        }
+      ],
+      "next_scene": "war_part2_s02"
+    },
+    {
+      "id": "war_part2_s02",
+      "image": "story/war_part2/bg/volcano.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၄၅ နောက်ပိုင်း ဖွံ့ဖြိုးဆဲနိုင်ငံ ၆၆ နိုင်ငံမှာ စစ်ပွဲပေါင်း ၁၀၅ ပွဲ ဖြစ်ခဲ့တယ်။"
+        },
+        {
+          "who": "citizen",
+          "text": "ဘာဖြစ်လို့ ဖွံ့ဖြိုးဆဲနိုင်ငံကိုမှ ရွေးဖြစ်ရတာလဲ။"
+        }
+      ],
+      "next_scene": "war_part2_s03"
+    },
+    {
+      "id": "war_part2_s03",
+      "image": "story/war_part2/bg/arms_depot.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အမေရိကန်နဲ့ ဆိုဗီယက်တို့က လက်နက်အဟောင်းတွေ ရောင်းဖို့ ဈေးကွက်ရှာနေကြတယ်။"
+        },
+        {
+          "who": "politician",
+          "text": "အမေရိကန်က ပါကစ္စတန်ကို၊ ဆိုဗီယက်က အိန္ဒိယကို လက်နက်တွေ ပေးနေတာ အရောင်းအဝယ်ကောင်းပဲ။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "စစ်မဖြစ်ဘဲ ငြိမ်သက်နေရင် ဘယ်သူ့ကို သွားရောင်းရမှာလဲတဲ့လေ။"
+        }
+      ],
+      "next_scene": "war_part2_s04"
+    },
+    {
+      "id": "war_part2_s04",
+      "image": "story/war_part2/bg/arms_depot.jpg",
+      "video_file": "story/war_part2/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "citizen",
+          "text": "လူတွေ ငတ်မွတ်နေတာတောင် အသုံးစရိတ်ရဲ့ ၇၅ ရာခိုင်နှုန်းကို စစ်ပွဲထဲ သုံးနေကြတာလား။"
+        },
+        {
+          "who": "narrator",
+          "text": "စစ်ပွဲတစ်ပွဲ ပျမ်းမျှ သုံးနှစ်ခွဲကြာပြီး ဒေသန္တရစစ်တွေကြောင့် လူ ၁၆ သန်း သေဆုံးခဲ့ရတယ်။"
+        }
+      ],
+      "hint": "စစ်ပွဲဖြစ်ခဲ့တဲ့ နိုင်ငံအရေအတွက်ကို မှတ်မိလား။",
+      "next_scene": "war_part2_q1"
+    },
+    {
+      "id": "war_part2_q1",
+      "type": "quiz",
+      "question": "၁၉၄၅ နောက်ပိုင်း ဖွံ့ဖြိုးဆဲနိုင်ငံ ဘယ်နှနိုင်ငံမှာ စစ်ဖြစ်ခဲ့လဲ။",
+      "options": [
+        "၆၆ နိုင်ငံ",
+        "၅၄ နိုင်ငံ",
+        "၇၈ နိုင်ငံ",
+        "၄၂ နိုင်ငံ"
+      ],
+      "answer": 0,
+      "hint": "စစ်ပွဲ ၁၀၅ ပွဲ ဖြစ်ပွားခဲ့တဲ့ နိုင်ငံအရေအတွက်ပါ။",
+      "reward_jigsaw": "p_war_part2:1",
+      "next_scene": "war_part2_s05"
+    },
+    {
+      "id": "war_part2_s05",
+      "image": "story/war_part2/bg/border_town.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဘီ(လ်)ဂရမ်ခရိုင်က မဟာသျှတြမှာလား ခါနာတာခမှာလားဆိုပြီး အနှစ် ၃၀ သတ်ပုတ်နေကြတယ်။"
+        },
+        {
+          "who": "citizen",
+          "text": "ဘာသာစကား နှစ်မျိုးလုံး ပြောတတ်ရဲ့သားနဲ့ ဘာလို့ မဆုံးဖြတ်ကြတာလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ပြဿနာရှိမှ နိုင်ငံရေးသမားတွေက အသုံးဝင်သူတွေ ဖြစ်မှာကိုး။"
+        }
+      ],
+      "summary": "ဘီ(လ်)ဂရမ်ခရိုင်ကိစ္စကို ဘယ်လို ဖြေရှင်းရင် သတ်ဖြတ်စရာ မလိုလဲ။",
+      "choices": [
+        {
+          "text": "လူထုဆန္ဒခံယူပွဲနဲ့ မဲခွဲမယ် 🗳️",
+          "next_scene": "war_part2_s06"
+        },
+        {
+          "text": "အနှစ် ၃၀ ထပ်ရန်ဖြစ်မယ် ⚔️",
+          "next_scene": "war_part2_s05a",
+          "note": "အနှစ် ၃၀ ထပ်ရန်ဖြစ်ရင် အဖြေထွက်မှာ မဟုတ်ဘူး၊ မဲခွဲဆုံးဖြတ်တာ အကောင်းဆုံးပဲ။"
+        }
+      ]
+    },
+    {
+      "id": "war_part2_s05a",
+      "image": "story/war_part2/bg/border_town.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ ပြဿနာဆက်ဖြစ်နေရင် အကျိုးရှိတာ ဘယ်သူလဲ စဉ်းစားကြည့်ဦးနော်။"
+        }
+      ],
+      "next_scene": "war_part2_s06"
+    },
+    {
+      "id": "war_part2_s06",
+      "image": "story/war_part2/bg/budget_room.jpg",
+      "lines": [
+        {
+          "who": "politician",
+          "text": "လက်နက်အဟောင်းတွေ ဝယ်ဖို့ ဆင်းရဲတဲ့နိုင်ငံက ခေါင်းဆောင်တွေ အဆင်သင့်ပဲ။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "လူတွေ ငတ်မွတ်နေပေမဲ့ အသုံးစရိတ် ၇၅ ရာခိုင်နှုန်းကို စစ်ထဲထည့်နေကြတယ်။"
+        }
+      ],
+      "next_scene": "war_part2_q2"
+    },
+    {
+      "id": "war_part2_q2",
+      "type": "quiz",
+      "question": "အသုံးစရိတ်ရဲ့ ဘယ်နှရာခိုင်နှုန်းကို စစ်ပွဲထဲ သုံးနေကြလဲ။",
+      "options": [
+        "၅၀ ရာခိုင်နှုန်း",
+        "၇၅ ရာခိုင်နှုန်း",
+        "၂၅ ရာခိုင်နှုန်း",
+        "၉၀ ရာခိုင်နှုန်း"
+      ],
+      "answer": 1,
+      "hint": "လူတွေ ငတ်မွတ်နေချိန်မှာတောင် သုံးနေတဲ့ ရာခိုင်နှုန်းပါ။",
+      "reward_jigsaw": "p_war_part2:2",
+      "next_scene": "war_part2_s07"
+    },
+    {
+      "id": "war_part2_s07",
+      "image": "story/war_part2/bg/volcano.jpg",
+      "video_file": "story/war_part2/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "စစ်ပွဲတစ်ပွဲဟာ ပျမ်းမျှ သုံးနှစ်ခွဲလောက် ကြာတတ်တယ်တဲ့။"
+        },
+        {
+          "who": "citizen",
+          "text": "ဒီဒေသန္တရစစ်တွေကြောင့် လူ ၁၆ သန်း သေဆုံးခဲ့ရတာကို ငြိမ်းချမ်းရေးလို့ ခေါ်နိုင်ပါ့မလား။"
+        }
+      ],
+      "next_scene": "war_part2_q3"
+    },
+    {
+      "id": "war_part2_q3",
+      "type": "quiz",
+      "question": "ဒေသန္တရစစ်ပွဲတွေကြောင့် ဘယ်နှသန်း သေဆုံးခဲ့ရလဲ။",
+      "options": [
+        "၁၆ သန်း",
+        "၁၀ သန်း",
+        "၂၅ သန်း",
+        "၈ သန်း"
+      ],
+      "answer": 0,
+      "hint": "စစ်ကြီးပြီးနောက် ငြိမ်းချမ်းရေးကာလမှာ သေဆုံးခဲ့သူ အရေအတွက်ပါ။",
+      "reward_jigsaw": "p_war_part2:3",
+      "next_scene": "war_part2_s08"
+    },
+    {
+      "id": "war_part2_s08",
+      "image": "story/war_part2/bg/border_town.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဘီ(လ်)ဂရမ်ခရိုင်အတွက် အချင်းချင်း သတ်ပုတ်နေတာ ဘယ်နှနှစ် ကြာပြီလဲ။"
+        },
+        {
+          "who": "politician",
+          "text": "ပြဿနာတွေ ဆက်ရှိနေမှ ငါတို့အတွက် အရေးပါတဲ့ အခန်းကဏ္ဍ ရှိမှာပေါ့။"
+        }
+      ],
+      "next_scene": "war_part2_q4"
+    },
+    {
+      "id": "war_part2_q4",
+      "type": "quiz",
+      "question": "ဘီ(လ်)ဂရမ်ခရိုင်အတွက် အချင်းချင်း သတ်ပုတ်တာ ဘယ်နှနှစ်ကြာပြီလဲ။",
+      "options": [
+        "အနှစ် ၂၀",
+        "အနှစ် ၃၀",
+        "အနှစ် ၁၅",
+        "အနှစ် ၄၀"
+      ],
+      "answer": 1,
+      "hint": "သုံးဆယ်နှစ်ခန့် ကြာမြင့်နေတဲ့ အချိန်ကာလပါ။",
+      "reward_jigsaw": "p_war_part2:4",
+      "next_scene": "war_part2_s09"
+    },
+    {
+      "id": "war_part2_s09",
+      "image": "story/war_part2/bg/budget_room.jpg",
+      "sound": "story/war_part2/audio/s09.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူတွေကို လမ်းလွှဲထားတဲ့ ပြဿနာတွေနောက်ကွယ်က အမှန်တရားကို မျက်ခြည်မပြတ်စေနဲ့နော်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အပိုင်း (၂) ဇာတ်လမ်းလေး ဒီမှာပဲ ပြီးဆုံးသွားပါပြီ။"
+        }
+      ],
+      "next_scene": "war_part2_end"
+    },
+    {
+      "id": "war_part2_end",
+      "type": "chapter_end",
+      "subtitle": "အပိုင်း (၂) ပြီးပါပြီ"
+    }
+  ]
+}
