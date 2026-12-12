@@ -74,6 +74,9 @@ SHAPE EXAMPLE (structure only, never copy its text or its id "xx")
   ]
 }
 
+SERIES / EXISTING CHARACTERS
+If I paste a block headed "EXISTING CHARACTERS:" above the story (the "characters" array of an earlier part), this is a later part of a series. Then: copy those characters into the JSON EXACTLY as pasted (same id, name, color, side, image, moods, voice, no changes, keep their image links word for word), use them for the same people in this story, and write NO art prompt and NO mood prompt for them. They do not count in the picture budget. Only a character who is really new in this part is created normally (new id, new links, one art prompt). The puzzle, the cover and the backgrounds are still made fresh for this part; if I also paste "EXISTING BACKGROUNDS:" (list of paths), reuse those paths for the same places and make no prompt for them. With no such block, treat the story as a single story.
+
 ART PROMPTS (AI image generator) - STRICT PICTURE BUDGET
 TOTAL BUDGET: at most 15 pictures in all, fewer is better (target: 4 characters + 4 moods + 1 puzzle + 1 cover + 5 backgrounds = 15). Write prompts ONLY for these, in this priority order:
  (1) characters: one standing picture for EACH character except the narrator (no art prompt for the narrator, ever), at most 4;
@@ -118,4 +121,9 @@ Rules:
 6. If you cannot generate images at all, say so in one line and stop.
 ("next" always means the next picture. "ဆက်" is only for continuing a long text reply.)
 
-=========== ဇာတ်လမ်း ပို့ဖို့ user ကိုတောင်းပါ ===========
+=========== ဇာတ်လမ်း (ဒီအောက်မှာ paste၊ id / ပုံ style ပေးချင်ရင် ထိပ်ဆုံးမှာ ရေး) ===========
+
+EXISTING CHARACTERS:
+(အပိုင်း ၁ ရဲ့ JSON ထဲက "characters": [ ... ] ကို ဒီအတိုင်း ကူးထည့်)
+
+EXISTING BACKGROUNDS:
