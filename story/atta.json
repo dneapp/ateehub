@@ -1,0 +1,312 @@
+{
+  "message": "အကြီးအကဲဖြစ်ဖို့ ဖိအားတွေထက် မွေးကတည်းက သန့်စင်တဲ့ ကိုယ့်သင်ပုန်းပေါ်မှာ ရိုးစင်းမှုကို ပြန်လည်ရှာဖွေကြပါစို့။",
+  "bgm": "story/ego_slate/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/ego_slate/char/narrator.png",
+      "voice": "story/ego_slate/voice/narrator.mp3"
+    },
+    {
+      "id": "parent",
+      "name": "မိဘ",
+      "color": "#FFB74D",
+      "side": "left",
+      "image": "https://example.com/ego_slate/char/parent.png",
+      "voice": "story/ego_slate/voice/parent.mp3",
+      "moods": {
+        "happy": "https://example.com/ego_slate/char/parent_happy.png"
+      }
+    },
+    {
+      "id": "child",
+      "name": "ကလေးငယ်",
+      "color": "#4FC3F7",
+      "side": "right",
+      "image": "https://example.com/ego_slate/char/child.png",
+      "voice": "story/ego_slate/voice/child.mp3"
+    },
+    {
+      "id": "teacher",
+      "name": "ဆရာ",
+      "color": "#81C784",
+      "side": "left",
+      "image": "https://example.com/ego_slate/char/teacher.png",
+      "voice": "story/ego_slate/voice/teacher.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_ego_slate",
+      "title": "သင်ပုန်းနှင့် မျှော်လင့်ချက်",
+      "image": "https://example.com/ego_slate/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "ego_slate_start",
+      "type": "chapter_title",
+      "subtitle": "အတ္တနှင့် သင်ပုန်းဖြူ",
+      "next_scene": "ego_slate_s01"
+    },
+    {
+      "id": "ego_slate_s01",
+      "image": "story/ego_slate/bg/classroom.jpg",
+      "video_file": "story/ego_slate/vid/s01.mp4",
+      "sound": "story/ego_slate/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "စိတ်ပညာနဲ့ ပညာရေးက အတ္တစိတ်နဲ့ လောဘလမ်းကြောင်းကို အားကောင်းအောင် တွန်းပို့နေသလား။"
+        },
+        {
+          "who": "parent",
+          "text": "သားက အလက်ဇန္ဒားဘုရင်ကြီးလို၊ သမီးက အီဂျစ်အချစ်နတ်သမီး ဝင်စားသလို ထင်တာပဲ။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "မိဘတွေ မျှော်လင့်ချက်ထားပြီဆိုကတည်းက စွမ်းဆောင်ဖို့ ခက်နေပြီနော်။"
+        }
+      ],
+      "next_scene": "ego_slate_s02"
+    },
+    {
+      "id": "ego_slate_s02",
+      "image": "story/ego_slate/bg/home.jpg",
+      "lines": [
+        {
+          "who": "child",
+          "text": "ကိုယ်ပိုင်စွမ်းရည် သက်သေမပြနိုင်ရင် ကျွန်တော့်အတွက် နေရာမရှိတော့ဘူးလား။"
+        },
+        {
+          "who": "narrator",
+          "text": "ရိုးသားတဲ့လူကို ဦးနှောက်နည်းတဲ့ လူနုံလူအလို့ သတ်မှတ်ကြသတဲ့။"
+        },
+        {
+          "who": "parent",
+          "text": "စပြီဆိုကတည်းက ချုပ်ကိုင်ထားရတာပဲ၊ ရိုးစင်းမှုဆိုတာ ရည်မှန်းချက် မဖြစ်သေးဘူး။"
+        }
+      ],
+      "next_scene": "ego_slate_s03"
+    },
+    {
+      "id": "ego_slate_s03",
+      "image": "story/ego_slate/bg/slate_room.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကလေးသူငယ်တိုင်းဟာ မွေးကတည်းက ရှင်းသန့်တဲ့ သင်ပုန်းတစ်ချပ်လို သန့်စင်တယ်။"
+        },
+        {
+          "who": "child",
+          "text": "ကျွန်တော်ကတော့ ရိုးစင်းတဲ့ လူတစ်ယောက်ပဲ ဖြစ်ချင်တာပါ။"
+        },
+        {
+          "who": "narrator",
+          "text": "မိဘတွေက အဲဒီသင်ပုန်းပေါ်မှာ ဘယ်လိုလူဖြစ်ရမယ်ဆိုပြီး စာလုံးတွေ ရေးချလိုက်ကြတယ်။"
+        }
+      ],
+      "next_scene": "ego_slate_s04"
+    },
+    {
+      "id": "ego_slate_s04",
+      "image": "story/ego_slate/bg/hall.jpg",
+      "video_file": "story/ego_slate/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "teacher",
+          "text": "မင်း မုချ အကြီးအကဲ ဖြစ်ရမယ်၊ မဟုတ်ရင် လူ့ဘဝ နှမြောစရာပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဆရာတွေ၊ ခေါင်းဆောင်တွေက ဦးတည်ချက် ပြောင်းနေပေမဲ့ လက်တွေ့ကျတော့ ပြောင်းပြန်ပါပဲ။"
+        }
+      ],
+      "hint": "မိဘတွေက သမီးကို ဘယ်လိုတင်စားခဲ့လဲ။",
+      "next_scene": "ego_slate_q1"
+    },
+    {
+      "id": "ego_slate_q1",
+      "type": "quiz",
+      "question": "မိဘတွေက သမီးကို ဘယ်လိုဝင်စားတယ်လို့ ထင်ကြလဲ။",
+      "options": [
+        "အီဂျစ်အချစ်နတ်သမီး",
+        "စစ်သူကြီးမယ်တော်",
+        "သိပ္ပံပညာရှင်",
+        "အဆိုတော်မင်းသမီး"
+      ],
+      "answer": 0,
+      "hint": "ရှေးဟောင်းအီဂျစ်နဲ့ ဆက်စပ်တဲ့ နတ်သမီးတစ်ပါးပါ။",
+      "reward_jigsaw": "p_ego_slate:1",
+      "next_scene": "ego_slate_s05"
+    },
+    {
+      "id": "ego_slate_s05",
+      "image": "story/ego_slate/bg/classroom.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဆုပေးဒဏ်ပေး ပညာရေးက လောဘရဲ့ လုပ်ထုံးလုပ်နည်းတွေကို ချမှတ်ပေးလိုက်တယ်။"
+        },
+        {
+          "who": "teacher",
+          "text": "အောင်မြင်မှုဆိုတာ ကြီးကျယ်တဲ့ ရာထူးနေရာတွေမှာပဲ ရှိတယ်လို့ ယူဆကြတယ်။"
+        }
+      ],
+      "next_scene": "ego_slate_s06"
+    },
+    {
+      "id": "ego_slate_s06",
+      "image": "story/ego_slate/bg/home.jpg",
+      "lines": [
+        {
+          "who": "child",
+          "text": "ကျွန်တော့်ရဲ့ သင်ပုန်းဖြူပေါ်မှာ ကိုယ်ပိုင်ရည်မှန်းချက် မထားနိုင်သေးဘူးလား။"
+        },
+        {
+          "who": "narrator",
+          "text": "အခုအချိန်ထိတော့ ရိုးစင်းမှုဟာ လူ့အဖွဲ့အစည်းရဲ့ ရည်မှန်းချက် မဖြစ်သေးပါဘူးနော်။"
+        }
+      ],
+      "summary": "ကလေးငယ်တွေရဲ့ မူလသဘာဝကို ဘာနဲ့တင်စားထားလဲ။",
+      "choices": [
+        {
+          "text": "ရှင်းသန့်တဲ့ သင်ပုန်း 📋",
+          "next_scene": "ego_slate_s07"
+        },
+        {
+          "text": "ခက်ထန်တဲ့ ကျောက်တုံး 🪨",
+          "next_scene": "ego_slate_s06a",
+          "note": "ကျောက်တုံးတော့ မဟုတ်ဘူး၊ စာရေးလို့ရတဲ့ သင်ပုန်းလေးပါ။"
+        }
+      ]
+    },
+    {
+      "id": "ego_slate_s06a",
+      "image": "story/ego_slate/bg/home.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ ကလေးတိုင်းက ရှင်းသန့်တဲ့ သင်ပုန်းတစ်ချပ်လို သန့်စင်ပါတယ်နော်။"
+        }
+      ],
+      "next_scene": "ego_slate_s07"
+    },
+    {
+      "id": "ego_slate_s07",
+      "image": "story/ego_slate/bg/sky.jpg",
+      "video_file": "story/ego_slate/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ခပ်ကြောင်ကြောင် စိတ်ပညာရှင်တချို့က အတ္တအားကောင်းဖို့ လိုတယ်လို့ ဆိုပြန်တယ်။"
+        },
+        {
+          "who": "parent",
+          "text": "သားကို အလက်ဇန္ဒားဘုရင်ကြီးလို မျှော်လင့်ခဲ့မိတာ မှားများနေမလား။"
+        }
+      ],
+      "next_scene": "ego_slate_q2"
+    },
+    {
+      "id": "ego_slate_q2",
+      "type": "quiz",
+      "question": "မိဘတွေက သားကို ဘယ်ပုဂ္ဂိုလ်ကြီးလို ထင်ကြလဲ။",
+      "options": [
+        "ဂျူးလိယက်ဆီဇာ",
+        "အလက်ဇန္ဒားဘုရင်ကြီး",
+        "နပိုလီယံ",
+        "ဟန်နီဘယ်"
+      ],
+      "answer": 1,
+      "hint": "ရှေးဟောင်းဘုရင်ကြီးတစ်ပါးရဲ့ နာမည်ပါ။",
+      "reward_jigsaw": "p_ego_slate:2",
+      "next_scene": "ego_slate_s08"
+    },
+    {
+      "id": "ego_slate_s08",
+      "image": "story/ego_slate/bg/slate_room.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ရိုးသားတဲ့လူကို လူနုံလူအလို့ ထင်မြင်နေကြတာ အံ့ဩစရာပဲနော်။"
+        },
+        {
+          "who": "child",
+          "text": "ကျွန်တော်ဟာ မွေးကတည်းက သန့်စင်ပြီး သန့်ရှင်းနေတာပါ။"
+        }
+      ],
+      "next_scene": "ego_slate_q3"
+    },
+    {
+      "id": "ego_slate_q3",
+      "type": "quiz",
+      "question": "ရိုးသားတဲ့လူကို လူ့အသိုင်းအဝိုင်းက ဘယ်လိုသတ်မှတ်ကြလဲ။",
+      "options": [
+        "ဦးနှောက်နည်းတဲ့ လူနုံလူအ",
+        "ဉာဏ်အကောင်းဆုံး ပညာရှင်",
+        "အအောင်မြင်ဆုံး စီးပွားရေးသမား",
+        "အရဲရင့်ဆုံး စစ်သား"
+      ],
+      "answer": 0,
+      "hint": "ရိုးသားမှုကို အားနည်းချက်လို ယူဆတဲ့ စကားလုံးပါ။",
+      "reward_jigsaw": "p_ego_slate:3",
+      "next_scene": "ego_slate_s09"
+    },
+    {
+      "id": "ego_slate_s09",
+      "image": "story/ego_slate/bg/hall.jpg",
+      "lines": [
+        {
+          "who": "teacher",
+          "text": "ကြီးကျယ်တဲ့ ဦးတည်ချက်တွေ ပြောနေပေမဲ့ တကယ့်လက်တွေ့က ပြောင်းပြန်ဖြစ်နေတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ပညာရေးနဲ့ အသိုင်းအဝိုင်းရဲ့ ဖိအားတွေကြားမှာ ကိုယ်ပိုင်စိတ်ကို သတိထားရမယ်။"
+        }
+      ],
+      "next_scene": "ego_slate_q4"
+    },
+    {
+      "id": "ego_slate_q4",
+      "type": "quiz",
+      "question": "ဆရာနဲ့ ခေါင်းဆောင်တွေ ပြောတဲ့အတိုင်း မဖြစ်ရင် ဘာဖြစ်မယ်ဆိုလဲ။",
+      "options": [
+        "လူ့ဘဝ အလဟဿနှမြောစရာ",
+        "ခရီးဆက်မရနိုင်",
+        "စကားပြောခွင့်ပိတ်",
+        "နေအိမ်ပြောင်းရွှေ့ရ"
+      ],
+      "answer": 0,
+      "hint": "လူ့ဘဝတန်ဖိုး ဆုံးရှုံးသလို ပြောဆိုတဲ့ စကားပါ။",
+      "reward_jigsaw": "p_ego_slate:4",
+      "next_scene": "ego_slate_s10"
+    },
+    {
+      "id": "ego_slate_s10",
+      "image": "story/ego_slate/bg/sky.jpg",
+      "sound": "story/ego_slate/audio/s10.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လက်တွေ့ဘဝဟာ ဖိအားတွေနဲ့ ပြောင်းပြန်ဖြစ်နေတာကို သတိပြုမိကြပါစေ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ရိုးစင်းပြီး သန့်စင်တဲ့ ကိုယ့်ဘဝကို တန်ဖိုးထားနိုင်ကြပါစေ။"
+        }
+      ],
+      "next_scene": "ego_slate_end"
+    },
+    {
+      "id": "ego_slate_end",
+      "type": "chapter_end",
+      "subtitle": "ဇာတ်လမ်း ပြီးပါပြီ"
+    }
+  ]
+}
