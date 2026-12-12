@@ -1,0 +1,292 @@
+{
+  "message": "စစ်အသုံးစရိတ်နှင့် သစ်တောပြုန်းတီးမှုများနောက်ကွယ်မှ အန္တရာယ်များကို သတိပြုပြီး သဘာဝပတ်ဝန်းကျင်နှင့် ကလေးငယ်များ၏ အနာဂတ်ကို ကာကွယ်ကြပါစေ။",
+  "bgm": "story/war_part4/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/war_part4/char/narrator.png",
+      "voice": "story/war_part4/voice/narrator.mp3"
+    },
+    {
+      "id": "osho",
+      "name": "အိုရှိုး",
+      "color": "#FFB74D",
+      "side": "left",
+      "image": "https://example.com/war_part4/char/osho.png",
+      "voice": "story/war_part4/voice/osho.mp3",
+      "moods": {
+        "happy": "https://example.com/war_part4/char/osho_happy.png"
+      }
+    },
+    {
+      "id": "politician",
+      "name": "နိုင်ငံရေးသမား",
+      "color": "#EF5350",
+      "side": "right",
+      "image": "https://example.com/war_part4/char/politician.png",
+      "voice": "story/war_part4/voice/politician.mp3"
+    },
+    {
+      "id": "child",
+      "name": "ကလေးငယ်",
+      "color": "#4FC3F7",
+      "side": "right",
+      "image": "https://example.com/war_part4/char/child.png",
+      "voice": "story/war_part4/voice/child.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_war_part4",
+      "title": "ရေငုတ်သင်္ဘောနှင့် သစ်တော",
+      "image": "https://example.com/war_part4/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "war_part4_start",
+      "type": "chapter_title",
+      "subtitle": "အပိုင်း (၄) - စစ်စရိတ်နှင့် သစ်တောပြုန်းတီးမှု",
+      "next_scene": "war_part4_s01"
+    },
+    {
+      "id": "war_part4_s01",
+      "image": "story/war_part4/bg/ocean_sub.jpg",
+      "video_file": "story/war_part4/vid/s01.mp4",
+      "sound": "story/war_part4/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကလေး ၂၅၀ သန်း အခြေခံပညာရေး သင်ခွင့်မရချိန်မှာ အဏုမြူရေငုတ်သင်္ဘောတွေ သွားလာနေတယ်။"
+        },
+        {
+          "who": "child",
+          "text": "ရေငုတ်သင်္ဘောတစ်စီးစရိတ်က ၂၃ နိုင်ငံက ကလေး ၁၆၀ သန်း နှစ်စဉ်စရိတ်နဲ့ တူတယ်တဲ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "အမေရိကန်နဲ့ ရုရှားရေငုတ်သင်္ဘောဗုံးက ဒုတိယကမ္ဘာစစ်ထက် ၆ ဆ ပိုပြင်းထန်တယ်နော်။"
+        }
+      ],
+      "next_scene": "war_part4_s02"
+    },
+    {
+      "id": "war_part4_s02",
+      "image": "story/war_part4/bg/ocean_sub.jpg",
+      "lines": [
+        {
+          "who": "politician",
+          "text": "ငါတို့အပေါ်မှာ ဘယ်သူမှရှိလို့မရဘူး၊ လူသားထုကို ထိန်းချုပ်နိုင်စွမ်း လိုချင်တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကလေးတွေရဲ့ ပညာရေးနဲ့ အာဟာရကိုတော့ သူတို့ လုံးဝစိတ်မဝင်စားကြဘူး။"
+        }
+      ],
+      "next_scene": "war_part4_s03"
+    },
+    {
+      "id": "war_part4_s03",
+      "image": "story/war_part4/bg/forest_loss.jpg",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "ကမ္ဘာ့သစ်တောတွေက နှစ်စဉ် ဟက်တာ ၁၈ သန်းကနေ ၂၀ သန်းအထိ ပျောက်ဆုံးနေတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "နောက် ၂၀-၃၀ နှစ်မှာ သစ်တောတွေကုန်ရင် အောက်စီဂျင်ရှာမရတဲ့ ဒုက္ခကြုံရလိမ့်မယ်။"
+        },
+        {
+          "who": "child",
+          "text": "အပူချိန်ကလည်း ဟိုတုန်းကထက် ၄ ဒီဂရီတောင် မြင့်တက်နေပြီတဲ့လား။"
+        }
+      ],
+      "next_scene": "war_part4_s04"
+    },
+    {
+      "id": "war_part4_s04",
+      "image": "story/war_part4/bg/rising_sea.jpg",
+      "video_file": "story/war_part4/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သစ်တောတွေအကုန်ပျောက်ရင် သက်ရှိတွေ ရှင်သန်နိုင်ခြေမရှိသလို ရေခဲတွေလည်း အရည်ပျော်မယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ပင်လယ်သမုဒ္ဒရာတွေ ပေ ၄၀ ထပ်မြင့်လာရင် မြို့တွေ ရေဖုံးလွှမ်းပြီး ရေပြန်မကျတော့ဘူး။"
+        }
+      ],
+      "hint": "ရေငုတ်သင်္ဘောဗုံးက ဒုတိယကမ္ဘာစစ်ထက် ဘယ်နှဆ ပိုပြင်းထန်လဲ။",
+      "next_scene": "war_part4_q1"
+    },
+    {
+      "id": "war_part4_q1",
+      "type": "quiz",
+      "question": "ရေငုတ်သင်္ဘောဗုံးက ဒုတိယကမ္ဘာစစ်ထက် ဘယ်နှဆ ပိုပြင်းလဲ။",
+      "options": [
+        "ခြောက်ဆလောက်",
+        "နှစ်ဆလောက်",
+        "ဆယ်ဆလောက်",
+        "သုံးဆလောက်"
+      ],
+      "answer": 0,
+      "hint": "အမေရိကန်နဲ့ ရုရှားရေငုတ်သင်္ဘောဗုံးရဲ့ စွမ်းအားအဆပါ။",
+      "reward_jigsaw": "p_war_part4:1",
+      "next_scene": "war_part4_s05"
+    },
+    {
+      "id": "war_part4_s05",
+      "image": "story/war_part4/bg/nepal_ridge.jpg",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "နီပေါနိုင်ငံမှာ သစ်တောတွေရောင်းပြီး ဟိမဝန္တာတောင်က သစ်ပင်တွေကို ရုရှားက ခုတ်လှဲခဲ့တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံရေးသမားတွေက သတင်းစာမျက်နှာဖုံးမှာ ပါချင်လွန်းလို့ သစ်တောတွေ ဖျက်ဆီးနေသလား။"
+        }
+      ],
+      "summary": "ရေခဲတွေ အရည်ပျော်ရင် သမုဒ္ဒရာရေမျက်နှာပြင် ဘယ်လောက်မြင့်မလဲ။",
+      "choices": [
+        {
+          "text": "ပေ ၄၀ ထပ်မြင့်မယ် 🌊",
+          "next_scene": "war_part4_s06"
+        },
+        {
+          "text": "ပေ ၅ ထပ်မြင့်မယ် 💧",
+          "next_scene": "war_part4_s05a",
+          "note": "ပေ ၅ တည်းတော့ မဟုတ်ဘူး၊ မြို့တွေရေဖုံးလွှမ်းစေမယ့် ပေ ၄၀ ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "war_part4_s05a",
+      "image": "story/war_part4/bg/nepal_ridge.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ ပေ ၄၀ တောင် မြင့်သွားရင် ရေပြန်ကျဖို့ မလွယ်တော့ဘူးနော်။"
+        }
+      ],
+      "next_scene": "war_part4_s06"
+    },
+    {
+      "id": "war_part4_s06",
+      "image": "story/war_part4/bg/ocean_sub.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အခြေခံပညာရေးတောင် သင်ခွင့်မရတဲ့ ကလေးတွေ ဘယ်လောက်များလဲ မှတ်မိလား။"
+        },
+        {
+          "who": "child",
+          "text": "ကျွန်တော်တို့လို ကလေးတွေ စာသင်ခွင့်ရရင် သိပ်ကောင်းမှာပဲ။"
+        }
+      ],
+      "next_scene": "war_part4_q2"
+    },
+    {
+      "id": "war_part4_q2",
+      "type": "quiz",
+      "question": "အခြေခံပညာရေး သင်ခွင့်မရတဲ့ ကလေး ဘယ်လောက်ရှိလဲ။",
+      "options": [
+        "သန်း ၁၀၀",
+        "သန်း ၂၅၀",
+        "သန်း ၅၀",
+        "သန်း ၄၀၀"
+      ],
+      "answer": 1,
+      "hint": "နှစ်ရာ့ငါးဆယ်သန်းဆိုတဲ့ ကလေးအရေအတွက်ပါ။",
+      "reward_jigsaw": "p_war_part4:2",
+      "next_scene": "war_part4_s07"
+    },
+    {
+      "id": "war_part4_s07",
+      "image": "story/war_part4/bg/forest_loss.jpg",
+      "video_file": "story/war_part4/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သစ်တောတွေ တစ်နှစ်ကို ဟက်တာ ၁၈ သန်းကနေ ၂၀ သန်း ပျောက်ဆုံးနေတာ ကြောက်စရာပဲ။"
+        },
+        {
+          "who": "osho",
+          "text": "ကာဗွန်ဒိုင်အောက်ဆိုက်တွေကို သစ်တောတွေက ရှူရှိုက်ပေးနေတာ မရှိရင် ခက်သွားမယ်။"
+        }
+      ],
+      "next_scene": "war_part4_q3"
+    },
+    {
+      "id": "war_part4_q3",
+      "type": "quiz",
+      "question": "ကမ္ဘာ့သစ်တောတွေ တစ်နှစ် ဟက်တာဘယ်လောက် ပျောက်လဲ။",
+      "options": [
+        "၁၈ မှ ၂၀ သန်း",
+        "၅ မှ ၁၀ သန်း",
+        "၃၀ မှ ၄၀ သန်း",
+        "၂ မှ ၄ သန်း"
+      ],
+      "answer": 0,
+      "hint": "တစ်နှစ်တာအတွင်း ပျောက်ဆုံးနေတဲ့ ဟက်တာသန်းပမာဏပါ။",
+      "reward_jigsaw": "p_war_part4:3",
+      "next_scene": "war_part4_s08"
+    },
+    {
+      "id": "war_part4_s08",
+      "image": "story/war_part4/bg/nepal_ridge.jpg",
+      "lines": [
+        {
+          "who": "politician",
+          "text": "သတင်းစာမျက်နှာဖုံးမှာ ငါ့ပုံပါဖို့နဲ့ မိန့်ခွန်းတွေ ပုံနှိပ်ဖို့က အရေးကြီးတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဟိုတုန်းကထက် အပူချိန် ဘယ်နှဒီဂရီ မြင့်တက်နေပြီလဲ သတိရလား။"
+        }
+      ],
+      "next_scene": "war_part4_q4"
+    },
+    {
+      "id": "war_part4_q4",
+      "type": "quiz",
+      "question": "ဟိုတုန်းကထက် ကမ္ဘာ့အပူချိန် ဘယ်နှဒီဂရီ မြင့်လာပြီလဲ။",
+      "options": [
+        "၄ ဒီဂရီ",
+        "၁ ဒီဂရီ",
+        "၁၀ ဒီဂရီ",
+        "၂ ဒီဂရီ"
+      ],
+      "answer": 0,
+      "hint": "လေးဒီဂရီတောင် မြင့်တက်နေပြီဆိုတဲ့ အပူချိန်ပါ။",
+      "reward_jigsaw": "p_war_part4:4",
+      "next_scene": "war_part4_s09"
+    },
+    {
+      "id": "war_part4_s09",
+      "image": "story/war_part4/bg/rising_sea.jpg",
+      "sound": "story/war_part4/audio/s09.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သဘာဝပတ်ဝန်းကျင်နဲ့ ကလေးငယ်တွေကို တန်ဖိုးထားပြီး လူသားထုကို ကာကွယ်ကြပါစို့။"
+        },
+        {
+          "who": "narrator",
+          "text": "အပိုင်း (၄) ဇာတ်လမ်းလေး ဒီမှာပဲ ပြီးဆုံးသွားပါပြီ။"
+        }
+      ],
+      "next_scene": "war_part4_end"
+    },
+    {
+      "id": "war_part4_end",
+      "type": "chapter_end",
+      "subtitle": "အပိုင်း (၄) ပြီးပါပြီ"
+    }
+  ]
+}
