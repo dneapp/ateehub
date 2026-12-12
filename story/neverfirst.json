@@ -6,7 +6,7 @@
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/ego_first/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1TO-d1hwoSafOp-_lqc7EP3fcxODcWa2D&export=download",
       "voice": "story/ego_first/voice/narrator.mp3"
     },
     {
@@ -14,7 +14,7 @@
       "name": "ကပ်စီးယပ်ကလေး",
       "color": "#FF8A65",
       "side": "right",
-      "image": "https://example.com/ego_first/char/ali.png",
+      "image": "https://drive.usercontent.google.com/download?id=1KwWzaKzHT-8X7CzMXidHrh2pXaTmWdPh&export=download",
       "voice": "story/ego_first/voice/ali.mp3",
       "moods": {
         "happy": "https://example.com/ego_first/char/ali_happy.png"
@@ -25,7 +25,7 @@
       "name": "ရစ်ဂင်",
       "color": "#64B5F6",
       "side": "left",
-      "image": "https://example.com/ego_first/char/reagan.png",
+      "image": "https://drive.usercontent.google.com/download?id=1ekyd0GxUyd3tBa6ZMGybhatu4br27-dc&export=download",
       "voice": "story/ego_first/voice/reagan.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "name": "အိုင်စတိုင်း",
       "color": "#BA68C8",
       "side": "left",
-      "image": "https://example.com/ego_first/char/einstein.png",
+      "image": "https://drive.usercontent.google.com/download?id=1sDgD-L4tekP55QIfxVTEflU43Ig5Ul44&export=download",
       "voice": "story/ego_first/voice/einstein.mp3"
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "p_ego_first",
       "title": "အတ္တနှင့် တည်ရှိမှု",
-      "image": "https://example.com/ego_first/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1o-DMgQZjT1Bl8jiAcK73V83YL7nqthqw&export=download",
       "grid": 2
     }
   ],
@@ -54,7 +54,7 @@
     },
     {
       "id": "ego_first_s01",
-      "image": "story/ego_first/bg/ring.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=15-yH-9ReeM2kenUqx4GWoMaZv12kJkSt&export=download",
       "video_file": "story/ego_first/vid/s01.mp4",
       "sound": "story/ego_first/audio/s01.mp3",
       "lines": [
@@ -76,7 +76,7 @@
     },
     {
       "id": "ego_first_s02",
-      "image": "story/ego_first/bg/ring.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1fwzBSWptAkjs35GApz3HGEqpkgElGKaj&export=download",
       "lines": [
         {
           "who": "reagan",
@@ -95,7 +95,7 @@
     },
     {
       "id": "ego_first_s03",
-      "image": "story/ego_first/bg/podium.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1KiH1lKk41CUCp8VzBDWnWpk8_u1_Y86d&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -114,7 +114,7 @@
     },
     {
       "id": "ego_first_s04",
-      "image": "story/ego_first/bg/lab.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1bZy2y9UKhMir2uXOGYQpImf7Vd5IaPeH&export=download",
       "video_file": "story/ego_first/vid/s04.mp4",
       "lines": [
         {
@@ -146,7 +146,7 @@
     },
     {
       "id": "ego_first_s05",
-      "image": "story/ego_first/bg/hall.jpg",
+      "image": "https://drive.google.com/file/d/13ySa9DE5w4_dlf52YWGKqnMmLaNi_YDi/view?usp=drivesdk",
       "lines": [
         {
           "who": "narrator",
@@ -162,7 +162,7 @@
     },
     {
       "id": "ego_first_s06",
-      "image": "story/ego_first/bg/hall.jpg",
+      "image": "https://drive.google.com/file/d/13ySa9DE5w4_dlf52YWGKqnMmLaNi_YDi/view?usp=drivesdk",
       "lines": [
         {
           "who": "einstein",
@@ -218,7 +218,7 @@
     },
     {
       "id": "ego_first_s07a",
-      "image": "story/ego_first/bg/sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gbyQYb7tZ6ipXmK5VGMRImiKEv74hqRI&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -229,7 +229,7 @@
     },
     {
       "id": "ego_first_s08",
-      "image": "story/ego_first/bg/sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gbyQYb7tZ6ipXmK5VGMRImiKEv74hqRI&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -244,7 +244,7 @@
     },
     {
       "id": "ego_first_s09",
-      "image": "story/ego_first/bg/lab.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1bZy2y9UKhMir2uXOGYQpImf7Vd5IaPeH&export=download",
       "video_file": "story/ego_first/vid/s09.mp4",
       "lines": [
         {
@@ -275,7 +275,7 @@
     },
     {
       "id": "ego_first_s10",
-      "image": "story/ego_first/bg/podium.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1KiH1lKk41CUCp8VzBDWnWpk8_u1_Y86d&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -305,7 +305,7 @@
     },
     {
       "id": "ego_first_s11",
-      "image": "story/ego_first/bg/sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gbyQYb7tZ6ipXmK5VGMRImiKEv74hqRI&export=download",
       "sound": "story/ego_first/audio/s11.mp3",
       "lines": [
         {
