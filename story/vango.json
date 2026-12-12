@@ -1,0 +1,285 @@
+{
+  "message": "မူရင်းကိုလည်း လေးစားပြီး ကိုယ်ပိုင်တီထွင်မှုကိုလည်း မချောင်ထိုးဘဲ ကျွန်းကိုင်းမီ ကိုင်ကျွန်းမီ ရိုးသားစွာ ဆက်လျှောက်ကြပါစို့။",
+  "bgm": "story/japonisme_muse/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/japonisme_muse/char/narrator.png",
+      "voice": "story/japonisme_muse/voice/narrator.mp3"
+    },
+    {
+      "id": "vangogh",
+      "name": "ဗင်းဆန့်",
+      "color": "#FFB74D",
+      "side": "right",
+      "image": "https://example.com/japonisme_muse/char/vangogh.png",
+      "voice": "story/japonisme_muse/voice/vangogh.mp3",
+      "moods": {
+        "happy": "https://example.com/japonisme_muse/char/vangogh_happy.png"
+      }
+    },
+    {
+      "id": "hokusai",
+      "name": "ဟိုကူဆိုး",
+      "color": "#4FC3F7",
+      "side": "left",
+      "image": "https://example.com/japonisme_muse/char/hokusai.png",
+      "voice": "story/japonisme_muse/voice/hokusai.mp3"
+    },
+    {
+      "id": "hiroshige",
+      "name": "ဟီရိုရှီဂျေ",
+      "color": "#81C784",
+      "side": "left",
+      "image": "https://example.com/japonisme_muse/char/hiroshige.png",
+      "voice": "story/japonisme_muse/voice/hiroshige.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_japonisme_muse",
+      "title": "ဂျပန်လွှမ်းမိုးမှုနှင့် မူရင်း",
+      "image": "https://example.com/japonisme_muse/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "japonisme_muse_start",
+      "type": "chapter_title",
+      "subtitle": "မီငြမ်းမှုနှင့် မူရင်းအလှ",
+      "next_scene": "japonisme_muse_s01"
+    },
+    {
+      "id": "japonisme_muse_s01",
+      "image": "story/japonisme_muse/bg/antwerp.jpg",
+      "video_file": "story/japonisme_muse/vid/s01.mp4",
+      "sound": "story/japonisme_muse/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၈၈၅ နှောင်းပိုင်း အန်တ်ဝပ်းမှာ ဗင်းဆန့်က ဂျပန် ukiyo-e ပုံတွေ စုဆောင်းခဲ့တယ်။"
+        },
+        {
+          "who": "vangogh",
+          "text": "ဂျပန်ပန်းချီက ကျွန်တော့်ကို ဝမ်းသာစေတယ်၊ နောက်ပိုင်း ပဲရစ်မှာလည်း ကူးဆွဲခဲ့တယ်။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "အားကျမှုကနေ အားအင်ဖြစ်လာပုံကို အတူကြည့်ရအောင်။"
+        }
+      ],
+      "next_scene": "japonisme_muse_s02"
+    },
+    {
+      "id": "japonisme_muse_s02",
+      "image": "story/japonisme_muse/bg/paris.jpg",
+      "lines": [
+        {
+          "who": "hiroshige",
+          "text": "Plum Blossom နဲ့ Sudden Shower over Shin-Ōhashi Bridge ပုံတွေကို ချဲ့ထွင်ဆွဲခဲ့တာပေါ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "၁၈၈၇ မှာလည်း ဂျပန်ကောင်မလ်တစ်ပါးပုံကို ထူထပ်တဲ့မျဉ်းနဲ့ ချဲ့ထွင်အရောင်သုံးပြီး ကူးဆွဲခဲ့တယ်။"
+        },
+        {
+          "who": "vangogh",
+          "text": "ကူးယူမိရင် မူရင်းက ဘယ်သူပါလို့ ဝန်ခံလိုက်ရုံနဲ့ အပြစ်မကြီးပါဘူး။",
+          "mood": "happy"
+        }
+      ],
+      "next_scene": "japonisme_muse_s03"
+    },
+    {
+      "id": "japonisme_muse_s03",
+      "image": "story/japonisme_muse/bg/paris.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ပြောင်းပြန်ဖြတ်တောက်မှုနဲ့ ထူထပ်မျဉ်းတွေကို The Courtesan နဲ့ Père Tanguy ပုံမှာ သုံးခဲ့တယ်။"
+        },
+        {
+          "who": "hokusai",
+          "text": "ငါ့ The Great Wave off Kanagawa လှိုင်းရေးက The Starry Night မှာ လွှမ်းမိုးတယ်လို့ ယုံကြည်ကြတယ်။"
+        }
+      ],
+      "hint": "ဗင်းဆန့် ဘယ်မြို့မှာ ukiyo-e စုဆောင်းခဲ့လဲ။",
+      "next_scene": "japonisme_muse_q1"
+    },
+    {
+      "id": "japonisme_muse_q1",
+      "type": "quiz",
+      "question": "၁၈၈၅ နှောင်းပိုင်း ဘယ်မြို့မှာ ukiyo-e စုဆောင်းခဲ့လဲ။",
+      "options": [
+        "အန်တ်ဝပ်းမြို့",
+        "လန်ဒန်မြို့",
+        "ရောမမြို့",
+        "မက်ဒရစ်မြို့"
+      ],
+      "answer": 0,
+      "hint": "ဗင်းဆန့် စတင်စုဆောင်းခဲ့တဲ့ နေရာလေးပါ။",
+      "reward_jigsaw": "p_japonisme_muse:1",
+      "next_scene": "japonisme_muse_s04"
+    },
+    {
+      "id": "japonisme_muse_s04",
+      "image": "story/japonisme_muse/bg/arles.jpg",
+      "video_file": "story/japonisme_muse/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၈၈၈ Arles မှာ ဂျပန်ပုံတွေ နံရံမှာကပ်ပြီး ဆွဲခဲ့တော့ စတိုင်လိုင်း ပိုရှင်းလာတယ်။"
+        },
+        {
+          "who": "vangogh",
+          "text": "ဂျပန်ကို သဘာဝနဲ့ သဟဇာတရှိတဲ့ နိုင်ငံလို့ မြင်ပြီး Japonisme လှုပ်ရှားမှုထဲ ပါဝင်ခဲ့တယ်။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "ကဲ၊ ဘုရားလည်းပြီး ငြမ်းလဲဖြိုချတာမျိုး မလုပ်ဖို့ သတိထားရမယ်နော်။"
+        }
+      ],
+      "summary": "မူရင်းကို မီငြမ်းပြီးတဲ့အခါ ဘယ်လိုပြုမူသင့်လဲ။",
+      "choices": [
+        {
+          "text": "မူရင်းကို လေးစားဝန်ခံမယ် 🙏",
+          "next_scene": "japonisme_muse_s05"
+        },
+        {
+          "text": "ငြမ်းကို ဖြိုချပစ်မယ် 🔨",
+          "next_scene": "japonisme_muse_s04a",
+          "note": "ဘုရားလည်းပြီး ငြမ်းလဲဖြိုချတာမျိုးတော့ မလုပ်သင့်ပါဘူးရှင်။"
+        }
+      ]
+    },
+    {
+      "id": "japonisme_muse_s04a",
+      "image": "story/japonisme_muse/bg/arles.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ မူရင်းကောင်းမှ မိတ္တူကောင်းနိုင်တာမို့ မစော်ကားသင့်ဘူးနော်။"
+        }
+      ],
+      "next_scene": "japonisme_muse_s05"
+    },
+    {
+      "id": "japonisme_muse_s05",
+      "image": "story/japonisme_muse/bg/gallery.jpg",
+      "lines": [
+        {
+          "who": "hiroshige",
+          "text": "မီရာရှိတာမီပြီး တီထွင်စရာရှိတာ တီထွင်ရင် အသစ်တွေ ထွန်းကားလာမယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "မိဘ၊ ဘိုးဘွားနဲ့ ပတ်ဝန်းကျင်ဆီက မီငြမ်းလာတာ သဘာဝပါပဲ။"
+        }
+      ],
+      "next_scene": "japonisme_muse_q2"
+    },
+    {
+      "id": "japonisme_muse_q2",
+      "type": "quiz",
+      "question": "အလင်းရောင်မညီမျှမှုမရှိဘဲ ထူထပ်မျဉ်းသုံးတာ ဘယ်ကလဲ။",
+      "options": [
+        "ရေနံဆီပုံစံ",
+        "ဂျပန် ukiyo-e ပုံစံ",
+        "ခဲခြစ်ပုံစံ",
+        "ရေဆေးပုံစံ"
+      ],
+      "answer": 1,
+      "hint": "ဟိုကူဆိုးနဲ့ ဟီရိုရှီဂျေတို့ရဲ့ လက်ရာပုံစံပါ။",
+      "reward_jigsaw": "p_japonisme_muse:2",
+      "next_scene": "japonisme_muse_s06"
+    },
+    {
+      "id": "japonisme_muse_s06",
+      "image": "story/japonisme_muse/bg/gallery.jpg",
+      "lines": [
+        {
+          "who": "hokusai",
+          "text": "အားကျစရာ တုပမှုမရှိရင် ဖြစ်ထွန်းမှုလည်း နည်းသွားနိုင်တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကိုယ်ပိုင်ကလိစရာကိုလည်း ချောင်မထိုးဘဲ ဆက်လုပ်ကြည့်ရအောင်။"
+        }
+      ],
+      "next_scene": "japonisme_muse_q3"
+    },
+    {
+      "id": "japonisme_muse_q3",
+      "type": "quiz",
+      "question": "ဗင်းဆန့်က ဂျပန်နိုင်ငံကို ဘယ်လိုမြင်ခဲ့သလဲ။",
+      "options": [
+        "သဘာဝနဲ့ သဟဇာတရှိ",
+        "စက်မှုအလွန်ထွန်းကား",
+        "အေးမြဆုံးဒေသ",
+        "အကျယ်ပြောဆုံးကျွန်း"
+      ],
+      "answer": 0,
+      "hint": "သဘာဝနဲ့ ကိုက်ညီတဲ့ ရှုထောင့်တစ်ခုပါ။",
+      "reward_jigsaw": "p_japonisme_muse:3",
+      "next_scene": "japonisme_muse_s07"
+    },
+    {
+      "id": "japonisme_muse_s07",
+      "image": "story/japonisme_muse/bg/garden.jpg",
+      "video_file": "story/japonisme_muse/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "မူရင်းကိုလည်း မပစ်နဲ့၊ ကိုယ့်တီထွင်မှုကိုလည်း မမေ့နဲ့နော်။"
+        },
+        {
+          "who": "vangogh",
+          "text": "ကျွန်းကိုင်းမီ ကိုင်ကျွန်းမီ လက်သင့်ခံပြီး ရှေ့ဆက်ကြရအောင်။",
+          "mood": "happy"
+        }
+      ],
+      "next_scene": "japonisme_muse_q4"
+    },
+    {
+      "id": "japonisme_muse_q4",
+      "type": "quiz",
+      "question": "မူရင်းကို ဘာကြောင့် မစော်ကားသင့်တာလဲ။",
+      "options": [
+        "မူရင်းကောင်းမှ မိတ္တူကောင်း",
+        "ဈေးကြီးလွန်းလို့",
+        "ပုံအရေအတွက်နည်းလို့",
+        "အချိန်မလုံလောက်လို့"
+      ],
+      "answer": 0,
+      "hint": "မူရင်းနဲ့ မိတ္တူရဲ့ ဆက်စပ်ချက်လေးပါ။",
+      "reward_jigsaw": "p_japonisme_muse:4",
+      "next_scene": "japonisme_muse_s08"
+    },
+    {
+      "id": "japonisme_muse_s08",
+      "image": "story/japonisme_muse/bg/garden.jpg",
+      "sound": "story/japonisme_muse/audio/s08.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "မီငြမ်းရင်း ကိုယ်ပိုင်အလှတစ်ခုကို ရိုးသားစွာ ဖန်တီးနိုင်ကြပါစေ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒီဇာတ်လမ်းလေး ဒီမှာပဲ ပြီးဆုံးသွားပါပြီ။"
+        }
+      ],
+      "next_scene": "japonisme_muse_end"
+    },
+    {
+      "id": "japonisme_muse_end",
+      "type": "chapter_end",
+      "subtitle": "ဇာတ်လမ်း ပြီးပါပြီ"
+    }
+  ]
+}
