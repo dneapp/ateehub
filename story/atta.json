@@ -54,7 +54,7 @@
     },
     {
       "id": "ego_slate_s01",
-      "image": "story/ego_slate/bg/classroom.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_ky79iTvIWPaSJo9umPKMCLDLeChoQ_T&export=download",
       "video_file": "story/ego_slate/vid/s01.mp4",
       "sound": "story/ego_slate/audio/s01.mp3",
       "lines": [
@@ -76,7 +76,7 @@
     },
     {
       "id": "ego_slate_s02",
-      "image": "story/ego_slate/bg/home.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1I5qseaSV3XpxFq9d7J_4l-09Z-sr11CE&export=download",
       "lines": [
         {
           "who": "child",
@@ -95,7 +95,7 @@
     },
     {
       "id": "ego_slate_s03",
-      "image": "story/ego_slate/bg/slate_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=12RgEu6CW5BNNRd5lBo8-Dll4ZF8I_WXl&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -114,7 +114,7 @@
     },
     {
       "id": "ego_slate_s04",
-      "image": "story/ego_slate/bg/hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Gbl5JI00EulTe_L7BmN8lGedhMzIHWX3&export=download",
       "video_file": "story/ego_slate/vid/s04.mp4",
       "lines": [
         {
@@ -146,7 +146,7 @@
     },
     {
       "id": "ego_slate_s05",
-      "image": "story/ego_slate/bg/classroom.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_ky79iTvIWPaSJo9umPKMCLDLeChoQ_T&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -161,7 +161,7 @@
     },
     {
       "id": "ego_slate_s06",
-      "image": "story/ego_slate/bg/home.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1I5qseaSV3XpxFq9d7J_4l-09Z-sr11CE&export=download",
       "lines": [
         {
           "who": "child",
@@ -187,7 +187,7 @@
     },
     {
       "id": "ego_slate_s06a",
-      "image": "story/ego_slate/bg/home.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1I5qseaSV3XpxFq9d7J_4l-09Z-sr11CE&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -198,7 +198,7 @@
     },
     {
       "id": "ego_slate_s07",
-      "image": "story/ego_slate/bg/sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=14_8COiAzaQiMQR3bBP8DraeUBGnwSWL2&export=download",
       "video_file": "story/ego_slate/vid/s07.mp4",
       "lines": [
         {
@@ -229,7 +229,7 @@
     },
     {
       "id": "ego_slate_s08",
-      "image": "story/ego_slate/bg/slate_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=12RgEu6CW5BNNRd5lBo8-Dll4ZF8I_WXl&export=download
       "lines": [
         {
           "who": "narrator",
@@ -259,7 +259,7 @@
     },
     {
       "id": "ego_slate_s09",
-      "image": "story/ego_slate/bg/hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Gbl5JI00EulTe_L7BmN8lGedhMzIHWX3&export=download",
       "lines": [
         {
           "who": "teacher",
@@ -289,7 +289,7 @@
     },
     {
       "id": "ego_slate_s10",
-      "image": "story/ego_slate/bg/sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=14_8COiAzaQiMQR3bBP8DraeUBGnwSWL2&export=download",
       "sound": "story/ego_slate/audio/s10.mp3",
       "lines": [
         {
