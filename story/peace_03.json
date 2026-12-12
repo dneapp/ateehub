@@ -1,0 +1,297 @@
+{
+  "message": "စစ်အသုံးစရိတ်နှင့် အရပ်သားထိခိုက်မှုများနောက်ကွယ်မှ အမှန်တရားကို သတိပြုပြီး လူသားမျိုးနွယ်ကို ဖျက်ဆီးစေမယ့် လမ်းကြောင်းကို ရှောင်ရှားနိုင်ကြပါစေ။",
+  "bgm": "story/war_part3/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/war_part3/char/narrator.png",
+      "voice": "story/war_part3/voice/narrator.mp3"
+    },
+    {
+      "id": "osho",
+      "name": "အိုရှိုး",
+      "color": "#FFB74D",
+      "side": "left",
+      "image": "https://example.com/war_part3/char/osho.png",
+      "voice": "story/war_part3/voice/osho.mp3",
+      "moods": {
+        "happy": "https://example.com/war_part3/char/osho_happy.png"
+      }
+    },
+    {
+      "id": "reagan",
+      "name": "ရော်နယ်ရစ်ဂင်",
+      "color": "#EF5350",
+      "side": "right",
+      "image": "https://example.com/war_part3/char/reagan.png",
+      "voice": "story/war_part3/voice/reagan.mp3"
+    },
+    {
+      "id": "observer",
+      "name": "လေ့လာသူ",
+      "color": "#4FC3F7",
+      "side": "right",
+      "image": "https://example.com/war_part3/char/observer.png",
+      "voice": "story/war_part3/voice/observer.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_war_part3",
+      "title": "အရပ်သားနှင့် စစ်စရိတ်",
+      "image": "https://example.com/war_part3/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "war_part3_start",
+      "type": "chapter_title",
+      "subtitle": "အပိုင်း (၃) - ငြိမ်းချမ်းရေးအမည်ခံ စစ်ပွဲများ",
+      "next_scene": "war_part3_s01"
+    },
+    {
+      "id": "war_part3_s01",
+      "image": "story/war_part3/bg/asia_map.jpg",
+      "video_file": "story/war_part3/vid/s01.mp4",
+      "sound": "story/war_part3/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒုတိယကမ္ဘာစစ်မှာ ဂျူး ၆ သန်းသေခဲ့ပေမဲ့ ငြိမ်းချမ်းရေးကာလမှာ ၃ ဆလောက် ပိုသတ်ခံရတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ဒေသန္တရစစ်ပွဲအများစုဟာ အာရှမှာဖြစ်ပြီး အင်အားကြီးနိုင်ငံတွေရဲ့ ဗျူဟာတစ်ခုပါပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "အာဖဂန်နစ်စတန်မှာ ဆိုဗီယက်နဲ့ အမေရိကန်တို့ လက်နက်ပေးပြီး တိုက်စေခဲ့ကြတယ်။"
+        }
+      ],
+      "next_scene": "war_part3_s02"
+    },
+    {
+      "id": "war_part3_s02",
+      "image": "story/war_part3/bg/asia_map.jpg",
+      "lines": [
+        {
+          "who": "observer",
+          "text": "ဟီရိုရှီးမားနောက်ပိုင်း သမားရိုးကျစစ်တွေထဲ အရပ်သား ၉ သန်း သေဆုံးခဲ့ရတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ရှေးခေတ်က ဘုရင်နှစ်ပါး စီးချင်းထိုးပေမဲ့ အခုတော့ ကျောင်းနဲ့မီးဖိုချောင်က အရပ်သားတွေ ပါသွားတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "အာဖဂန်သားတွေ အချင်းချင်းသတ်နေချိန်မှာ လက်နက်ရောင်းသူတွေ အမြတ်ရနေကြတယ်။"
+        }
+      ],
+      "next_scene": "war_part3_s03"
+    },
+    {
+      "id": "war_part3_s03",
+      "image": "story/war_part3/bg/libya_night.jpg",
+      "lines": [
+        {
+          "who": "reagan",
+          "text": "လစ်ဗျားခေါင်းဆောင် ကဒက်ဖီကို ပစ်မှတ်ထားပြီး အိမ် ၃ လုံးကို ဗုံးကြဲခဲ့တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကြေးစားလူသတ်သမားတွေက ကဒက်ဖီရဲ့ သမီးကိုသာ သတ်နိုင်ခဲ့ပြီး မဆိုင်တဲ့အိမ်တွေ မီးလောင်ကုန်တယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "အင်္ဂလန်လေဆိပ်ကို ရစ်ဂင်သုံးခွင့်ရတဲ့နေ့မှာပဲ ကျွန်တော့်ကို ၆ နာရီ စောင့်ခွင့်မပေးခဲ့ဘူး။"
+        }
+      ],
+      "next_scene": "war_part3_s04"
+    },
+    {
+      "id": "war_part3_s04",
+      "image": "story/war_part3/bg/clock_vault.jpg",
+      "video_file": "story/war_part3/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "observer",
+          "text": "နှစ်စဉ် စစ်စရိတ်က ဒေါ်လာ ဘီလျံသန်း ၇၀၀ မက ကုန်ပြီး အာဟာရချို့တဲ့လို့ ၁၅ သန်းမက သေနေတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "တစ်မိနစ်ကို ကလေး ၃၀ သေနေချိန်မှာ စစ်စရိတ်က တစ်မိနစ်ကို ဒေါ်လာ ၃ သန်းမက သုံးနေကြတယ်။"
+        }
+      ],
+      "hint": "ငြိမ်းချမ်းရေးကာလမှာ ဒုတိယကမ္ဘာစစ် ဂျူးသေဆုံးမှုထက် ဘယ်နှဆ များလဲ။",
+      "next_scene": "war_part3_q1"
+    },
+    {
+      "id": "war_part3_q1",
+      "type": "quiz",
+      "question": "ငြိမ်းချမ်းရေးကာလမှာ ဂျူး ၆ သန်းထက် ဘယ်နှဆ များလဲ။",
+      "options": [
+        "နှစ်ဆလောက်",
+        "သုံးဆလောက်",
+        "လေးဆလောက်",
+        "ငါးဆလောက်"
+      ],
+      "answer": 1,
+      "hint": "လူပေါင်း ၁၆ သန်းနီးပါး ဖြစ်သွားစေတဲ့ အဆပါ။",
+      "reward_jigsaw": "p_war_part3:1",
+      "next_scene": "war_part3_s05"
+    },
+    {
+      "id": "war_part3_s05",
+      "image": "story/war_part3/bg/libya_night.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကဒက်ဖီက မြို့ထဲမှာ အိမ် ၃ လုံး ပိုင်ထားတော့ ဗုံးကြဲချိန်မှာ မြို့လုံးနီးပါး ထိခိုက်ခဲ့တယ်။"
+        },
+        {
+          "who": "observer",
+          "text": "အပြစ်မရှိတဲ့ ပြည်သူတွေနဲ့ နိုင်ငံသားတွေက ဘာတစ်ခုမှ မလုပ်ခဲ့ကြပါဘူး။"
+        }
+      ],
+      "summary": "လစ်ဗျားခေါင်းဆောင် ကဒက်ဖီက မြို့ထဲမှာ အိမ်ဘယ်နှလုံး ပိုင်လဲ။",
+      "choices": [
+        {
+          "text": "အိမ် ၃ လုံး ပိုင်တယ် 🏠",
+          "next_scene": "war_part3_s06"
+        },
+        {
+          "text": "အိမ် ၁၀ လုံး ပိုင်တယ် 🏰",
+          "next_scene": "war_part3_s05a",
+          "note": "အိမ် ၁၀ လုံးတော့ မဟုတ်ဘူး၊ အိမ် ၃ လုံး ပိုင်ထားတာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "war_part3_s05a",
+      "image": "story/war_part3/bg/libya_night.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ အိမ် ၃ လုံးတည်းနဲ့တောင် မြို့လုံးထိခိုက်ကုန်တာ သတိထားဦးနော်။"
+        }
+      ],
+      "next_scene": "war_part3_s06"
+    },
+    {
+      "id": "war_part3_s06",
+      "image": "story/war_part3/bg/asia_map.jpg",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "ဟီရိုရှီးမားနောက်ပိုင်း သမားရိုးကျစစ်တွေမှာ အရပ်သား ၉ သန်း သေဆုံးခဲ့ရတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "စစ်တိုက်သူတွေထက် စစ်နဲ့မဆိုင်တဲ့ အရပ်သားတွေ ထိခိုက်နေတာ အရုပ်ဆိုးလိုက်တာ။"
+        }
+      ],
+      "next_scene": "war_part3_q2"
+    },
+    {
+      "id": "war_part3_q2",
+      "type": "quiz",
+      "question": "ဟီရိုရှီးမားနောက်ပိုင်း အရပ်သား ဘယ်နှသန်း သေဆုံးခဲ့လဲ။",
+      "options": [
+        "၆ သန်း",
+        "၉ သန်း",
+        "၁၂ သန်း",
+        "၁၅ သန်း"
+      ],
+      "answer": 1,
+      "hint": "သမားရိုးကျ စစ်ပွဲတွေထဲ သေဆုံးခဲ့တဲ့ အရပ်သားဦးရေပါ။",
+      "reward_jigsaw": "p_war_part3:2",
+      "next_scene": "war_part3_s07"
+    },
+    {
+      "id": "war_part3_s07",
+      "image": "story/war_part3/bg/airport_hall.jpg",
+      "video_file": "story/war_part3/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အင်္ဂလန်လေဆိပ် နားနေခန်းမှာ အိုရှိုးကို ဘယ်နှနာရီ စောင့်ခွင့်မပေးခဲ့ဘူးလဲ။"
+        },
+        {
+          "who": "osho",
+          "text": "ကျွန်တော့်ကို အန္တရာယ်များတယ်ဆိုပြီး ပိတ်ပင်ပေမဲ့ ဗုံးကြဲဖို့တော့ ခွင့်ပြုခဲ့တယ်။",
+          "mood": "happy"
+        }
+      ],
+      "next_scene": "war_part3_q3"
+    },
+    {
+      "id": "war_part3_q3",
+      "type": "quiz",
+      "question": "အင်္ဂလန်လေဆိပ်မှာ အိုရှိုးကို ဘယ်နှနာရီ စောင့်ခွင့်မပေးခဲ့လဲ။",
+      "options": [
+        "၃ နာရီ",
+        "၆ နာရီ",
+        "၉ နာရီ",
+        "၁၂ နာရီ"
+      ],
+      "answer": 1,
+      "hint": "ရစ်ဂင် ဗုံးကြဲခွင့်ရတဲ့နေ့မှာ ဖြစ်ခဲ့တဲ့ နာရီအရေအတွက်ပါ။",
+      "reward_jigsaw": "p_war_part3:3",
+      "next_scene": "war_part3_s08"
+    },
+    {
+      "id": "war_part3_s08",
+      "image": "story/war_part3/bg/clock_vault.jpg",
+      "lines": [
+        {
+          "who": "observer",
+          "text": "တစ်မိနစ်မှာ ကလေး ၃၀ သေဆုံးနေချိန်မှာ စစ်စရိတ်က တစ်မိနစ်ကို ဒေါ်လာ ၃ သန်းမက သုံးနေတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "လူသားမျိုးနွယ်ဟာ ကိုယ့်ကိုယ်ကို သတ်သေဖို့ ဆုံးဖြတ်ထားသလို ဖြစ်နေပြီလား။"
+        }
+      ],
+      "next_scene": "war_part3_q4"
+    },
+    {
+      "id": "war_part3_q4",
+      "type": "quiz",
+      "question": "ကမ္ဘာ့စစ်အသုံးစရိတ်က တစ်မိနစ်ကို ဒေါ်လာ ဘယ်လောက်မကလဲ။",
+      "options": [
+        "၃ သန်းမက",
+        "၁ သန်းမက",
+        "၅ သန်းမက",
+        "၁၀ သန်းမက"
+      ],
+      "answer": 0,
+      "hint": "တစ်မိနစ်အတွင်း ပြည်သူ့ဘဏ္ဍာထဲက သုံးစွဲနေတဲ့ ပမာဏပါ။",
+      "reward_jigsaw": "p_war_part3:4",
+      "next_scene": "war_part3_s09"
+    },
+    {
+      "id": "war_part3_s09",
+      "image": "story/war_part3/bg/clock_vault.jpg",
+      "sound": "story/war_part3/audio/s09.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လက်ရှိဘဝနဲ့ လောကကြီးကို မျက်ခြည်မပြတ်ဘဲ သတိကြီးစွာ နေထိုင်ကြပါစို့။"
+        },
+        {
+          "who": "narrator",
+          "text": "အပိုင်း (၃) ဇာတ်လမ်းလေး ဒီမှာပဲ ပြီးဆုံးသွားပါပြီ။"
+        }
+      ],
+      "next_scene": "war_part3_end"
+    },
+    {
+      "id": "war_part3_end",
+      "type": "chapter_end",
+      "subtitle": "အပိုင်း (၃) ပြီးပါပြီ"
+    }
+  ]
+}
