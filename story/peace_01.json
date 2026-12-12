@@ -1,0 +1,289 @@
+{
+  "message": "ငြိမ်းချမ်းရေးဟူသော စကားလုံးနောက်ကွယ်မှ စစ်ပြင်ဆင်မှုများကို သတိပြုပြီး လူသားမျိုးနွယ် ပျက်စီးစေမယ့် နောက်ဆုံးစစ်ပွဲကြီးကို ရှောင်ရှားနိုင်ကြပါစေ။",
+  "bgm": "story/war_politicians/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/war_politicians/char/narrator.png",
+      "voice": "story/war_politicians/voice/narrator.mp3"
+    },
+    {
+      "id": "einstein",
+      "name": "အိန်စတိန်း",
+      "color": "#BA68C8",
+      "side": "left",
+      "image": "https://example.com/war_politicians/char/einstein.png",
+      "voice": "story/war_politicians/voice/einstein.mp3"
+    },
+    {
+      "id": "journalist",
+      "name": "သတင်းစာဆရာ",
+      "color": "#4FC3F7",
+      "side": "right",
+      "image": "https://example.com/war_politicians/char/journalist.png",
+      "voice": "story/war_politicians/voice/journalist.mp3",
+      "moods": {
+        "happy": "https://example.com/war_politicians/char/journalist_happy.png"
+      }
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_war_politicians",
+      "title": "စစ်ပွဲနှင့် နိုင်ငံရေး",
+      "image": "https://example.com/war_politicians/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "war_politicians_start",
+      "type": "chapter_title",
+      "subtitle": "နိုင်ငံရေးသမားတွေ",
+      "next_scene": "war_politicians_s01"
+    },
+    {
+      "id": "war_politicians_s01",
+      "image": "story/war_politicians/bg/war_room.jpg",
+      "video_file": "story/war_politicians/vid/s01.mp4",
+      "sound": "story/war_politicians/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒုတိယကမ္ဘာစစ်ပြီးတဲ့နောက် ငြိမ်းချမ်းရေးကာလမှာ နိုင်ငံရေးသမားတွေ ဘာလုပ်နေလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "သမိုင်းမှာ အဓိကအခြင်းအရာ နှစ်ခုပဲရှိတယ်၊ စစ်ပွဲနဲ့ စစ်ဖြစ်ဖို့ ပြင်ဆင်ခြင်းပါပဲ။"
+        }
+      ],
+      "next_scene": "war_politicians_s02"
+    },
+    {
+      "id": "war_politicians_s02",
+      "image": "story/war_politicians/bg/war_room.jpg",
+      "lines": [
+        {
+          "who": "journalist",
+          "text": "ငြိမ်းချမ်းရေးပြန်ရပြီဆိုတော့ နိုင်ငံရေးသမားတွေ ဘာဆက်လုပ်ကြမလဲ။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "မူဝါဒကွဲလွဲမှု ဖန်တီးမယ်၊ မငြိမ်သက်အောင် လှုံ့ဆော်မယ်၊ လက်နက်ဆန်းတွေ ထုတ်လုပ်မယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "တတိယကမ္ဘာစစ်အတွက် ပြင်ဆင်နေတာ သူတို့လုပ်နေကျ အလုပ်ပဲပေါ့။"
+        }
+      ],
+      "next_scene": "war_politicians_s03"
+    },
+    {
+      "id": "war_politicians_s03",
+      "image": "story/war_politicians/bg/press_room.jpg",
+      "lines": [
+        {
+          "who": "journalist",
+          "text": "တတိယကမ္ဘာစစ်မှာ ဘာတွေဖြစ်လာမလဲဆိုတာ ကြိုပြီး သတင်းပေးနိုင်မလား။"
+        },
+        {
+          "who": "einstein",
+          "text": "တတိယကမ္ဘာစစ်အကြောင်း မမေးပါနဲ့၊ စတုတ္တကမ္ဘာစစ်ကိုတော့ တစ်ချို့တစ်ဝက် ပြောပြနိုင်တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိန်စတိန်း မျက်ဝန်းထဲ မျက်ရည်စို့ပြီး ပြောလိုက်တဲ့စကားက အံ့ဩစရာပဲ။"
+        }
+      ],
+      "next_scene": "war_politicians_s04"
+    },
+    {
+      "id": "war_politicians_s04",
+      "image": "story/war_politicians/bg/study_desk.jpg",
+      "video_file": "story/war_politicians/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "journalist",
+          "text": "ဒါဆို စတုတ္တကမ္ဘာစစ်အကြောင်းပဲ ပြောပြပါ ဆရာကြီး။"
+        },
+        {
+          "who": "einstein",
+          "text": "စတုတ္တကမ္ဘာစစ်က ဘယ်တော့မှ ဖြစ်လာမှာမဟုတ်ဘူး၊ တတိယကမ္ဘာစစ်က နောက်ဆုံးစစ်ပွဲပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "နျူကလီးယားနဲ့ တိုက်ရင် ကျောက်ခေတ်လို တုတ်နဲ့ကျောက်ခဲပဲ ကျန်တော့မယ်လို့ သတိပေးခဲ့တာပါ။"
+        }
+      ],
+      "hint": "သမိုင်းအပိုင်းအခြား ဘယ်နှခုရှိတယ်လို့ ဆိုလဲ။",
+      "next_scene": "war_politicians_q1"
+    },
+    {
+      "id": "war_politicians_q1",
+      "type": "quiz",
+      "question": "ကမ္ဘာသမိုင်းမှာ အပိုင်းအခြားကြီး ဘယ်နှခုရှိလဲ။",
+      "options": [
+        "နှစ်ခုရှိတယ်",
+        "သုံးခုရှိတယ်",
+        "လေးခုရှိတယ်",
+        "ငါးခုရှိတယ်"
+      ],
+      "answer": 0,
+      "hint": "စစ်ပွဲကာလနဲ့ ပြင်ဆင်ချိန် နှစ်ပိုင်းပါ။",
+      "reward_jigsaw": "p_war_politicians:1",
+      "next_scene": "war_politicians_s05"
+    },
+    {
+      "id": "war_politicians_s05",
+      "image": "story/war_politicians/bg/night_sky.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "စစ်အေးကာလနဲ့ ငြိမ်းချမ်းရေးစကားလုံးသုံးပြီး နောက်ဆုံးစစ်ပွဲကြီးအတွက် ပြင်နေကြတယ်။"
+        },
+        {
+          "who": "journalist",
+          "text": "အမှောင်ဆုံးညဟာ အာရုဏ်နီးပြီဆိုပေမဲ့ အာရုဏ်တက်ဖို့ ရှိနိုင်ပါ့မလား။"
+        }
+      ],
+      "summary": "တတိယကမ္ဘာစစ်က ဘယ်လိုစစ်ပွဲမျိုး ဖြစ်မလဲ။",
+      "choices": [
+        {
+          "text": "နောက်ဆုံးစစ်ပွဲကြီး ⚠️",
+          "next_scene": "war_politicians_s06"
+        },
+        {
+          "text": "အစပြုစစ်ပွဲလေး 🏳️",
+          "next_scene": "war_politicians_s05a",
+          "note": "အစပြုစစ်ပွဲတော့ မဟုတ်ဘူး၊ အရာရာပြုန်းတီးစေမယ့် နောက်ဆုံးစစ်ပွဲပါ။"
+        }
+      ]
+    },
+    {
+      "id": "war_politicians_s05a",
+      "image": "story/war_politicians/bg/night_sky.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ အစပြုစစ်ပွဲမဟုတ်ဘူးနော်၊ နောက်ဆုံးစစ်ပွဲကြီး ဖြစ်သွားနိုင်တယ်။"
+        }
+      ],
+      "next_scene": "war_politicians_s06"
+    },
+    {
+      "id": "war_politicians_s06",
+      "image": "story/war_politicians/bg/study_desk.jpg",
+      "lines": [
+        {
+          "who": "einstein",
+          "text": "E=mc² သီအိုရီကို ဖော်ထုတ်ခဲ့ပေမဲ့ အဏုမြူစွမ်းအားကို သူတစ်ဦးတည်း တီထွင်ခဲ့တာ မဟုတ်ဘူး။"
+        },
+        {
+          "who": "narrator",
+          "text": "စတုတ္တကမ္ဘာစစ်မှာတော့ တုတ်တွေ၊ ကျောက်ခဲတွေနဲ့ပဲ တိုက်ကြလိမ့်မယ်တဲ့။"
+        }
+      ],
+      "next_scene": "war_politicians_q2"
+    },
+    {
+      "id": "war_politicians_q2",
+      "type": "quiz",
+      "question": "စတုတ္တကမ္ဘာစစ် ဘယ်တော့မှ ဖြစ်မလာဘူးလို့ ဘယ်သူပြောလဲ။",
+      "options": [
+        "နိုင်ငံရေးသမား",
+        "သတင်းစာဆရာ",
+        "အိန်စတိန်း",
+        "စစ်ဗိုလ်ချုပ်"
+      ],
+      "answer": 2,
+      "hint": "မျက်ရည်စို့ပြီး သတိပေးခဲ့တဲ့ သိပ္ပံပညာရှင်ပါ။",
+      "reward_jigsaw": "p_war_politicians:2",
+      "next_scene": "war_politicians_s07"
+    },
+    {
+      "id": "war_politicians_s07",
+      "image": "story/war_politicians/bg/war_room.jpg",
+      "video_file": "story/war_politicians/vid/s07.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "မတရားမှုတွေ ပိုများအောင် သွေးထိုးတာလည်း နိုင်ငံရေးပရိယာယ်ထဲ ပါဝင်နေတယ်။"
+        },
+        {
+          "who": "journalist",
+          "text": "ငြိမ်းချမ်းရေးဆိုတဲ့ စကားလုံးဟာ မျက်နှာဖုံးစွပ်ထားသလို ဖြစ်နေတာပေါ့။"
+        }
+      ],
+      "next_scene": "war_politicians_q3"
+    },
+    {
+      "id": "war_politicians_q3",
+      "type": "quiz",
+      "question": "ငြိမ်းချမ်းရေးဟာ ဘာကိုဖုံးကွယ်တဲ့ မျက်နှာဖုံးလဲ။",
+      "options": [
+        "မကောင်းမှုကို",
+        "ပျော်ရွှင်မှုကို",
+        "ကုန်သွယ်မှုကို",
+        "ယဉ်ကျေးမှုကို"
+      ],
+      "answer": 0,
+      "hint": "စစ်ပြင်ဆင်မှုနောက်ကွယ်က အမှန်တရားပါ။",
+      "reward_jigsaw": "p_war_politicians:3",
+      "next_scene": "war_politicians_s08"
+    },
+    {
+      "id": "war_politicians_s08",
+      "image": "story/war_politicians/bg/dawn_horizon.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အမှောင်ထုကြီး ပိတ်ဆို့နေချိန်မှာ အာရုဏ်တက်ဖို့ သံသယရှိနေရတယ်။"
+        },
+        {
+          "who": "einstein",
+          "text": "ယဉ်ကျေးမှုဓလေ့ ပျက်စီးမသွားအောင် သတိထားရမယ်။"
+        }
+      ],
+      "next_scene": "war_politicians_q4"
+    },
+    {
+      "id": "war_politicians_q4",
+      "type": "quiz",
+      "question": "စတုတ္တကမ္ဘာစစ်မှာ ဘာနဲ့တိုက်မယ်လို့ သတိပေးခဲ့လဲ။",
+      "options": [
+        "တုတ်နဲ့ကျောက်ခဲ",
+        "ဒုံးကျည်နဲ့သင်္ဘော",
+        "လေယာဉ်နဲ့တင့်ကား",
+        "လေဆာနဲ့စက်ရုပ်"
+      ],
+      "answer": 0,
+      "hint": "ရှေးကျောက်ခေတ်တုန်းက သုံးခဲ့တဲ့အရာတွေပါ။",
+      "reward_jigsaw": "p_war_politicians:4",
+      "next_scene": "war_politicians_s09"
+    },
+    {
+      "id": "war_politicians_s09",
+      "image": "story/war_politicians/bg/dawn_horizon.jpg",
+      "sound": "story/war_politicians/audio/s09.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံရေးပရိယာယ်တွေကြားမှာ အမှန်တရားနဲ့ ငြိမ်းချမ်းမှုကို ခွဲခြားမြင်နိုင်ပါစေ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒီဇာတ်လမ်းလေး ဒီမှာပဲ ပြီးဆုံးသွားပါပြီ။"
+        }
+      ],
+      "next_scene": "war_politicians_end"
+    },
+    {
+      "id": "war_politicians_end",
+      "type": "chapter_end",
+      "subtitle": "ဇာတ်လမ်း ပြီးပါပြီ"
+    }
+  ]
+}
