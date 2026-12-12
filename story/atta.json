@@ -14,7 +14,7 @@
       "name": "မိဘ",
       "color": "#FFB74D",
       "side": "left",
-      "image": "https://example.com/ego_slate/char/parent.png",
+      "image": "https://drive.usercontent.google.com/download?id=11U57uS6frh10dOyccViNOHa6HjvyL0ZT&export=download",
       "voice": "story/ego_slate/voice/parent.mp3",
       "moods": {
         "happy": "https://example.com/ego_slate/char/parent_happy.png"
@@ -25,7 +25,7 @@
       "name": "ကလေးငယ်",
       "color": "#4FC3F7",
       "side": "right",
-      "image": "https://drive.usercontent.google.com/download?id=1lvmmehF0tKr6ig0f2hTT4P_CDbYCRHl1&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1K4t_xFIP0CY0LtzumTaYE60fzz6e4d9c&export=download",
       "voice": "story/ego_slate/voice/child.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "name": "ဆရာ",
       "color": "#81C784",
       "side": "left",
-      "image": "https://example.com/ego_slate/char/teacher.png",
+      "image": "https://drive.usercontent.google.com/download?id=1lvmmehF0tKr6ig0f2hTT4P_CDbYCRHl1&export=download",
       "voice": "story/ego_slate/voice/teacher.mp3"
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "p_ego_slate",
       "title": "သင်ပုန်းနှင့် မျှော်လင့်ချက်",
-      "image": "https://example.com/ego_slate/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1x3Z5cJbrYqARMy4riDKZv0vIOKrzIjUm&export=download",
       "grid": 2
     }
   ],
