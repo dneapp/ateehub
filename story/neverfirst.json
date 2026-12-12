@@ -1,0 +1,328 @@
+{
+  "message": "နယ်ပယ်တိုင်းမှာ ပထမဖြစ်ဖို့နဲ့ လူတိုင်းရဲ့နယ်ပယ်ထဲ တိုးဝင်ဖို့ဆိုတာ မဖြစ်နိုင်ပါဘူး။ အတ္တကိုလျှော့ပြီး ကိုယ့်တည်ရှိမှုကို မှန်မှန်ကန်ကန် နားလည်ခြင်းကသာ ရိုးသားမှုပါ။",
+  "bgm": "story/ego_first/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/ego_first/char/narrator.png",
+      "voice": "story/ego_first/voice/narrator.mp3"
+    },
+    {
+      "id": "ali",
+      "name": "ကပ်စီးယပ်ကလေး",
+      "color": "#FF8A65",
+      "side": "right",
+      "image": "https://example.com/ego_first/char/ali.png",
+      "voice": "story/ego_first/voice/ali.mp3",
+      "moods": {
+        "happy": "https://example.com/ego_first/char/ali_happy.png"
+      }
+    },
+    {
+      "id": "reagan",
+      "name": "ရစ်ဂင်",
+      "color": "#64B5F6",
+      "side": "left",
+      "image": "https://example.com/ego_first/char/reagan.png",
+      "voice": "story/ego_first/voice/reagan.mp3"
+    },
+    {
+      "id": "einstein",
+      "name": "အိုင်စတိုင်း",
+      "color": "#BA68C8",
+      "side": "left",
+      "image": "https://example.com/ego_first/char/einstein.png",
+      "voice": "story/ego_first/voice/einstein.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_ego_first",
+      "title": "အတ္တနှင့် တည်ရှိမှု",
+      "image": "https://example.com/ego_first/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "ego_first_start",
+      "type": "chapter_title",
+      "subtitle": "အတ္တနှင့် နယ်ပယ်",
+      "next_scene": "ego_first_s01"
+    },
+    {
+      "id": "ego_first_s01",
+      "image": "story/ego_first/bg/ring.jpg",
+      "video_file": "story/ego_first/vid/s01.mp4",
+      "sound": "story/ego_first/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူတွေ ဘာလို့ မရိုးသားချင်ရတာလဲ။ အတ္တကြောင့်ပါပဲ။"
+        },
+        {
+          "who": "ali",
+          "text": "သမ္မတဖြစ်လည်း ငါ့ရှေ့မှာတော့ သန်မာတဲ့အားမျိုး မရှိဘူးလေ။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "ခင်ဗျားရှေ့မှာ လူတချို့ သွားနှင့်ခဲ့ပြီးပြီဆိုတာ မမေ့နဲ့နော်။"
+        }
+      ],
+      "next_scene": "ego_first_s02"
+    },
+    {
+      "id": "ego_first_s02",
+      "image": "story/ego_first/bg/ring.jpg",
+      "lines": [
+        {
+          "who": "reagan",
+          "text": "သူ့လက်သီးချက်က အရမ်းပြင်းတာပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "လက်ဝှေ့ဘုရင်ကပ်စီးယပ်ကလေးက ရစ်ဂင်ရဲ့ နှာခေါင်းကို တစ်ချက်ထိုးလိုက်ရင် ဘာဖြစ်မလဲ။"
+        },
+        {
+          "who": "reagan",
+          "text": "နောက်ကောက်ကျပြီး ပြန်ထနိုင်မှာ မဟုတ်တော့ဘူး။"
+        }
+      ],
+      "next_scene": "ego_first_s03"
+    },
+    {
+      "id": "ego_first_s03",
+      "image": "story/ego_first/bg/podium.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံတစ်ခုရဲ့ ဝန်ကြီးချုပ် ဖြစ်နေရင်တောင် အရာရာ မပြီးသေးဘူး။"
+        },
+        {
+          "who": "einstein",
+          "text": "သိပ္ပံနယ်ပယ်မှာ ငါနဲ့ပက်ပင်းတိုးရင် ဘယ်လိုနေမလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "အဲဒီအခါ ဝန်ကြီးချုပ်မဟုတ်တဲ့ လူပုပိစိကလေး ဖြစ်သွားမယ်။"
+        }
+      ],
+      "next_scene": "ego_first_s04"
+    },
+    {
+      "id": "ego_first_s04",
+      "image": "story/ego_first/bg/lab.jpg",
+      "video_file": "story/ego_first/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "einstein",
+          "text": "ကိုယ့်နယ်ပယ်မဟုတ်တဲ့နေရာမှာ အကြီးကြီးလို့ ထင်နေရင် မှားမယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အသက်ဟာ မျက်နှာများတတ်တယ်၊ စောင့်ကြည့်ရအောင်။"
+        }
+      ],
+      "hint": "ထိုးချက်တစ်ခုတည်းနဲ့ ဘာဖြစ်သွားလဲ။",
+      "next_scene": "ego_first_q1"
+    },
+    {
+      "id": "ego_first_q1",
+      "type": "quiz",
+      "question": "ကပ်စီးယပ်ကလေး ထိုးလိုက်ရင် ရစ်ဂင် ဘာဖြစ်မလဲ။",
+      "options": [
+        "ချက်ချင်းပြန်ထမယ်",
+        "နောက်ကောက်ကျပြီး မထနိုင်ဘူး",
+        "လက်ဝှေ့စိန်ခေါ်မယ်",
+        "ပြုံးပြီးလက်ခံမယ်"
+      ],
+      "answer": 1,
+      "hint": "ပြန်ထနိုင်မှာ မဟုတ်တဲ့အခြေအနေ။",
+      "reward_jigsaw": "p_ego_first:1",
+      "next_scene": "ego_first_s05"
+    },
+    {
+      "id": "ego_first_s05",
+      "image": "story/ego_first/bg/hall.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အမေရိကန်သမ္မတဖြစ်ဖြစ် ဝန်ကြီးချုပ်ဖြစ်ဖြစ် နယ်ပယ်တိုင်းမှာ မလွှမ်းမိုးနိုင်ဘူး။"
+        },
+        {
+          "who": "ali",
+          "text": "ကိုယ့်အစွမ်းအစကို သိမ်ငယ်စိတ်မဝင်ဘဲ ရိုးရိုးသားသား လက်ခံပါ။",
+          "mood": "happy"
+        }
+      ],
+      "next_scene": "ego_first_s06"
+    },
+    {
+      "id": "ego_first_s06",
+      "image": "story/ego_first/bg/hall.jpg",
+      "lines": [
+        {
+          "who": "einstein",
+          "text": "လူတိုင်းရဲ့ နယ်ပယ်ထဲ တိုးဝင်ဖို့ ကြိုးစားရင် အမှန်တရားနဲ့ ဝေးသွားမယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကဲ၊ ဝန်ကြီးချုပ်တစ်ယောက် အိုင်စတိုင်းရှေ့ ရောက်သွားရင် ဘာဖြစ်မလဲ။"
+        }
+      ],
+      "next_scene": "ego_first_q2"
+    },
+    {
+      "id": "ego_first_q2",
+      "type": "quiz",
+      "question": "အိုင်စတိုင်းနဲ့ ပက်ပင်းတိုးရင် ဝန်ကြီးချုပ် ဘယ်လိုဖြစ်မလဲ။",
+      "options": [
+        "ပိစိလေးဖြစ်သွားမယ်",
+        "သိပ္ပံပညာရှင်ဖြစ်မယ်",
+        "သမ္မတရာထူးရမယ်",
+        "အင်အားအကြီးဆုံးဖြစ်မယ်"
+      ],
+      "answer": 0,
+      "hint": "အရွယ်အစား သေးငယ်သွားသလို ခံစားရမယ်။",
+      "reward_jigsaw": "p_ego_first:2",
+      "next_scene": "ego_first_s07"
+    },
+    {
+      "id": "ego_first_s07",
+      "image": "story/ego_first/bg/sky.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူတွေ မရိုးသားချင်ကြတဲ့ အကြောင်းရင်းကို ခင်ဗျား ဘယ်လိုမြင်လဲ။"
+        },
+        {
+          "who": "reagan",
+          "text": "ကိုယ့်အားနည်းချက်ကို ဖုံးကွယ်ချင်တဲ့ စိတ်ကြောင့်လည်း ပါမယ်။"
+        }
+      ],
+      "summary": "လူတွေ ဘာကြောင့် မရိုးသားချင်ကြတာလဲ။",
+      "choices": [
+        {
+          "text": "အတ္တကြောင့်ပါပဲ 🎯",
+          "next_scene": "ego_first_s08"
+        },
+        {
+          "text": "အချိန်ပိုနေလို့ပါ ⏳",
+          "next_scene": "ego_first_s07a",
+          "note": "အချိန်ပိုနေလို့တော့ မဟုတ်ဘူး၊ ပိုနက်ရှိုင်းတဲ့အရာရှိတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "ego_first_s07a",
+      "image": "story/ego_first/bg/sky.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ အချိန်ပိုလို့တော့ ဘယ်ဟုတ်မလဲ၊ အတ္တကြောင့်ပါပဲ။"
+        }
+      ],
+      "next_scene": "ego_first_s08"
+    },
+    {
+      "id": "ego_first_s08",
+      "image": "story/ego_first/bg/sky.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အသက်ဟာ မျက်နှာများပြီး နယ်ပယ်တိုင်းမှာ ပထမဖြစ်ဖို့ မဖြစ်နိုင်ဘူး။"
+        },
+        {
+          "who": "einstein",
+          "text": "တည်ရှိမှုဆိုတာ နေရာရွှေ့ပြောင်းသွားတဲ့ အရာမျိုး မဟုတ်ဘူး။"
+        }
+      ],
+      "next_scene": "ego_first_s09"
+    },
+    {
+      "id": "ego_first_s09",
+      "image": "story/ego_first/bg/lab.jpg",
+      "video_file": "story/ego_first/vid/s09.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အထွတ်အထိပ်ရောက်ပြီထင်ရင်တောင် တခြားနယ်ပယ်မှာ ခြားနားချက်ရှိတယ်။"
+        },
+        {
+          "who": "ali",
+          "text": "ကိုယ့်လမ်းကိုယ် မှန်မှန်လျှောက်တာ အကောင်းဆုံးပဲ။"
+        }
+      ],
+      "next_scene": "ego_first_q3"
+    },
+    {
+      "id": "ego_first_q3",
+      "type": "quiz",
+      "question": "လူတွေ မရိုးသားချင်ရခြင်းရဲ့ အဓိကအကြောင်းက ဘာလဲ။",
+      "options": [
+        "အကြောက်တရား",
+        "ပင်ပန်းမှု",
+        "အတ္တကြောင့်",
+        "အထီးကျန်မှု"
+      ],
+      "answer": 2,
+      "hint": "ဇာတ်လမ်းအစမှာ ပြောခဲ့တဲ့ စကားတစ်လုံး။",
+      "reward_jigsaw": "p_ego_first:3",
+      "next_scene": "ego_first_s10"
+    },
+    {
+      "id": "ego_first_s10",
+      "image": "story/ego_first/bg/podium.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူတိုင်းရဲ့ နယ်ပယ်ထဲ တိုးဝင်ဖို့ ကြိုးစားနေရင် မောလာလိမ့်မယ်။"
+        },
+        {
+          "who": "reagan",
+          "text": "နယ်ပယ်တိုင်းမှာ ပထမဖြစ်ဖို့ဆိုတာ လုံးဝ မဖြစ်နိုင်ပါဘူး။"
+        }
+      ],
+      "next_scene": "ego_first_q4"
+    },
+    {
+      "id": "ego_first_q4",
+      "type": "quiz",
+      "question": "နယ်ပယ်တိုင်းမှာ ဘာဖြစ်ဖို့ လုံးဝ မဖြစ်နိုင်ဘူးလဲ။",
+      "options": [
+        "ပထမဖြစ်ဖို့",
+        "စကားပြောဖို့",
+        "အလုပ်လုပ်ဖို့",
+        "ခရီးသွားဖို့"
+      ],
+      "answer": 0,
+      "hint": "အမြင့်ဆုံးနေရာကို ဆိုလိုတယ်။",
+      "reward_jigsaw": "p_ego_first:4",
+      "next_scene": "ego_first_s11"
+    },
+    {
+      "id": "ego_first_s11",
+      "image": "story/ego_first/bg/sky.jpg",
+      "sound": "story/ego_first/audio/s11.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "တည်ရှိမှုဆိုတာ အဲဒီလို ရွှေ့ပြောင်းသွားတာမျိုး မဟုတ်ပါဘူး။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကိုယ့်တည်ရှိမှုကို ကိုယ်တိုင် နားလည်ပြီး ရိုးသားစွာ နေထိုင်ကြပါစို့။"
+        }
+      ],
+      "next_scene": "ego_first_end"
+    },
+    {
+      "id": "ego_first_end",
+      "type": "chapter_end",
+      "subtitle": "ဇာတ်လမ်း ပြီးပါပြီ"
+    }
+  ]
+}
