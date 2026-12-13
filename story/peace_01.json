@@ -46,7 +46,7 @@
     },
     {
       "id": "war_politicians_s01",
-      "image": "story/war_politicians/bg/war_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=17XLi9tgcC-SIYqlli3DuA4ocmUiZN500&export=download",
       "video_file": "story/war_politicians/vid/s01.mp4",
       "sound": "story/war_politicians/audio/s01.mp3",
       "lines": [
@@ -63,7 +63,7 @@
     },
     {
       "id": "war_politicians_s02",
-      "image": "story/war_politicians/bg/war_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=13EJJ_2_jeC6pYdFNnxJNnquPhfgI6gpE&export=download",
       "lines": [
         {
           "who": "journalist",
@@ -83,7 +83,7 @@
     },
     {
       "id": "war_politicians_s03",
-      "image": "story/war_politicians/bg/press_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1lXSrmZfdmxcwA4Eg3Q69Qc35xzNuAs3_&export=download",
       "lines": [
         {
           "who": "journalist",
@@ -102,7 +102,7 @@
     },
     {
       "id": "war_politicians_s04",
-      "image": "story/war_politicians/bg/study_desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=16yvzz0rUm1MPOspwwyBmJOuMHsardPTN&export=download",
       "video_file": "story/war_politicians/vid/s04.mp4",
       "lines": [
         {
@@ -138,7 +138,7 @@
     },
     {
       "id": "war_politicians_s05",
-      "image": "story/war_politicians/bg/night_sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Kzc34VHqUcyh3Thm4KmvzfXpZkYGXvO2&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -164,7 +164,7 @@
     },
     {
       "id": "war_politicians_s05a",
-      "image": "story/war_politicians/bg/night_sky.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Kzc34VHqUcyh3Thm4KmvzfXpZkYGXvO2&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -175,7 +175,7 @@
     },
     {
       "id": "war_politicians_s06",
-      "image": "story/war_politicians/bg/study_desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=16yvzz0rUm1MPOspwwyBmJOuMHsardPTN&export=download",
       "lines": [
         {
           "who": "einstein",
@@ -205,7 +205,7 @@
     },
     {
       "id": "war_politicians_s07",
-      "image": "story/war_politicians/bg/war_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=17XLi9tgcC-SIYqlli3DuA4ocmUiZN500&export=download",
       "video_file": "story/war_politicians/vid/s07.mp4",
       "lines": [
         {
@@ -236,7 +236,7 @@
     },
     {
       "id": "war_politicians_s08",
-      "image": "story/war_politicians/bg/dawn_horizon.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1-CW5KfKprIEWCHIbMyrA6wuMLBrEViiD&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -266,7 +266,7 @@
     },
     {
       "id": "war_politicians_s09",
-      "image": "story/war_politicians/bg/dawn_horizon.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1-CW5KfKprIEWCHIbMyrA6wuMLBrEViiD&export=download",
       "sound": "story/war_politicians/audio/s09.mp3",
       "lines": [
         {
