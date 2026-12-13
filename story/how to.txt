@@ -31,8 +31,8 @@ SAMPLE MEDIA (always include all, exactly in this pattern)
 - every character "image": "https://example.com/ID/char/CHARACTER.png"; "voice": "story/ID/voice/CHARACTER.mp3"
 - "moods": at most ONE mood per character and at most 4 moods in the whole story, only for the most expressive characters (others get none): {"happy": "https://example.com/ID/char/CHARACTER_happy.png"}; every "mood" used in a line must be a key there, and other characters get no "moods" and no "mood" fields. The narrator never gets "moods" (his picture is made separately).
 - puzzle "image": "https://example.com/ID/puzzle.jpg"
-- KEY-MOMENT scenes (at most 3 in the whole story: the opening, the scene right before each quiz or choice, the climax): "image": "story/ID/bg/PLACE.jpg" (one of the 5 background pictures) AND "video_file": "story/ID/vid/sNN.mp4" (NN = the scene number; sample path I replace later, the picture is shown until my video exists). Choose moments with something to look at.
-- every other dialogue and choice scene: "image": "story/ID/bg/PLACE.jpg", from at most 5 place names in the whole story, reusing the path for scenes in the same place.
+- KEY-MOMENT scenes (at most 3 in the whole story: the opening, the scene right before each quiz or choice, the climax): "image": "https://example.com/ID/bg/PLACE.jpg" (one of the 5 background pictures) AND "video_file": "story/ID/vid/sNN.mp4" (NN = the scene number; sample path I replace later, the picture is shown until my video exists). Choose moments with something to look at.
+- every other dialogue and choice scene: "image": "https://example.com/ID/bg/PLACE.jpg", from at most 5 place names in the whole story, reusing the path for scenes in the same place.
 - "video_file" appears ONLY in the key-moment scenes above, never in other scenes.
 - "sound": "story/ID/audio/s01.mp3" on a few scenes where a sound effect fits
 
@@ -63,12 +63,12 @@ SHAPE EXAMPLE (structure only, never copy its text or its id "xx")
     {"id": "xx_start", "type": "chapter_title", "subtitle": "ခေါင်းစဉ်", "next_scene": "xx_s01"},
     {"id": "xx_s01", "image": "story/xx/img/s01.jpg", "video_file": "story/xx/vid/s01.mp4", "sound": "story/xx/audio/s01.mp3", "hint": "အရိပ်အမြွက်",
      "lines": [{"who": "narrator", "text": "စာကြောင်း"}, {"who": "boy", "text": "စကား", "mood": "happy"}], "next_scene": "xx_s02"},
-    {"id": "xx_s02", "image": "story/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
+    {"id": "xx_s02", "image": "https://example.com/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
      "choices": [
        {"text": "အမှန်လမ်း", "next_scene": "xx_q1"},
        {"text": "အမှားလမ်း", "next_scene": "xx_s02a", "note": "ဘာကြောင့် မှားလဲ"}
      ]},
-    {"id": "xx_s02a", "image": "story/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
+    {"id": "xx_s02a", "image": "https://example.com/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
     {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "reward_jigsaw": "p_xx:1", "next_scene": "xx_end"},
     {"id": "xx_end", "type": "chapter_end", "subtitle": "ပြီးပါပြီ"}
   ]
@@ -123,7 +123,3 @@ Rules:
 
 =========== ဇာတ်လမ်း (ဒီအောက်မှာ paste၊ id / ပုံ style ပေးချင်ရင် ထိပ်ဆုံးမှာ ရေး) ===========
 
-EXISTING CHARACTERS:
-(အပိုင်း ၁ ရဲ့ JSON ထဲက "characters": [ ... ] ကို ဒီအတိုင်း ကူးထည့်)
-
-EXISTING BACKGROUNDS:
