@@ -187,8 +187,8 @@
   },
   "screenshot_block": false,
   "update": {
-    "version": 4,
-    "name": "4.1",
+    "version": 5,
+    "name": "5.0",
     "url": "apk/update.apk",
     "notes": "စာပြင်ထားတယ်",
     "notes_en": "Text fixes",
@@ -432,7 +432,7 @@
     "enc:p3Jbk3NH/wictLw096Qt48seY0irrgZCyK9S4x+uYoxDgLO17KN4oVMuAqXvHUmY": {
       "value": "w1:N0yGInC3ReRhXwZy3QuUGsMc6ADbQWTJI2A8v30iUQxQwmnC+2ehNjKendk=",
       "keys": [
-        "tort",
+        "tarot",
         "quiz",
         "qplay",
         "storyv",
