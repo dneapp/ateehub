@@ -6,7 +6,7 @@
       "id": "narrator",
       "name": "လေဒီဟဂ်မြန်မာ",
       "color": "#CFD8DC",
-      "image": "https://example.com/war_politicians/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1hJqBdV0n8yrxBlNsTRUDSjBUyv2HGlP3&export=download",
       "voice": "story/war_politicians/voice/narrator.mp3"
     },
     {
@@ -14,7 +14,7 @@
       "name": "အိန်စတိန်း",
       "color": "#BA68C8",
       "side": "left",
-      "image": "https://example.com/war_politicians/char/einstein.png",
+      "image": "https://drive.usercontent.google.com/download?id=1sDgD-L4tekP55QIfxVTEflU43Ig5Ul44&export=download",
       "voice": "story/war_politicians/voice/einstein.mp3"
     },
     {
@@ -22,10 +22,10 @@
       "name": "သတင်းစာဆရာ",
       "color": "#4FC3F7",
       "side": "right",
-      "image": "https://example.com/war_politicians/char/journalist.png",
+      "image": "https://drive.usercontent.google.com/download?id=1ZYwdsVDBrczODwVH39WrC1ASfurnbRGA&export=download",
       "voice": "story/war_politicians/voice/journalist.mp3",
       "moods": {
-        "happy": "https://example.com/war_politicians/char/journalist_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1k4G1zGLprI5UVvdJ3_fCyfTv5j4OT0dh&export=download"
       }
     }
   ],
@@ -33,7 +33,7 @@
     {
       "id": "p_war_politicians",
       "title": "စစ်ပွဲနှင့် နိုင်ငံရေး",
-      "image": "https://example.com/war_politicians/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_om9UXicCe9bW2Z_HMJFu68BCIibICrn&export=download",
       "grid": 2
     }
   ],
