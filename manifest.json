@@ -187,14 +187,14 @@
   },
   "screenshot_block": false,
   "update": {
-    "version": 4,
+    "version":  5,
     "name": "5.0",
     "url": "apk/update.apk",
     "notes": "စာပြင်ထားတယ်",
     "notes_en": "Text fixes",
     "enabled": true,
     "cancel": false,
-    "min_version": 4,
+    "min_version": 5,
     "size": "10 MB",
     "sha256": "",
     "web_url": ""
