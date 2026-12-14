@@ -45,7 +45,13 @@ SCENES (ids like ID_s01, all unique; the first in the list is the start)
 A) Title (first): "type": "chapter_title", "subtitle", "next_scene"
 B) Dialogue: no "type". "lines": [{"who", "text", "mood" (optional)}], "hint" (on some), "next_scene"
 C) Choice (at least one): a dialogue scene with "summary" (the question) and "choices": [{"text", "next_scene", "note"}] instead of "next_scene"
-D) Quiz: "type": "quiz", "question", "options", "answer" (0-3), "hint", "reward_jigsaw", "next_scene"
+D) Quiz: "type": "quiz", "question", "options", "answer" (0-3), "hint", "from_scene", "reward_jigsaw", "next_scene"
+   "from_scene" = the id of the ordinary story scene (dialogue or choice scene) where the reader was TOLD the correct answer. Rules:
+   - It must be an id that exists in this same file, copied exactly.
+   - It must NOT be a quiz id, the title scene, a map scene or the ending.
+   - It must come BEFORE this quiz in the story order, never after it.
+   - If the answer is shown in several scenes, pick the first scene where it is clearly stated.
+   - Never invent an id. If unsure, use the dialogue scene right before the quiz's lead-in scene.
 E) Map (one, only if the story has two or more places or things to look at): "type": "map", "subtitle", "nodes": [{"label", "x": 10-90, "y": 20-80, "next_scene"}]; every node leads to a short scene that returns to the main story
 F) Ending (last): "type": "chapter_end", "subtitle"; the only scene without "next_scene"
 
@@ -69,7 +75,7 @@ SHAPE EXAMPLE (structure only, never copy its text or its id "xx")
        {"text": "အမှားလမ်း", "next_scene": "xx_s02a", "note": "ဘာကြောင့် မှားလဲ"}
      ]},
     {"id": "xx_s02a", "image": "https://example.com/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
-    {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "reward_jigsaw": "p_xx:1", "next_scene": "xx_end"},
+    {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "from_scene": "xx_s01", "reward_jigsaw": "p_xx:1", "next_scene": "xx_end"},
     {"id": "xx_end", "type": "chapter_end", "subtitle": "ပြီးပါပြီ"}
   ]
 }
@@ -103,7 +109,7 @@ Example entry:
 
 OUTPUT
 - Write the complete JSON first and close its code block. Only then the other two blocks. Never mix them: art prompts, titles, notes and --ar must never appear inside the JSON, and no extra keys.
-- Check before writing: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene reachable, every "who" defined.
+- Check before writing: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene reachable, every "who" defined, every quiz "from_scene" is an existing non-quiz scene id that appears earlier in the story than that quiz.
 - Reply with three labelled code blocks and no other text:
   1) "story/ID.json (whole file)": the story JSON
   2) "add inside stories [ ] of the list file": {"id": "ID", "title": "...", "file": "story/ID.json", "v": 1, "cover": "https://example.com/ID/cover.jpg", "cover_v": 1, "credit": ""}
@@ -122,4 +128,3 @@ Rules:
 ("next" always means the next picture. "ဆက်" is only for continuing a long text reply.)
 
 =========== ဇာတ်လမ်း (ဒီအောက်မှာ paste၊ id / ပုံ style ပေးချင်ရင် ထိပ်ဆုံးမှာ ရေး) ===========
-
