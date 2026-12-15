@@ -1,196 +1,219 @@
 {
-  "title": "စာဖတ်ကြပါ",
-
-  "video_enc": false,
-  "stories": [
-       {
-      "id": "stosho",
-      "title": "အိုရှိုး ဆိုတာ ဘယ်သူလဲ",
-      "file": "story/oshogemini.json",
-      "v": 1,
-      "level": "၁၆+",
-      "rating": 4.0,
-      "tags": ["သမိုင်းကြောင်း", "ဇာတ်ကြောင်း"],
-      "teaser": "အိုရှိုးကို နိုင်ငံ ၂၁ ခုက ပိတ်ပင်ခြင်း",
-      "intro": "အိုရှိုးကို နိုင်ငံ ၂၁ ခုက ဝင်ခွင့်မပေးခဲ့ပါဘူး။ ဘာကြောင့်လဲ၊ ဘယ်လိုလူလဲ ဆိုတာ ဇာတ်လမ်းထဲမှာ ကြည့်ရအောင်။",
-      "group": "လူ့အနွယ်တွေ",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=13yXseCQ_1MTxU8Wh2ZbDXm3Z6z1fuBaJ&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio\nဘာသာပြန်သူ - ရဲထိုက်"
-    },
-    {
-      "id": "never",
-      "title": "ပထမဆိုတာ မရှိပါဘူး",
-      "file": "story/neverfirst.json",
-      "v": 1,
-      "level": "၁၄+",
-      "rating": 4.2,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1gbyQYb7tZ6ipXmK5VGMRImiKEv74hqRI&export=download",
-      "cover_v": 2,
-      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
-    },
-    {
-      "id": "c02",
-      "title": "မိုးခါးရေ ပေါ်ပင်ဆိုတာ",
-      "file": "story/c02.json",
-      "v": 1,
-      "level": "လူလတ်",
-      "rating": 4.8,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1wiw2xQafcOdaZfGbuW3sWOhN6tKuP66Z&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
-    },
-    {
-      "id": "c03",
-      "title": "အပိုင်း (၁)",
-      "file": "story/c03.json",
-      "v": 1,
-      "series": "နိုင်ငံရေး သမားတွေ ဘာလုပ်လဲ",
-      "level": "၁၆+",
-      "rating": 4.7,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
-    },
-    {
-      "after": "c03",
-      "id": "c04",
-      "title": "အပိုင်း (၂)",
-      "file": "story/c04.json",
-      "v": 1,
-      "level": "လူလတ်",
-      "rating": 4.8,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
-    },
-    {
-      "after": "c04",
-      "id": "c05",
-      "title": "အပိုင်း (၃)",
-      "file": "story/c05.json",
-      "v": 1,
-      "level": "လူလတ်",
-      "rating": 4.8,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
-    },
-    {
-      "after": "c05",
-      "id": "c06",
-      "title": "အပိုင်း (၄)",
-      "file": "story/c06.json",
-      "v": 1,
-      "level": "လူလတ်",
-      "rating": 4.8,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
-    },
-    {
-      "after": "c06",
-      "id": "c07",
-      "title": "ဇာတ်သိမ်းပိုင်း",
-      "file": "story/c07.json",
-      "v": 1,
-      "level": "လူလတ်",
-      "rating": 4.8,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
-    },
-    {
-      "id": "atta",
-      "title": "အတ္တထဲက ထွက်ပါ",
-      "file": "story/atta.json",
-      "v": 1,
-      "level": "လူလတ်",
-      "rating": 4.8,
-      "tags": ["သတိပေးချက်"],
-      "teaser": "",
-      "intro": "",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1Y6QNqMPiwakHCsZ3uS8Jfv7s8R_pNq02&export=download",
-      "cover_v": 2,
-      "credit": "ဇာတ်လမ်း - (လူ့အတ္တ)\nပုံ - (снежинка)\nတေး - (စာအုပ်မှ)"
-    },
-    {
-      "id": "vango",
-      "title": "မူရင်းကို လေးစားပါ",
-      "file": "story/vango.json",
-      "v": 1,
-      "level": "၁၀+",
-      "rating": 4.8,
-      "tags": ["မူရင်းကိုလေးစားပါ"],
-      "teaser": "ဗန်းဆန့်ဗန်ဂိုးဆို သူလည်း သူများရဲ့ အနုပညာကို တုပဖူးပါတယ်။",
-      "intro": "ဗင်းဆန့်ဆို သူကူးယူကြောင်း ဝန်ခံရဲသလို ကျွန်မတို့လဲ ကူးယူမိရင် မူရင်းက ဘယ်သူပါလို့ ဝန်ခံလိုက်ရုံနဲ့ အပြစ် မကြီးလှပါဘူး။",
-      "group": "လေဒီဟဂ်မြန်မာ",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1w0H4sKsLx7TPqDnDIx8bC65YmXVavxNt&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
-    },
-    {
-      "id": "dhamma01",
-      "title": "အစဆိုတာ မသိခြင်းက",
-      "file": "story/dhamma01.json",
-      "v": 1,
-      "level": "၁၆+",
-      "rating": 4.8,
-      "tags": ["ပရမတ်အမြင်များ"],
-      "teaser": "လောကကြီး ဘယ်ကစလဲ",
-      "intro": "ဘာသာတရားတိုင်းဟာ သူနည်းသူ့ဟန်နဲ့ ဆုံးဖြတ် သုံးသတ်နေကြတာပါပဲ။ ဗုဒ္ဓဓမ္မအရ အဝိဇ္ဇာ ဆိုတဲ့ မသိခြင်းက လောကကြီး အစပါပဲနဲ့ အဆင့်မြင့် အသိတရားများ",
-      "enc": false,
-      "cover": "enc:0DSZnNYRoCg4AGzbRIYY8SpG7hYzJ6K1aZUogrIm+Ybmv8ZWJ7tHPmXZUWwgAJ92GR4HvveNE1qAlx6hekAf5PK79efLk9WQwTu9j9RQ4dCCL5+B6UmZXjYysG3Zh0qoRUt3M1QKK3V13efYzI3/7tMcnJ0sn/tT0MK5wgsZWio=",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - (ဗုဒ္ဓဟောကြားချက်များမှ)\nပုံ - (ဦးဦးအတီး)\nတေး - (suno)\ncredit - ပါချုပ်ဆရာတော် ဒေါက်တာအရှင်နန္ဒမာလာဘိဝံသ"
-    },
-{
-      "id": "ladyhugmm01",
-      "title": "ကာလုနဲ့ဗေဒင်",
-      "file": "story/ladyhugmm01.json",
-      "v": 1,
-      "level": "၁၂+",
-      "rating": 3.0,
-      "tags": ["ဗေဒင်ကိုယုံသင့်လား"],
-      "teaser": "ဗေဒင်ဆိုတာ ယုံစရာလား တွက်စရာလား မေးစရာလား",
-      "intro": "ရှေးပဝေသဏီကတည်းက ယူဆမှု အမျိုးမျိုးတွေနဲ့ လူသားမျိုးနွယ်တွေဟာ ယုံကြည်ရာကို ရှာကြရင်း ယုံကြည်တာကို လုပ်ကြရင်း ယုံကြည်သင့်တာ ယုံကြရင်း",
-      "group": "ဖြစ်ရပ်မှန်များ",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1ZJ6dqxl9_ADX-dhrVzyB8kGcOpoguMzk&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
-}
-
-  ]
+	"title": "စာဖတ်ကြပါ",
+	"video_enc": false,
+	"stories": [
+		{
+			"id": "stosho",
+			"title": "အိုရှိုး ဆိုတာ ဘယ်သူလဲ",
+			"file": "story/oshogemini.json",
+			"v": 1,
+			"level": "၁၆+",
+			"rating": 4.0,
+			"tags": [
+				"သမိုင်းကြောင်း",
+				"ဇာတ်ကြောင်း"
+			],
+			"teaser": "အိုရှိုးကို နိုင်ငံ ၂၁ ခုက ပိတ်ပင်ခြင်း",
+			"intro": "အိုရှိုးကို နိုင်ငံ ၂၁ ခုက ဝင်ခွင့်မပေးခဲ့ပါဘူး။ ဘာကြောင့်လဲ၊ ဘယ်လိုလူလဲ ဆိုတာ ဇာတ်လမ်းထဲမှာ ကြည့်ရအောင်။",
+			"group": "လူ့အနွယ်တွေ",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=13yXseCQ_1MTxU8Wh2ZbDXm3Z6z1fuBaJ&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio\nဘာသာပြန်သူ - ရဲထိုက်"
+		},
+		{
+			"id": "never",
+			"title": "ပထမဆိုတာ မရှိပါဘူး",
+			"file": "story/neverfirst.json",
+			"v": 1,
+			"level": "၁၄+",
+			"rating": 4.2,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1gbyQYb7tZ6ipXmK5VGMRImiKEv74hqRI&export=download",
+			"cover_v": 2,
+			"credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+		},
+		{
+			"id": "c02",
+			"title": "မိုးခါးရေ ပေါ်ပင်ဆိုတာ",
+			"file": "story/c02.json",
+			"v": 1,
+			"level": "လူလတ်",
+			"rating": 4.8,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1wiw2xQafcOdaZfGbuW3sWOhN6tKuP66Z&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+		},
+		{
+			"id": "c03",
+			"title": "အပိုင်း (၁)",
+			"file": "story/c03.json",
+			"v": 1,
+			"series": "နိုင်ငံရေး သမားတွေ ဘာလုပ်လဲ",
+			"level": "၁၆+",
+			"rating": 4.7,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+		},
+		{
+			"after": "c03",
+			"id": "c04",
+			"title": "အပိုင်း (၂)",
+			"file": "story/c04.json",
+			"v": 1,
+			"level": "လူလတ်",
+			"rating": 4.8,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+		},
+		{
+			"after": "c04",
+			"id": "c05",
+			"title": "အပိုင်း (၃)",
+			"file": "story/c05.json",
+			"v": 1,
+			"level": "လူလတ်",
+			"rating": 4.8,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+		},
+		{
+			"after": "c05",
+			"id": "c06",
+			"title": "အပိုင်း (၄)",
+			"file": "story/c06.json",
+			"v": 1,
+			"level": "လူလတ်",
+			"rating": 4.8,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+		},
+		{
+			"after": "c06",
+			"id": "c07",
+			"title": "ဇာတ်သိမ်းပိုင်း",
+			"file": "story/c07.json",
+			"v": 1,
+			"level": "လူလတ်",
+			"rating": 4.8,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+		},
+		{
+			"id": "atta",
+			"title": "အတ္တထဲက ထွက်ပါ",
+			"file": "story/atta.json",
+			"v": 1,
+			"level": "လူလတ်",
+			"rating": 4.8,
+			"tags": [
+				"သတိပေးချက်"
+			],
+			"teaser": "",
+			"intro": "",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1Y6QNqMPiwakHCsZ3uS8Jfv7s8R_pNq02&export=download",
+			"cover_v": 2,
+			"credit": "ဇာတ်လမ်း - (လူ့အတ္တ)\nပုံ - (снежинка)\nတေး - (စာအုပ်မှ)"
+		},
+		{
+			"id": "vango",
+			"title": "မူရင်းကို လေးစားပါ",
+			"file": "story/vango.json",
+			"v": 1,
+			"level": "၁၀+",
+			"rating": 4.8,
+			"tags": [
+				"မူရင်းကိုလေးစားပါ"
+			],
+			"teaser": "ဗန်းဆန့်ဗန်ဂိုးဆို သူလည်း သူများရဲ့ အနုပညာကို တုပဖူးပါတယ်။",
+			"intro": "ဗင်းဆန့်ဆို သူကူးယူကြောင်း ဝန်ခံရဲသလို ကျွန်မတို့လဲ ကူးယူမိရင် မူရင်းက ဘယ်သူပါလို့ ဝန်ခံလိုက်ရုံနဲ့ အပြစ် မကြီးလှပါဘူး။",
+			"group": "လေဒီဟဂ်မြန်မာ",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1w0H4sKsLx7TPqDnDIx8bC65YmXVavxNt&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+		},
+		{
+			"id": "dhamma01",
+			"title": "အစဆိုတာ မသိခြင်းက",
+			"file": "story/dhamma01.json",
+			"v": 1,
+			"level": "၁၆+",
+			"rating": 4.8,
+			"tags": [
+				"ပရမတ်အမြင်များ"
+			],
+			"teaser": "လောကကြီး ဘယ်ကစလဲ",
+			"intro": "ဘာသာတရားတိုင်းဟာ သူနည်းသူ့ဟန်နဲ့ ဆုံးဖြတ် သုံးသတ်နေကြတာပါပဲ။ ဗုဒ္ဓဓမ္မအရ အဝိဇ္ဇာ ဆိုတဲ့ မသိခြင်းက လောကကြီး အစပါပဲနဲ့ အဆင့်မြင့် အသိတရားများ",
+			"enc": false,
+			"cover": "enc:0DSZnNYRoCg4AGzbRIYY8SpG7hYzJ6K1aZUogrIm+Ybmv8ZWJ7tHPmXZUWwgAJ92GR4HvveNE1qAlx6hekAf5PK79efLk9WQwTu9j9RQ4dCCL5+B6UmZXjYysG3Zh0qoRUt3M1QKK3V13efYzI3/7tMcnJ0sn/tT0MK5wgsZWio=",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - (ဗုဒ္ဓဟောကြားချက်များမှ)\nပုံ - (ဦးဦးအတီး)\nတေး - (suno)\ncredit - ပါချုပ်ဆရာတော် ဒေါက်တာအရှင်နန္ဒမာလာဘိဝံသ"
+		},
+		{
+			"id": "ladyhugmm01",
+			"title": "ကာလုနဲ့ဗေဒင်",
+			"file": "story/ladyhugmm01.json",
+			"v": 1,
+			"level": "၁၂+",
+			"rating": 3.0,
+			"tags": [
+				"ဗေဒင်ကိုယုံသင့်လား"
+			],
+			"teaser": "ဗေဒင်ဆိုတာ ယုံစရာလား တွက်စရာလား မေးစရာလား",
+			"intro": "ရှေးပဝေသဏီကတည်းက ယူဆမှု အမျိုးမျိုးတွေနဲ့ လူသားမျိုးနွယ်တွေဟာ ယုံကြည်ရာကို ရှာကြရင်း ယုံကြည်တာကို လုပ်ကြရင်း ယုံကြည်သင့်တာ ယုံကြရင်း",
+			"group": "ဖြစ်ရပ်မှန်များ",
+			"enc": false,
+			"cover": "https://drive.usercontent.google.com/download?id=1ZJ6dqxl9_ADX-dhrVzyB8kGcOpoguMzk&export=download",
+			"cover_v": 1,
+			"credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+		}
+	]
 }
