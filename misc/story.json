@@ -1,5 +1,6 @@
 {
-  "title": "စာဖတ်ပါ",
+  "title": "စာဖတ်ကြပါ",
+
   "video_enc": false,
   "stories": [
        {
@@ -173,6 +174,23 @@
       "cover": "enc:mVz1jCVs6VH+L8sPjFkr4wUwEhFsCdoi1HDJsf/v4IMt9kSzaq93MFgwvod4y0xcodgiJzZJqh+hFJzbPHVyuffAwnyJUKQqPD7PQ0iRHZ+V8iemUDQAcedoqTh82jRyuy9guoWnCpJ1Ix7EGrWi8k7PAoGOj4EAV69rMIDYycE=",
       "cover_v": 1,
       "credit": "ဇာတ်လမ်း - (ဗုဒ္ဓဟောကြားချက်များမှ)\nပုံ - (ဦးဦးအတီး)\nတေး - (suno)\ncredit - ပါချုပ်ဆရာတော် ဒေါက်တာအရှင်နန္ဒမာလာဘိဝံသ"
-    }
+    },
+{
+      "id": "ladyhugmm01",
+      "title": "ကာလုနဲ့ဗေဒင်",
+      "file": "story/ladyhugmm01.json",
+      "v": 1,
+      "level": "၁၂+",
+      "rating": 3.0,
+      "tags": ["ဗေဒင်ကိုယုံသင့်လား"],
+      "teaser": "ဗေဒင်ဆိုတာ ယုံစရာလား တွက်စရာလား မေးစရာလား",
+      "intro": "ရှေးပဝေသဏီကတည်းက ယူဆမှု အမျိုးမျိုးတွေနဲ့ လူသားမျိုးနွယ်တွေဟာ ယုံကြည်ရာကို ရှာကြရင်း ယုံကြည်တာကို လုပ်ကြရင်း ယုံကြည်သင့်တာ ယုံကြရင်း",
+      "group": "ဖြစ်ရပ်မှန်များ",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1ZJ6dqxl9_ADX-dhrVzyB8kGcOpoguMzk&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+}
+
   ]
 }
