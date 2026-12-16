@@ -151,15 +151,15 @@
       "file": "story/atta.json",
       "v": 1,
       "level": "လူလတ်",
-      "rating": 4.0,
+      "rating": 4.1,
       "tags": [
         "သတ်မှတ်ချက်တိုင်းလား"
       ],
-      "teaser": "",
-      "intro": "",
+      "teaser": "မိဘတွေရဲ့ အတ္တ",
+      "intro": "သက်ရောက်မှုက မထင်မှတ်ပဲ ကြီးလာရင်း အတ္တတွေထဲမှာ ပိတ်မိနေတက်ကြပါတယ်။ မိမိလည်း ထိုသို့ဖြစ်နေပြီလား",
       "enc": false,
       "cover": "https://drive.usercontent.google.com/download?id=1Y6QNqMPiwakHCsZ3uS8Jfv7s8R_pNq02&export=download",
-      "cover_v": 2,
+      "cover_v": 1,
       "credit": "ဇာတ်လမ်း - (လူ့အတ္တ)\nပုံ - (снежинка)\nတေး - (စာအုပ်မှ)"
     },
     {
