@@ -52,12 +52,12 @@
       "locked": false
     }
   ],
-  "story": {
-    "file": "misc/story.json",
-    "v": 3,
-    "encrypted": false,
-    "locked": true
-  },
+
+"story": { "file": "misc/story.json", "v": 1, "encrypted": false, "locked": true },
+"story_more": [
+  { "file": "misc/story_p1.json", "v": 1, "encrypted": false, "locked": true }
+],
+
   "calendar": [
     {
       "id": "holidays",
