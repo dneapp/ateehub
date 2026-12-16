@@ -7,7 +7,7 @@
       "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
       "image": "https://drive.usercontent.google.com/download?id=1hJqBdV0n8yrxBlNsTRUDSjBUyv2HGlP3&export=download",
-      "voice": "story/war_politicians/voice/narrator.mp3"
+      "voice": "auds/f01.mp3"
     },
     {
       "id": "einstein",
@@ -15,7 +15,7 @@
       "color": "#BA68C8",
       "side": "left",
       "image": "https://drive.usercontent.google.com/download?id=1sDgD-L4tekP55QIfxVTEflU43Ig5Ul44&export=download",
-      "voice": "story/war_politicians/voice/einstein.mp3"
+      "voice": "auds/m01.mp3"
     },
     {
       "id": "journalist",
@@ -23,7 +23,7 @@
       "color": "#4FC3F7",
       "side": "right",
       "image": "https://drive.usercontent.google.com/download?id=1ZYwdsVDBrczODwVH39WrC1ASfurnbRGA&export=download",
-      "voice": "story/war_politicians/voice/journalist.mp3",
+      "voice": "auds/m02.mp3",
       "moods": {
         "happy": "https://drive.usercontent.google.com/download?id=1k4G1zGLprI5UVvdJ3_fCyfTv5j4OT0dh&export=download"
       }
@@ -48,7 +48,7 @@
       "id": "war_politicians_s01",
       "image": "https://drive.usercontent.google.com/download?id=17XLi9tgcC-SIYqlli3DuA4ocmUiZN500&export=download",
       "video_file": "story/war_politicians/vid/s01.mp4",
-      "sound": "story/war_politicians/audio/s01.mp3",
+      "sound": "auds/f02.mp3",
       "lines": [
         {
           "who": "narrator",
@@ -267,7 +267,7 @@
     {
       "id": "war_politicians_s09",
       "image": "https://drive.usercontent.google.com/download?id=1-CW5KfKprIEWCHIbMyrA6wuMLBrEViiD&export=download",
-      "sound": "story/war_politicians/audio/s09.mp3",
+      "sound": "auds/f03.mp3",
       "lines": [
         {
           "who": "narrator",
