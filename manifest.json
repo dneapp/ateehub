@@ -246,8 +246,17 @@
       "action_type": "tab",
       "action_target": "lessons",
       "encrypted": false
+    },
+{
+      "id": "b6",
+      "image": "https://drive.usercontent.google.com/download?id=1utGAhnlWZOicsVK9-PDRXf46MXrYFFy1&export=download",
+      "title": "စာရင်းတွေလုပ်မယ်",
+      "encrypted": false,
+      "action_type": "act",
+      "action_target": "rone:long"
     }
   ],
+
   "files": [
     {
       "name": "docs/hypno_mm.md",
