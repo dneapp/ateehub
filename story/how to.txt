@@ -8,6 +8,7 @@ Do not transcribe the story. Re-stage it as a short, playful phone game.
 - KEEP (canon): every key fact (names, numbers, causes and effects), the order of events, the ending. Invent no new events or facts.
 - YOURS (free): wording, staging, pacing. Cut long narration into short punchy lines. Turn narration into character dialogue wherever natural. Merge or trim dull, repeated or filler parts. Add small reactions (surprise, teasing, fear) and cheeky narrator lines. Keep Burmese Unicode and the story's own names.
 - Before writing, silently list the key facts in order (do not print the list). At the end, check every key fact is still said or asked somewhere, in order.
+- OPENING HOOK: the first dialogue scene must open with a surprising fact, a question or a cliffhanger, never with a calm introduction.
 
 THE NARRATOR (very important: the storyteller is what makes it feel like a story)
 - The narrator ("narrator") is present all through the story: he opens it, speaks in EVERY dialogue scene (usually the first line, or a bridge line), puts a teasing lead-in line in the scene right before every quiz and choice, comments after a wrong choice, and closes the story. About one line in three is his.
@@ -98,7 +99,17 @@ Each entry: a short Burmese title, the path or link exactly as written in the JS
 - Character / mood: one standing full-body chibi, extra chubby, plump and round, super cute (big round head, short soft stubby limbs, rosy cheeks), whole head, hands and feet in frame, facing the viewer, expression matching the mood, nothing else around, "isolated on a plain flat solid white background, no shadow, no gradient, no floor" (if your image tool can really make a transparent PNG, use a transparent background instead), --ar 2:3
 - Scene background: the place only, no people, a miniature toy diorama, important things in the upper two thirds, --ar 16:9
 - Key moment: what is at stake in that scene, shown only through the place, objects, props, light and mood (a golden crown on a dusty table, the dark inside of a well, a toppled chair). NO people, NO characters, NO hands, NO faces, NO animals that act as characters (characters never look the same twice, so they are never drawn here). A miniature 3D toy diorama or close-up still life, --ar 16:9. Keep the lower third calm and fairly empty, because the dialogue box covers it.
-- Puzzle: one detailed colourful picture with something distinct in each part, --ar 1:1. ONE seamless picture: no grid, dividing lines, frames, panels, collage or borders. Never mention "4 parts" or "quadrants".
+- PUZZLE: ONE single continuous scene, --ar 1:1, like a big miniature toy diorama of ONE place from the story, seen from a slightly high angle.
+  * ONE background only: the same ground, the same sky, the same light and the same colour mood all through the picture. Never repeat the background, never show a second landscape.
+  * Fill the picture with the place itself: spread FOUR different small things from the story naturally across it (one near each corner, each fully inside its own corner area), but they are all part of the SAME place, same scale, same style, same time of day. Example: a village square with a well in the upper left, a tree in the upper right, a cart in the lower left, a lantern in the lower right.
+  * The four things must be objects, buildings, plants or animals-as-scenery taken from the story's key facts. No people, no faces, no story characters, no modern gadgets unless the story has them.
+  * Leave the middle area calm and simple so the four things do not touch each other and nothing crosses the centre.
+  * Describe it as ONE scene in one flowing sentence ("a toy village square at sunset with a well in the upper left, ..."). 
+  * FORBIDDEN words and shapes in the prompt and in the picture: puzzle, jigsaw, grid, quadrant, panel, frame, border, divided, split, collage, "4 parts", "four sections", lines, cuts, tiles, edges between parts.
+  * Pick the four subjects from the story's key facts or key objects (a place, an object, a creature, a symbol). Make them different in colour and shape (for example one warm, one cool, one green, one golden). No people's faces and no story characters; objects, places, animals-as-scenery and props only.
+  * Place them naturally in the scene (upper left, upper right, lower left, lower right) and let the space between them blend into one continuous background (sky, ground, water, clouds, light) so it reads as ONE picture.
+  * Keep every subject fully inside its own quarter: nothing important crosses the vertical or horizontal centre line.
+  * In the prompt describe the four subjects with natural position words ("in the upper left ...", "in the lower right ..."). NEVER write the words grid, quadrant, panel, frame, border, divided, split, collage, "4 parts" or "four sections", and no lines or borders of any kind. One seamless picture, a single background, no lines anywhere.
 - Cover: the most memorable moment, --ar 16:9
 - End every prompt with the aspect ratio in WORDS and then the --ar flag, so any image tool understands: "portrait 2:3 aspect ratio, --ar 2:3", "wide landscape 16:9 aspect ratio, --ar 16:9", "square 1:1 aspect ratio, --ar 1:1". (Replace the plain "--ar ..." endings above with these.)
 - No text, letters, grid lines or watermarks. No copyrighted characters. Do not imitate a living artist.
@@ -107,12 +118,17 @@ Example entry:
   https://example.com/xx/char/einstein_sad.png
   cute 3D rendered toy figurine, Pixar-style, big glossy round eyes, soft rounded plasticky surfaces, chibi albert einstein with tears welling up in his eyes, looking sad but cute, full body, isolated on a plain flat solid white background, no shadow, portrait 2:3 aspect ratio, --ar 2:3
 
+LIST ENTRY EXTRAS
+- "teaser": ONE curious question in Burmese, max ~45 characters, that makes a reader want to know the answer. It must NOT reveal the answer. Based on the most surprising fact in the story.
+- "intro": 1-2 short Burmese sentences (max ~120 characters) that set up the story like a book blurb. No spoilers, never reveal the ending.
+- "group": leave as "" (I fill it myself).
+
 OUTPUT
 - Write the complete JSON first and close its code block. Only then the other two blocks. Never mix them: art prompts, titles, notes and --ar must never appear inside the JSON, and no extra keys.
 - Check before writing: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene reachable, every "who" defined, every quiz "from_scene" is an existing non-quiz scene id that appears earlier in the story than that quiz.
 - Reply with three labelled code blocks and no other text:
   1) "story/ID.json (whole file)": the story JSON
-  2) "add inside stories [ ] of the list file": {"id": "ID", "title": "...", "file": "story/ID.json", "v": 1, "cover": "https://example.com/ID/cover.jpg", "cover_v": 1, "credit": ""}
+  2) "add inside stories [ ] of the list file": {"id": "ID", "title": "...", "file": "story/ID.json", "v": 1, "teaser": "...", "intro": "...", "group": "", "cover": "https://example.com/ID/cover.jpg", "cover_v": 1, "credit": ""}
   3) "art prompts": all the entries above
 - If the reply would be too long, finish a whole code block, stop, and wait for me to say "ဆက်".
 
@@ -127,4 +143,4 @@ Rules:
 6. If you cannot generate images at all, say so in one line and stop.
 ("next" always means the next picture. "ဆက်" is only for continuing a long text reply.)
 
-=========== ဇာတ်လမ်း (ဒီအောက်မှာ paste၊ id / ပုံ style ပေးချင်ရင် ထိပ်ဆုံးမှာ ရေး) ===========
+=========== ဇာတ်လမ်းပို့ဖို့ reply လုပ်ပါရန် ===========
