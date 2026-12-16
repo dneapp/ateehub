@@ -63,5 +63,10 @@
 
 },
 
+"events": [
+    { "name": "christmas", "from": "2026-12-25", "until": "2027-01-02",
+      "screens": { "onboard": { "bg": "enc:...", "type": "video" } } }
+  ],
+
     "colors": { "blue": "#2F6BFF", "yellow": "#FFC933" }
 }
