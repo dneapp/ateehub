@@ -4,7 +4,7 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
       "image": "https://drive.usercontent.google.com/download?id=1TO-d1hwoSafOp-_lqc7EP3fcxODcWa2D&export=download",
       "voice": "story/ego_first/voice/narrator.mp3"
@@ -17,7 +17,7 @@
       "image": "https://drive.usercontent.google.com/download?id=1KwWzaKzHT-8X7CzMXidHrh2pXaTmWdPh&export=download",
       "voice": "story/ego_first/voice/ali.mp3",
       "moods": {
-        "happy": "https://example.com/ego_first/char/ali_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1QY-Yqq4USJyQn3z-n2i2WzB-bgyPK_Yb&export=download"
       }
     },
     {
