@@ -1,7 +1,6 @@
 {
-
-"stories": [
-{
+  "stories": [
+    {
       "id": "ldhmmbd01",
       "title": "အပိုင်း (၁)",
       "file": "story/ldhmmbd01.json",
@@ -20,7 +19,7 @@
       "cover_v": 1,
       "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
     },
-{
+    {
       "after": "ldhmmbd01",
       "id": "ldhmmbd02",
       "title": "အပိုင်း (၂)",
@@ -39,6 +38,5 @@
       "cover_v": 1,
       "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
     }
-
-
-] }
+  ]
+}
