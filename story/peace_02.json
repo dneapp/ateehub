@@ -4,9 +4,9 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/war_part2/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1E9dH-pIdoj4wzmFvBWwV96vVaQ504NCU&export=download",
       "voice": "story/war_part2/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "နိုင်ငံရေးသမား",
       "color": "#EF5350",
       "side": "left",
-      "image": "https://example.com/war_part2/char/politician.png",
+      "image": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download",
       "voice": "story/war_part2/voice/politician.mp3",
       "moods": {
-        "happy": "https://example.com/war_part2/char/politician_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download"
       }
     },
     {
@@ -25,7 +25,7 @@
       "name": "ပြည်သူ",
       "color": "#64B5F6",
       "side": "right",
-      "image": "https://example.com/war_part2/char/citizen.png",
+      "image": "https://drive.usercontent.google.com/download?id=1lvmmehF0tKr6ig0f2hTT4P_CDbYCRHl1&export=download",
       "voice": "story/war_part2/voice/citizen.mp3"
     }
   ],
@@ -33,7 +33,7 @@
     {
       "id": "p_war_part2",
       "title": "လက်နက်ဈေးကွက်နှင့် နယ်နိမိတ်",
-      "image": "https://example.com/war_part2/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1p_sroMDbM4AnnyVV0g0BsdynTtJTUeNl&export=download",
       "grid": 2
     }
   ],
@@ -46,7 +46,7 @@
     },
     {
       "id": "war_part2_s01",
-      "image": "story/war_part2/bg/volcano.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1eaJyPP6sfuGwjwDClbAQ5Z72OEhhXvEk&export=download",
       "video_file": "story/war_part2/vid/s01.mp4",
       "sound": "story/war_part2/audio/s01.mp3",
       "lines": [
@@ -67,7 +67,7 @@
     },
     {
       "id": "war_part2_s02",
-      "image": "story/war_part2/bg/volcano.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1WgmogcU59_BFcphXCrMyMdFTfKwmmBSw&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -82,7 +82,7 @@
     },
     {
       "id": "war_part2_s03",
-      "image": "story/war_part2/bg/arms_depot.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1AKf07gyhCL9x91DYztO2QJRIoK-eyeDQ&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -102,7 +102,7 @@
     },
     {
       "id": "war_part2_s04",
-      "image": "story/war_part2/bg/arms_depot.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1AKf07gyhCL9x91DYztO2QJRIoK-eyeDQ&export=download",
       "video_file": "story/war_part2/vid/s04.mp4",
       "lines": [
         {
@@ -134,7 +134,7 @@
     },
     {
       "id": "war_part2_s05",
-      "image": "story/war_part2/bg/border_town.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1ZBcL7qPIQnpr0rc1zg01XJHbPNKoBtLP&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -164,7 +164,7 @@
     },
     {
       "id": "war_part2_s05a",
-      "image": "story/war_part2/bg/border_town.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1ZBcL7qPIQnpr0rc1zg01XJHbPNKoBtLP&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -175,7 +175,7 @@
     },
     {
       "id": "war_part2_s06",
-      "image": "story/war_part2/bg/budget_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1NxcAO2oZhda7i1Nz2oQmo-inYSEQ1aS_&export=download",
       "lines": [
         {
           "who": "politician",
@@ -206,7 +206,7 @@
     },
     {
       "id": "war_part2_s07",
-      "image": "story/war_part2/bg/volcano.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1eaJyPP6sfuGwjwDClbAQ5Z72OEhhXvEk&export=download",
       "video_file": "story/war_part2/vid/s07.mp4",
       "lines": [
         {
@@ -237,7 +237,7 @@
     },
     {
       "id": "war_part2_s08",
-      "image": "story/war_part2/bg/border_town.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1ZBcL7qPIQnpr0rc1zg01XJHbPNKoBtLP&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -267,7 +267,7 @@
     },
     {
       "id": "war_part2_s09",
-      "image": "story/war_part2/bg/budget_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1NxcAO2oZhda7i1Nz2oQmo-inYSEQ1aS_&export=download",
       "sound": "story/war_part2/audio/s09.mp3",
       "lines": [
         {
