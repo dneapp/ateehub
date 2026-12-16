@@ -208,6 +208,14 @@
     "en": "docs/hypno_en.md"
   },
   "banners": [
+{
+      "id": "b7",
+      "image": "https://drive.usercontent.google.com/download?id=1ktXu_Z6ZnGzEGIwypiVaY2Owi5MJuBzD&export=download",
+      "title": "ဉာဏ်စမ်း ကစားမယ်",
+      "encrypted": false,
+      "action_type": "act",
+      "action_target": "rfive"
+    },
     {
       "id": "b1",
       "image": "https://drive.usercontent.google.com/download?id=1cWZo1NfzrheOLpqDc_6UKqqaUgVWIQm7&export=download",
