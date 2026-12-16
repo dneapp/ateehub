@@ -1,12 +1,12 @@
 {
   "message": "စစ်အသုံးစရိတ်နှင့် သစ်တောပြုန်းတီးမှုများနောက်ကွယ်မှ အန္တရာယ်များကို သတိပြုပြီး သဘာဝပတ်ဝန်းကျင်နှင့် ကလေးငယ်များ၏ အနာဂတ်ကို ကာကွယ်ကြပါစေ။",
-  "bgm": "story/war_part4/audio/bgm.mp3",
+  "bgm": "https://drive.usercontent.google.com/download?id=1D6KNPUOu8oFqUiA8ZdThkRIrrHT39Gm2&export=download",
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/war_part4/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1-WTEHztXoJQRHNFsUDMhB7WhswNGOvJc&export=download",
       "voice": "story/war_part4/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "အိုရှိုး",
       "color": "#FFB74D",
       "side": "left",
-      "image": "https://example.com/war_part4/char/osho.png",
+      "image": "https://drive.usercontent.google.com/download?id=1IxXzXTdvAmRghA5c9zM-ovm3yGOStLzJ&export=download",
       "voice": "story/war_part4/voice/osho.mp3",
       "moods": {
-        "happy": "https://example.com/war_part4/char/osho_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1ux2oNbtntnvEH_HBGiNaMYFCVRhXXQFG&export=download"
       }
     },
     {
@@ -25,7 +25,7 @@
       "name": "နိုင်ငံရေးသမား",
       "color": "#EF5350",
       "side": "right",
-      "image": "https://example.com/war_part4/char/politician.png",
+      "image": "https://drive.usercontent.google.com/download?id=1seNeFIAFmdIEX5PiTuOOfQ-FtSCNt6Hz&export=download",
       "voice": "story/war_part4/voice/politician.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "name": "ကလေးငယ်",
       "color": "#4FC3F7",
       "side": "right",
-      "image": "https://example.com/war_part4/char/child.png",
+      "image": "https://drive.usercontent.google.com/download?id=1VZIlj3b5gXEXfhnrMAsN8A1YRpbDhPgU&export=download",
       "voice": "story/war_part4/voice/child.mp3"
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "p_war_part4",
       "title": "ရေငုတ်သင်္ဘောနှင့် သစ်တော",
-      "image": "https://example.com/war_part4/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1CrlzkLK-T1g72Fm1LogLnev6XqgowdME&export=download",
       "grid": 2
     }
   ],
@@ -54,7 +54,7 @@
     },
     {
       "id": "war_part4_s01",
-      "image": "story/war_part4/bg/ocean_sub.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1olN_0SszrY82yGQFQQ3Kj1IW1S3Tixdq&export=download",
       "video_file": "story/war_part4/vid/s01.mp4",
       "sound": "story/war_part4/audio/s01.mp3",
       "lines": [
@@ -75,7 +75,7 @@
     },
     {
       "id": "war_part4_s02",
-      "image": "story/war_part4/bg/ocean_sub.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1VuhmTXQCOoUqq7QYJNpTq6zHCUcUJT0N&export=download",
       "lines": [
         {
           "who": "politician",
@@ -90,7 +90,7 @@
     },
     {
       "id": "war_part4_s03",
-      "image": "story/war_part4/bg/forest_loss.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=18Dri-_FSfGE2cHykFx6LazbB72hQq4gg&export=download",
       "lines": [
         {
           "who": "osho",
@@ -109,7 +109,7 @@
     },
     {
       "id": "war_part4_s04",
-      "image": "story/war_part4/bg/rising_sea.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1WlDuQBH_MR8kRJZw-l1DSYbqfy1JLEdA&export=download",
       "video_file": "story/war_part4/vid/s04.mp4",
       "lines": [
         {
@@ -141,7 +141,7 @@
     },
     {
       "id": "war_part4_s05",
-      "image": "story/war_part4/bg/nepal_ridge.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_5ZhJ-vmVyN6DtqmtgcqJ_KjrM6kTwvF&export=download",
       "lines": [
         {
           "who": "osho",
@@ -167,7 +167,7 @@
     },
     {
       "id": "war_part4_s05a",
-      "image": "story/war_part4/bg/nepal_ridge.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1WlDuQBH_MR8kRJZw-l1DSYbqfy1JLEdA&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -178,7 +178,7 @@
     },
     {
       "id": "war_part4_s06",
-      "image": "story/war_part4/bg/ocean_sub.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1eaJyPP6sfuGwjwDClbAQ5Z72OEhhXvEk&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -208,7 +208,7 @@
     },
     {
       "id": "war_part4_s07",
-      "image": "story/war_part4/bg/forest_loss.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=18Dri-_FSfGE2cHykFx6LazbB72hQq4gg&export=download",
       "video_file": "story/war_part4/vid/s07.mp4",
       "lines": [
         {
@@ -239,7 +239,7 @@
     },
     {
       "id": "war_part4_s08",
-      "image": "story/war_part4/bg/nepal_ridge.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_5ZhJ-vmVyN6DtqmtgcqJ_KjrM6kTwvF&export=download",
       "lines": [
         {
           "who": "politician",
@@ -269,7 +269,7 @@
     },
     {
       "id": "war_part4_s09",
-      "image": "story/war_part4/bg/rising_sea.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1VuhmTXQCOoUqq7QYJNpTq6zHCUcUJT0N&export=download",
       "sound": "story/war_part4/audio/s09.mp3",
       "lines": [
         {
