@@ -210,7 +210,7 @@
   "banners": [
     {
       "id": "b1",
-      "image": "https://drive.usercontent.google.com/download?id=1ENtvX7IfqmXLTI6PNrfZehy0-zoBOUKs&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1cWZo1NfzrheOLpqDc_6UKqqaUgVWIQm7&export=download",
       "title": "Sudoku ကစားမယ်",
       "encrypted": false,
       "action_type": "act",
@@ -225,15 +225,15 @@
     },
     {
       "id": "b3",
-      "image": "https://drive.usercontent.google.com/download?id=1eMdWiJulOrn3C__k9Ha-90QQyPnqwlSU&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1abVnqp4UbRtM6BZlxuw4ld3W1zOylD2f&export=download",
       "encrypted": false,
-      "title": "ပုံပြင်များရဲ့ ဗဟုသုတ",
+      "title": "ပညတ်ဖတ်စရာများ",
       "action_type": "act",
       "action_target": "rthree:3"
     },
     {
       "id": "b4",
-      "image": "https://drive.usercontent.google.com/download?id=1WQ8Xmxb4uLhNPWVlWfvgxpAwnm0-dFAE&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
       "encrypted": false,
       "title": "ရှာဖွေရေး",
       "action_type": "web",
@@ -241,7 +241,7 @@
     },
     {
       "id": "b5",
-      "image": "https://drive.usercontent.google.com/download?id=1td5VYCymeOZTg4dkZ9pKvAY6oj3j0Iut&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1NmqTvq6noNZ9crv2jOgq-k-K8B4VOuDO&export=download",
       "title": "‌လေ့ကျင့်ခန်းများ",
       "action_type": "tab",
       "action_target": "lessons",
