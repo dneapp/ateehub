@@ -54,7 +54,7 @@
     },
     {
       "id": "war_part3_s01",
-      "image": "story/war_part3/bg/asia_map.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_w6JtuOjGOX4bJd86oaA3jB1eO2v5Xtd&export=download",
       "video_file": "story/war_part3/vid/s01.mp4",
       "sound": "story/war_part3/audio/s01.mp3",
       "lines": [
@@ -75,7 +75,7 @@
     },
     {
       "id": "war_part3_s02",
-      "image": "story/war_part3/bg/asia_map.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_w6JtuOjGOX4bJd86oaA3jB1eO2v5Xtd&export=download",
       "lines": [
         {
           "who": "observer",
@@ -94,7 +94,7 @@
     },
     {
       "id": "war_part3_s03",
-      "image": "story/war_part3/bg/libya_night.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=18IKmKuzjbTp2QmxNCjfr_1XLGDfguAqh&export=download",
       "lines": [
         {
           "who": "reagan",
@@ -113,7 +113,7 @@
     },
     {
       "id": "war_part3_s04",
-      "image": "story/war_part3/bg/clock_vault.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1GFYRd3VkfDUTRcNj0Nr5JobHoZsFJZk1&export=download",
       "video_file": "story/war_part3/vid/s04.mp4",
       "lines": [
         {
@@ -145,7 +145,7 @@
     },
     {
       "id": "war_part3_s05",
-      "image": "story/war_part3/bg/libya_night.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=18IKmKuzjbTp2QmxNCjfr_1XLGDfguAqh&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -171,7 +171,7 @@
     },
     {
       "id": "war_part3_s05a",
-      "image": "story/war_part3/bg/libya_night.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=18IKmKuzjbTp2QmxNCjfr_1XLGDfguAqh&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -182,7 +182,7 @@
     },
     {
       "id": "war_part3_s06",
-      "image": "story/war_part3/bg/asia_map.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_w6JtuOjGOX4bJd86oaA3jB1eO2v5Xtd&export=download",
       "lines": [
         {
           "who": "osho",
@@ -212,7 +212,7 @@
     },
     {
       "id": "war_part3_s07",
-      "image": "story/war_part3/bg/airport_hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1mKhgH_2dUsdw6wFzx9zaDh8_yCRQY2oP&export=download",
       "video_file": "story/war_part3/vid/s07.mp4",
       "lines": [
         {
@@ -244,7 +244,7 @@
     },
     {
       "id": "war_part3_s08",
-      "image": "story/war_part3/bg/clock_vault.jpg",
+      "image": "https://drive.google.com/file/d/1ho3KidwMVfvkQX4mRfP7BCWcRfSLqF9l/view?usp=drivesdk",
       "lines": [
         {
           "who": "observer",
@@ -274,7 +274,7 @@
     },
     {
       "id": "war_part3_s09",
-      "image": "story/war_part3/bg/clock_vault.jpg",
+      "image": "https://drive.google.com/file/d/1ho3KidwMVfvkQX4mRfP7BCWcRfSLqF9l/view?usp=drivesdk",
       "sound": "story/war_part3/audio/s09.mp3",
       "lines": [
         {
