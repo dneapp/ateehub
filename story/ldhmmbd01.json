@@ -49,7 +49,7 @@
     },
     {
       "id": "bd01_s01",
-      "image": "https://example.com/bd01/bg/teashop.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1pZ7oidI92mHcaOZKVCiwJkzWUiDhnmx4&export=download",
       "video_file": "story/bd01/vid/s01.mp4",
       "sound": "story/bd01/audio/s01.mp3",
       "hint": "ဗေဒင်ရဲ့ မူလသဘောကို စဉ်းစားကြည့်ပါ",
@@ -72,7 +72,7 @@
     },
     {
       "id": "bd01_s02",
-      "image": "https://example.com/bd01/bg/teashop.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1pZ7oidI92mHcaOZKVCiwJkzWUiDhnmx4&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -91,7 +91,7 @@
     },
     {
       "id": "bd01_s03",
-      "image": "https://example.com/bd01/bg/study.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R3NoLaU_ByNbhGG6d67BplsfwF_ZpNx9&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -111,7 +111,7 @@
     },
     {
       "id": "bd01_s04",
-      "image": "https://example.com/bd01/bg/study.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R3NoLaU_ByNbhGG6d67BplsfwF_ZpNx9&export=download",
       "video_file": "story/bd01/vid/s04.mp4",
       "hint": "နှစ်မျိုးလုံးထဲ မပါဘူးနော်",
       "lines": [
@@ -144,7 +144,7 @@
     },
     {
       "id": "bd01_s05",
-      "image": "https://example.com/bd01/bg/workshop.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1726XwCPMcIGY7Gd3eyvRNCqXqBW_qvHb&export=download",
       "sound": "story/bd01/audio/s05.mp3",
       "lines": [
         {
@@ -165,7 +165,7 @@
     },
     {
       "id": "bd01_s06",
-      "image": "https://example.com/bd01/bg/forum.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1PxJRwmWAvRHJ7MmIuujEpRhvBp16PfxO&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -200,7 +200,7 @@
     },
     {
       "id": "bd01_s07",
-      "image": "https://example.com/bd01/bg/forum.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1PxJRwmWAvRHJ7MmIuujEpRhvBp16PfxO&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -219,7 +219,7 @@
     },
     {
       "id": "bd01_s08",
-      "image": "https://example.com/bd01/bg/library.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R3NoLaU_ByNbhGG6d67BplsfwF_ZpNx9&export=download",
       "video_file": "story/bd01/vid/s08.mp4",
       "lines": [
         {
@@ -251,7 +251,7 @@
     },
     {
       "id": "bd01_s08a",
-      "image": "https://example.com/bd01/bg/library.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R3NoLaU_ByNbhGG6d67BplsfwF_ZpNx9&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -278,7 +278,7 @@
     },
     {
       "id": "bd01_s09",
-      "image": "https://example.com/bd01/bg/library.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R3NoLaU_ByNbhGG6d67BplsfwF_ZpNx9&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -313,7 +313,7 @@
     },
     {
       "id": "bd01_s10",
-      "image": "https://example.com/bd01/bg/teashop.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1pZ7oidI92mHcaOZKVCiwJkzWUiDhnmx4&export=download",
       "lines": [
         {
           "who": "tee_lay",
