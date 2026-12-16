@@ -7,7 +7,7 @@
       "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
       "image": "https://drive.usercontent.google.com/download?id=139sZHo3XdyC90xLty6AZK1eJjKz6xLgx&export=download",
-      "voice": "auds/f04"
+      "voice": "auds/f04.mp3"
     },
     {
       "id": "kaloo",
@@ -15,7 +15,7 @@
       "color": "#7CFC9A",
       "side": "left",
       "image": "https://drive.usercontent.google.com/download?id=1fzpdEESkNb-J8bwEz0oMjnvjIS_J06Em&export=download",
-      "voice": "auds/m05",
+      "voice": "auds/m05.mp3",
       "moods": {
         "happy": "https://drive.usercontent.google.com/download?id=1a57AJncCN4TQaqssHCVMRAR1y7ShAL9F&export=download"
       }
@@ -26,7 +26,7 @@
       "color": "#FFD166",
       "side": "right",
       "image": "https://drive.usercontent.google.com/download?id=1dF_Sxt8B2hKohrIuYbJ_ylcPDNnlUPoZ&export=download",
-      "voice": "auds/f05",
+      "voice": "auds/f05.mp3",
       "moods": {
         "happy": "https://drive.usercontent.google.com/download?id=1e386AWbzOHqJG1a4j9os7tLFUe0aYGJK&export=download"
       }
