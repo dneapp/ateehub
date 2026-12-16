@@ -196,44 +196,6 @@
       "cover": "enc:0DSZnNYRoCg4AGzbRIYY8SpG7hYzJ6K1aZUogrIm+Ybmv8ZWJ7tHPmXZUWwgAJ92GR4HvveNE1qAlx6hekAf5PK79efLk9WQwTu9j9RQ4dCCL5+B6UmZXjYysG3Zh0qoRUt3M1QKK3V13efYzI3/7tMcnJ0sn/tT0MK5wgsZWio=",
       "cover_v": 1,
       "credit": "ဇာတ်လမ်း - (ဗုဒ္ဓဟောကြားချက်များမှ)\nပုံ - (ဦးဦးအတီး)\nတေး - (suno)\ncredit - ပါချုပ်ဆရာတော် ဒေါက်တာအရှင်နန္ဒမာလာဘိဝံသ"
-    },
-    {
-      "id": "ldhmmbd01",
-      "title": "အပိုင်း (၁)",
-      "file": "story/ldhmmbd01.json",
-      "v": 1,
-      "series": "ဗေဒင်ကိုယုံသင့်လား",
-      "level": "လူကြီး",
-      "rating": 3.3,
-      "tags": [
-        "ဗေဒင်ကိုယုံသင့်လား"
-      ],
-      "teaser": "ဗေဒင်နဲ့ပက်သက်ရင် အမျိုးမျိုးဝေဖန်ကြတယ်။ ရှင်းပြရ မခက်ပေမယ့် အကျဉ်းချုပ်ရရင် ဗေဒင်က ပညာရပ် တစ်ခုပါ။ ဘာနဲ့တူလဲ?",
-      "intro": "ရှေးပဝေသဏီကတည်းက ယူဆမှု အမျိုးမျိုးတွေနဲ့ လူသားမျိုးနွယ်တွေဟာ ယုံကြည်ရာကို ရှာကြရင်း ယုံကြည်တာကို လုပ်ကြရင်း ယုံကြည်သင့်တာ ယုံကြရင်း",
-      "group": "ကိုယ်တွေ့များ",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1vNt6D9yJ6xgOOogEqcxP0vj8ldktcS2o&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
-    },
-{
-      "after": "ldhmmbd01",
-      "id": "ldhmmbd02",
-      "title": "အပိုင်း (၂)",
-      "file": "story/ldhmmbd02.json",
-      "v": 1,
-      "level": "လူကြီး",
-      "rating": 3.4,
-      "tags": [
-        "ဗေဒင်ကိုယုံသင့်လား"
-      ],
-      "teaser": "ဗေဒင်နဲ့ပက်သက်ရင် အမျိုးမျိုးဝေဖန်ကြတယ်။ ရှင်းပြရ မခက်ပေမယ့် အကျဉ်းချုပ်ရရင် ဗေဒင်က ပညာရပ် တစ်ခုပါ။ ဘာနဲ့တူလဲ?",
-      "intro": "ရှေးပဝေသဏီကတည်းက ယူဆမှု အမျိုးမျိုးတွေနဲ့ လူသားမျိုးနွယ်တွေဟာ ယုံကြည်ရာကို ရှာကြရင်း ယုံကြည်တာကို လုပ်ကြရင်း ယုံကြည်သင့်တာ ယုံကြရင်း",
-      "group": "ကိုယ်တွေ့များ",
-      "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1vNt6D9yJ6xgOOogEqcxP0vj8ldktcS2o&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
     }
 
   ]
