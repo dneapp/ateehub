@@ -4,9 +4,9 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/war_part3/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1OY6eAxISWg8KO9GWh-p-ayXW-uW5OgpY&export=download",
       "voice": "story/war_part3/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "အိုရှိုး",
       "color": "#FFB74D",
       "side": "left",
-      "image": "https://example.com/war_part3/char/osho.png",
+      "image": "https://drive.usercontent.google.com/download?id=1IxXzXTdvAmRghA5c9zM-ovm3yGOStLzJ&export=download",
       "voice": "story/war_part3/voice/osho.mp3",
       "moods": {
-        "happy": "https://example.com/war_part3/char/osho_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1ux2oNbtntnvEH_HBGiNaMYFCVRhXXQFG&export=download"
       }
     },
     {
@@ -25,7 +25,7 @@
       "name": "ရော်နယ်ရစ်ဂင်",
       "color": "#EF5350",
       "side": "right",
-      "image": "https://example.com/war_part3/char/reagan.png",
+      "image": "https://drive.usercontent.google.com/download?id=1seNeFIAFmdIEX5PiTuOOfQ-FtSCNt6Hz&export=download",
       "voice": "story/war_part3/voice/reagan.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "name": "လေ့လာသူ",
       "color": "#4FC3F7",
       "side": "right",
-      "image": "https://example.com/war_part3/char/observer.png",
+      "image": "https://drive.usercontent.google.com/download?id=1zWpOvbZOgtAxgkIPLzrfh3aa_zjF_daN&export=download",
       "voice": "story/war_part3/voice/observer.mp3"
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "p_war_part3",
       "title": "အရပ်သားနှင့် စစ်စရိတ်",
-      "image": "https://example.com/war_part3/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=16n9SMYHGgvzM1A9omWpvE_ZlX7aaC9n-&export=download",
       "grid": 2
     }
   ],
