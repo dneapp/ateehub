@@ -1,23 +1,23 @@
 {
   "message": "ဗေဒင်ကို သိမ်းကျုံးမယုံဘဲ ပညာပညတ်နဲ့ လောကပညတ်ရဲ့ သဘောကို နားလည်ပြီး စဉ်းစားဆင်ခြင်မှ အငြင်းပွားစရာတွေ လျော့ပါးပြီး အနှစ်သာရ ရနိုင်ပါတယ်။",
-  "bgm": "story/b2/audio/bgm.mp3",
+  "bgm": "https://drive.usercontent.google.com/download?id=15bJfyT8uRr97sxtrotLNmmd5v3uO2Crs&export=download",
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/b2/char/narrator.png",
-      "voice": "story/b2/voice/narrator.mp3"
+      "image": "https://drive.usercontent.google.com/download?id=139sZHo3XdyC90xLty6AZK1eJjKz6xLgx&export=download",
+      "voice": "auds/f04"
     },
     {
       "id": "kaloo",
       "name": "ကာလု",
       "color": "#7CFC9A",
       "side": "left",
-      "image": "https://example.com/b2/char/kaloo.png",
-      "voice": "story/b2/voice/kaloo.mp3",
+      "image": "https://drive.usercontent.google.com/download?id=1fzpdEESkNb-J8bwEz0oMjnvjIS_J06Em&export=download",
+      "voice": "auds/m05",
       "moods": {
-        "happy": "https://example.com/b2/char/kaloo_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1a57AJncCN4TQaqssHCVMRAR1y7ShAL9F&export=download"
       }
     },
     {
@@ -25,10 +25,10 @@
       "name": "တီလေး",
       "color": "#FFD166",
       "side": "right",
-      "image": "https://example.com/b2/char/teelay.png",
-      "voice": "story/b2/voice/teelay.mp3",
+      "image": "https://drive.usercontent.google.com/download?id=1dF_Sxt8B2hKohrIuYbJ_ylcPDNnlUPoZ&export=download",
+      "voice": "auds/f05",
       "moods": {
-        "happy": "https://example.com/b2/char/teelay_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1e386AWbzOHqJG1a4j9os7tLFUe0aYGJK&export=download"
       }
     }
   ],
@@ -36,7 +36,7 @@
     {
       "id": "p_b2",
       "title": "တနင်္ဂနွေနေ့ မွေးနေ့ပဟေဠိ",
-      "image": "https://example.com/b2/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1tH8t9AX5aEjZsyO3ALP6QVBd5_xSuYYl&export=download",
       "grid": 2
     }
   ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "b2_s01",
-      "image": "https://example.com/b2/bg/veranda.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=121BFVdrx5XziYvj9EHkoW3m9DA55hjj5&export=download",
       "video_file": "story/b2/vid/s01.mp4",
       "lines": [
         {
@@ -69,7 +69,7 @@
     },
     {
       "id": "b2_s02",
-      "image": "https://example.com/b2/bg/veranda.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=194d8xDCIHF1Z4gpunlj63cSgieSmBBY8&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -88,7 +88,7 @@
     },
     {
       "id": "b2_s03",
-      "image": "https://example.com/b2/bg/veranda.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Sjuo3FsTagakLGIaCkjeP0OhF1USoLQZ&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -107,7 +107,7 @@
     },
     {
       "id": "b2_s04",
-      "image": "https://example.com/b2/bg/veranda.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R3NoLaU_ByNbhGG6d67BplsfwF_ZpNx9&export=download",
       "hint": "လမ်းမဆုံးတဲ့ ပညာရပ်အကြောင်း စဉ်းစားကြည့်ပါ။",
       "lines": [
         {
@@ -139,7 +139,7 @@
     },
     {
       "id": "b2_s05",
-      "image": "https://example.com/b2/bg/study_nook.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1vNt6D9yJ6xgOOogEqcxP0vj8ldktcS2o&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -158,7 +158,7 @@
     },
     {
       "id": "b2_s06",
-      "image": "https://example.com/b2/bg/study_nook.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Sjuo3FsTagakLGIaCkjeP0OhF1USoLQZ&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -177,7 +177,7 @@
     },
     {
       "id": "b2_s07",
-      "image": "https://example.com/b2/bg/study_nook.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gSmFvHzPg-LxrRnMrMcGLeEov9OZXV8I&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -196,8 +196,8 @@
     },
     {
       "id": "b2_s08",
-      "image": "https://example.com/b2/bg/study_nook.jpg",
-      "video_file": "story/b2/vid/s08.mp4",
+      "image": "https://drive.usercontent.google.com/download?id=1pZ7oidI92mHcaOZKVCiwJkzWUiDhnmx4&export=download",
+      "video_file": "",
       "hint": "မွေးနေ့မှတ်တမ်း မှားသွားရင် ဘာဖြစ်မလဲ။",
       "lines": [
         {
@@ -229,7 +229,7 @@
     },
     {
       "id": "b2_s09",
-      "image": "https://example.com/b2/bg/desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=11gURxtq2TOzrGY7B3nL9f4l1eUo0MccF&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -248,7 +248,7 @@
     },
     {
       "id": "b2_s10",
-      "image": "https://example.com/b2/bg/desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1kzGX30Q7KfLcx8ZYdUJGJb6kdjLTcW7R&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -267,7 +267,7 @@
     },
     {
       "id": "b2_s11",
-      "image": "https://example.com/b2/bg/desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1726XwCPMcIGY7Gd3eyvRNCqXqBW_qvHb&export=download",
       "hint": "ဗေဒင်ဆရာက အကုန်တွက်တယ်ဆိုရင် ဘယ်လို မှတ်ရမလဲ။",
       "lines": [
         {
@@ -299,7 +299,7 @@
     },
     {
       "id": "b2_s12",
-      "image": "https://example.com/b2/bg/courtyard.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gSmFvHzPg-LxrRnMrMcGLeEov9OZXV8I&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -320,7 +320,7 @@
     },
     {
       "id": "b2_s13",
-      "image": "https://example.com/b2/bg/courtyard.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Sjuo3FsTagakLGIaCkjeP0OhF1USoLQZ&export=download",
       "video_file": "story/b2/vid/s13.mp4",
       "lines": [
         {
