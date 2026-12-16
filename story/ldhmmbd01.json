@@ -4,9 +4,9 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်မြန်မာ",
       "color": "#CFD8DC",
-      "image": "https://example.com/bd01/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1r633y0jHx8AX6kHHozdHhTsZp0q9vHIu&export=download",
       "voice": "story/bd01/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "ကာလု",
       "color": "#64B5F6",
       "side": "left",
-      "image": "https://example.com/bd01/char/karlu.png",
+      "image": "https://drive.usercontent.google.com/download?id=1wLQlpP-PoNta_DwjsDJXhufOJR1E66AE&export=download",
       "voice": "story/bd01/voice/karlu.mp3",
       "moods": {
-        "happy": "https://example.com/bd01/char/karlu_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1g4SiQ74WFFOPjwQuZlHGwzUzCBlFoDTy&export=download"
       }
     },
     {
@@ -25,10 +25,10 @@
       "name": "တီလေး",
       "color": "#F48FB1",
       "side": "right",
-      "image": "https://example.com/bd01/char/tee_lay.png",
+      "image": "https://drive.usercontent.google.com/download?id=1Ia48NlwBEK6jlxvRXV3EDZJxaJqDBQET&export=download",
       "voice": "story/bd01/voice/tee_lay.mp3",
       "moods": {
-        "happy": "https://example.com/bd01/char/tee_lay_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1lB-vaEXo4KENtZZ_PQzNKV3dzKyUSxyl&export=download"
       }
     }
   ],
@@ -36,7 +36,7 @@
     {
       "id": "p_bd01",
       "title": "ဗေဒင်ပညာ၏ အနှစ်သာရ",
-      "image": "https://example.com/bd01/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1d0kx_XC8YKdpVTDIRhh_gzbeQ5Rpz0IO&export=download",
       "grid": 2
     }
   ],
