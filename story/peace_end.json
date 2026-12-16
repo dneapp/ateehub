@@ -14,10 +14,10 @@
       "name": "စီမံကိန်းတာဝန်ခံ",
       "color": "#4FC3F7",
       "side": "left",
-      "image": "https://drive.google.com/file/d/11U57uS6frh10dOyccViNOHa6HjvyL0ZT/view?usp=drivesdk",
+      "image": "https://drive.usercontent.google.com/download?id=15SsfKU9mipv-wAUYdkcnUInwumGDMiHK&export=download",
       "voice": "story/war_finale/voice/planner.mp3",
       "moods": {
-        "happy": "https://drive.google.com/file/d/11U57uS6frh10dOyccViNOHa6HjvyL0ZT/view?usp=drivesdk"
+        "happy": "https://drive.usercontent.google.com/download?id=1Jg24h5OLqHIKFUFyqHeQC7obR-KBg2Cy&export=download"
       }
     },
     {
@@ -33,7 +33,7 @@
       "name": "ဒေသခံ",
       "color": "#81C784",
       "side": "right",
-      "image": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1vZ59TRkRl-lTIqYHn2cP4WlbpHxvUFpm&export=download",
       "voice": "story/war_finale/voice/villager.mp3"
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "p_war_finale",
       "title": "လူဦးရေ၊ ရေနှင့် မြေယာ",
-      "image": "https://example.com/war_finale/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1AK2fLrc8bQGP8wVBJ3DE_VG-lrWCDJ7d&export=download",
       "grid": 2
     }
   ],
@@ -54,7 +54,7 @@
     },
     {
       "id": "war_finale_s01",
-      "image": "story/war_finale/bg/dry_river.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1hXdAdCmB32eVIcF7eHihAFFNs32lQ4Tg&export=download",
       "video_file": "story/war_finale/vid/s01.mp4",
       "sound": "story/war_finale/audio/s01.mp3",
       "lines": [
@@ -75,7 +75,7 @@
     },
     {
       "id": "war_finale_s02",
-      "image": "story/war_finale/bg/dry_river.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gixUmtcXHbNDcBVfW0nbC9EMfNVntOcJ&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -91,7 +91,7 @@
     },
     {
       "id": "war_finale_s03",
-      "image": "story/war_finale/bg/flood_delta.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1fvjkjC-FVbQaiTUb5wrHNg62lyIPDyr1&export=download",
       "lines": [
         {
           "who": "villager",
@@ -106,7 +106,7 @@
     },
     {
       "id": "war_finale_s04",
-      "image": "story/war_finale/bg/press_pile.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1BgtpZxaZb5IuuqzzkX7S_I4QjHuXEPJF&export=download",
       "video_file": "story/war_finale/vid/s04.mp4",
       "lines": [
         {
@@ -138,7 +138,7 @@
     },
     {
       "id": "war_finale_s05",
-      "image": "story/war_finale/bg/flood_delta.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gixUmtcXHbNDcBVfW0nbC9EMfNVntOcJ&export=download",
       "lines": [
         {
           "who": "planner",
@@ -164,7 +164,7 @@
     },
     {
       "id": "war_finale_s05a",
-      "image": "story/war_finale/bg/flood_delta.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1BgtpZxaZb5IuuqzzkX7S_I4QjHuXEPJF&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -175,7 +175,7 @@
     },
     {
       "id": "war_finale_s06",
-      "image": "story/war_finale/bg/forest_wild.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1osY8M1VBD59jjmqKY-JVGY-l3q3X0Lgr&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -205,7 +205,7 @@
     },
     {
       "id": "war_finale_s07",
-      "image": "story/war_finale/bg/dry_river.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1hXdAdCmB32eVIcF7eHihAFFNs32lQ4Tg&export=download",
       "video_file": "story/war_finale/vid/s07.mp4",
       "lines": [
         {
@@ -236,7 +236,7 @@
     },
     {
       "id": "war_finale_s08",
-      "image": "story/war_finale/bg/press_pile.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1BgtpZxaZb5IuuqzzkX7S_I4QjHuXEPJF&export=download",
       "lines": [
         {
           "who": "politician",
@@ -266,7 +266,7 @@
     },
     {
       "id": "war_finale_s09",
-      "image": "story/war_finale/bg/forest_wild.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1osY8M1VBD59jjmqKY-JVGY-l3q3X0Lgr&export=download",
       "sound": "story/war_finale/audio/s09.mp3",
       "lines": [
         {
