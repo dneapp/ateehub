@@ -1,12 +1,12 @@
 {
   "message": "သစ်တောပြုန်းတီးမှု၊ ရေအခက်အခဲနှင့် နိုင်ငံရေးဖုံးကွယ်မှုများကို သတိပြုပြီး လူသားမျိုးနွယ်နှင့် သဘာဝတရားကို ရေရှည်တည်တံ့အောင် ထိန်းသိမ်းကြပါစေ။",
-  "bgm": "story/war_finale/audio/bgm.mp3",
+  "bgm": "https://drive.usercontent.google.com/download?id=1D6KNPUOu8oFqUiA8ZdThkRIrrHT39Gm2&export=download",
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/war_finale/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1_yaFmgZZvAihTgNX3aGiPyRH9BDSg8Zn&export=download",
       "voice": "story/war_finale/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "စီမံကိန်းတာဝန်ခံ",
       "color": "#4FC3F7",
       "side": "left",
-      "image": "https://example.com/war_finale/char/planner.png",
+      "image": "https://drive.google.com/file/d/11U57uS6frh10dOyccViNOHa6HjvyL0ZT/view?usp=drivesdk",
       "voice": "story/war_finale/voice/planner.mp3",
       "moods": {
-        "happy": "https://example.com/war_finale/char/planner_happy.png"
+        "happy": "https://drive.google.com/file/d/11U57uS6frh10dOyccViNOHa6HjvyL0ZT/view?usp=drivesdk"
       }
     },
     {
@@ -25,7 +25,7 @@
       "name": "နိုင်ငံရေးသမား",
       "color": "#EF5350",
       "side": "right",
-      "image": "https://example.com/war_finale/char/politician.png",
+      "image": "https://drive.usercontent.google.com/download?id=1ekyd0GxUyd3tBa6ZMGybhatu4br27-dc&export=download",
       "voice": "story/war_finale/voice/politician.mp3"
     },
     {
@@ -33,7 +33,7 @@
       "name": "ဒေသခံ",
       "color": "#81C784",
       "side": "right",
-      "image": "https://example.com/war_finale/char/villager.png",
+      "image": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download",
       "voice": "story/war_finale/voice/villager.mp3"
     }
   ],
