@@ -23,7 +23,7 @@
       "color": "#4FC3F7",
       "side": "right",
       "image": "https://drive.usercontent.google.com/download?id=1ZYwdsVDBrczODwVH39WrC1ASfurnbRGA&export=download",
-      "voice": "auds/m02.mp3",
+    "voice": "auds/m02.mp3",
       "moods": {
         "happy": "https://drive.usercontent.google.com/download?id=1k4G1zGLprI5UVvdJ3_fCyfTv5j4OT0dh&export=download"
       }
@@ -48,7 +48,6 @@
       "id": "war_politicians_s01",
       "image": "https://drive.usercontent.google.com/download?id=17XLi9tgcC-SIYqlli3DuA4ocmUiZN500&export=download",
       "video_file": "story/war_politicians/vid/s01.mp4",
-      "sound": "auds/f02.mp3",
       "lines": [
         {
           "who": "narrator",
@@ -267,7 +266,6 @@
     {
       "id": "war_politicians_s09",
       "image": "https://drive.usercontent.google.com/download?id=1-CW5KfKprIEWCHIbMyrA6wuMLBrEViiD&export=download",
-      "sound": "auds/f03.mp3",
       "lines": [
         {
           "who": "narrator",
