@@ -56,11 +56,11 @@
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     },
     {
-      "id": "c03",
+      "id": "peace_01",
       "title": "အပိုင်း (၁)",
-      "file": "story/c03.json",
+      "file": "story/peace_01.json",
       "v": 1,
-      "series": "နိုင်ငံရေး သမားတွေ ဘာလုပ်လဲ",
+      "series": "နိုင်ငံရေး သမားတွေဆိုတာ",
       "level": "လူလတ်",
       "rating": 4.7,
       "tags": [
@@ -74,10 +74,10 @@
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     },
     {
-      "after": "c03",
-      "id": "c04",
+      "after": "peace_01",
+      "id": "peace_02",
       "title": "အပိုင်း (၂)",
-      "file": "story/c04.json",
+      "file": "story/peace_02.json",
       "v": 1,
       "level": "လူလတ်",
       "rating": 4.8,
@@ -92,10 +92,10 @@
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     },
     {
-      "after": "c04",
-      "id": "c05",
+      "after": "peace_02",
+      "id": "peace_03",
       "title": "အပိုင်း (၃)",
-      "file": "story/c05.json",
+      "file": "story/peace_03.json",
       "v": 1,
       "level": "လူလတ်",
       "rating": 4.2,
@@ -110,10 +110,10 @@
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     },
     {
-      "after": "c05",
-      "id": "c06",
+      "after": "peace_03",
+      "id": "peace_04",
       "title": "အပိုင်း (၄)",
-      "file": "story/c06.json",
+      "file": "story/peace_04.json",
       "v": 1,
       "level": "လူလတ်",
       "rating": 3.6,
@@ -128,10 +128,10 @@
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     },
     {
-      "after": "c06",
-      "id": "c07",
+      "after": "peace_04",
+      "id": "peace_05",
       "title": "ဇာတ်သိမ်းပိုင်း",
-      "file": "story/c07.json",
+      "file": "story/peace_05.json",
       "v": 1,
       "level": "လူလတ်",
       "rating": 2.8,
