@@ -1,14 +1,16 @@
 {
   "devices": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
-      #"fakeNow": "2026-12-26",
       "screens": {
         "home": {
           "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg",
           "type": "video"
         },
-"onboard": { "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=", "type": "video", "scrim": 75 }
-
+        "onboard": {
+          "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=",
+          "type": "video",
+          "scrim": 75
+        }
       }
     }
   },
@@ -52,12 +54,19 @@
   "events": [
     {
       "name": "christmas",
-      "from": "12-25", "until": "01-02", "repeat": "yearly",
-"colors": { "blue": "#C62828", "accent": "#2E7D32", "buttonGradient": true },
+      "from": "12-25",
+      "until": "01-02",
+      "repeat": "yearly",
+      "colors": {
+        "blue": "#C62828",
+        "accent": "#2E7D32",
+        "buttonGradient": true
+      },
       "screens": {
         "onboard": {
           "bg": "enc:4VPtQJF2JYdIeQWTY2jBovUaVjZ0KLedOtHsBu9L0zz57T73HzcvwFyOFhRkvrCapvshOpZfnlMGBSdCrQB2WEVNgbD4pQDmEpwm2027xDO5rittWVCym6ZLeSxusUqQ1APjxw4ii0DOFYkstLCKychMa5CcK0ml4Oz/Vf8W28s=",
-          "type": "video", "scrim": 50
+          "type": "video",
+          "scrim": 50
         },
         "home": {
           "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg",
@@ -66,5 +75,9 @@
       }
     }
   ],
-  "colors": { "blue": "#2F6BFF", "accent": "#FFC933", "buttonGradient": true }
+  "colors": {
+    "blue": "#2F6BFF",
+    "accent": "#FFC933",
+    "buttonGradient": true
+  }
 }
