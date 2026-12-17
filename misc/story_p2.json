@@ -3,7 +3,7 @@
     {
       "id": "osho01",
       "title": "အပိုင်း (၁)",
-      "file": "story/osho01.json",
+      "file": "story/await.json",
       "v": 1,
       "series": "ဟင်းလင်းပြင်",
       "level": "လူကြီး",
@@ -23,7 +23,7 @@
       "after": "osho01",
       "id": "osho02",
       "title": "အပိုင်း (၂)",
-      "file": "story/osho02.json",
+      "file": "story/await.json",
       "v": 2,
       "level": "လူကြီး",
       "rating": 3.9,
