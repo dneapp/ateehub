@@ -88,7 +88,7 @@
     "en": "About"
   },
   "about_missing": {
-    "mm": "App အကြောင်း မရသေးပါ။ အင်တာနက်ချိတ်ပြီး တစ်ကြိမ် ဖွင့်ပါ။",
+    "mm": "မရသေးပါ။ အင်တာနက်ချိတ်ပြီး တစ်ကြိမ် ဖွင့်ပါ။",
     "en": "About isn't available yet. Connect to the internet once to load it."
   },
   "home_welcome": {
@@ -132,7 +132,7 @@
     "en": "Compare Free, Standard, Premium"
   },
   "home_replay": {
-    "mm": "မိတ်ဆက်သို့",
+    "mm": "ဘာကျန်ခဲ့လဲ",
     "en": "Go intro"
   },
   "dark_label": {
@@ -172,7 +172,7 @@
     "en": "Lessons"
   },
   "lessons_empty": {
-    "mm": "အာဘော်များ မရှိသေးပါ။ အင်တာနက်ချိတ်ပြီး တစ်ကြိမ် ဖွင့်ပါ။",
+    "mm": "မရှိသေးပါ။ အင်တာနက်ချိတ်ပြီး တစ်ကြိမ် ဖွင့်ပါ။",
     "en": "No lessons yet. Connect to the internet once to load them."
   },
   "lesson_default": {
@@ -288,7 +288,7 @@
     "en": "Works offline once downloaded"
   },
   "fg_note": {
-    "mm": "ဒါက အခမဲ့ ဗားရှင်းပါ။ Aᵗᵉᵉlgo နဲ့ အခြေခံကိုသာ ပြထားခြင်းဖြစ်သည်။ အဆင့်မြင့် အခန်းတွေကို Standard နဲ့ Premium မှာ လေ့လာနိုင်ပါသည်",
+    "mm": "ဒါက အခမဲ့ ဗားရှင်းပါ။ အခြေခံကိုသာ ပြထားခြင်းဖြစ်သည်။ အဆင့်မြင့် အခန်းတွေကို Standard နဲ့ Premium မှာ လေ့လာနိုင်ပါသည်",
     "en": "This is the free. It shows the basiconly. The advanced chapters are in Standard and Premium."
   },
   "fg_dl": {
@@ -336,7 +336,7 @@
     "en": "Contents"
   },
   "fg_missing": {
-    "mm": "မာတိကာများ မရသေးပါ။ အင်တာနက်ချိတ်ပြီး app ကို ပြန်ဖွင့်ပါ။",
+    "mm": "မရသေးပါ။ အင်တာနက်ချိတ်ပြီး app ကို ပြန်ဖွင့်ပါ။",
     "en": "The contents has not been downloaded yet. Connect to the internet and reopen the app."
   },
   "fg_lock_t": {
@@ -396,7 +396,7 @@
     "en": "%d images. Tap one to view it larger."
   },
   "gal_empty": {
-    "mm": "ပုံ မရှိသေးပါ။ အင်တာနက်ချိတ်ပြီး တစ်ကြိမ် ဖွင့်ပါ။",
+    "mm": "မရှိသေးပါ။ အင်တာနက်ချိတ်ပြီး တစ်ကြိမ် ဖွင့်ပါ။",
     "en": "No screenshots yet. Connect to the internet once to load them."
   },
   "gal_ph": {
