@@ -1,11 +1,5 @@
 {
 
-"devices": {
-  "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
-"fakeNow": "2026-12-26",
-  }
-},
-
   "version": 1,
   "screens": {
 
@@ -59,5 +53,12 @@
       "screens": { "onboard": { "bg": "enc:4VPtQJF2JYdIeQWTY2jBovUaVjZ0KLedOtHsBu9L0zz57T73HzcvwFyOFhRkvrCapvshOpZfnlMGBSdCrQB2WEVNgbD4pQDmEpwm2027xDO5rittWVCym6ZLeSxusUqQ1APjxw4ii0DOFYkstLCKychMa5CcK0ml4Oz/Vf8W28s=", "type": "video" } } }
   ],
 
+"devices": {
+  "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
+"fakeNow": "2026-12-26"
+  }
+},
+
     "colors": { "blue": "#2F6BFF", "yellow": "#FFC933" }
+
 }
