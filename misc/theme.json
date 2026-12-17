@@ -15,7 +15,7 @@
     }
   },
 "config": { "onboardSnoozeHours": [1, 3, 5, 7, 9] },
-"onboardSnoozeNotice": {"mm": "မပြရမယ့် အချိန်ရွေးပါ", "en": "choices one"},
+"onboardSnoozeNotice": {"mm": "အချိန်ရွေးပါ", "en": "choices one"},
   "version": 1,
   "screens": {
     "onboard": {
