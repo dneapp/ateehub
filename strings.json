@@ -272,6 +272,7 @@
 "mm": "ပုံများ ဗီဒီယိုများကြည့်", "en": "Explain with image." },
 "onb_k3": { 
 "mm": "စာဖတ်ကြပါ", "en": "Let's read now" },
+"onb_hold":  {"mm": "နှိပ်ပါ", "eng": "next" },
 
   "fg_tag": {
     "mm": "အခမဲ့",
