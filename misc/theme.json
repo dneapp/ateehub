@@ -3,7 +3,7 @@
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "screens": {
         "home": {
-          "bg": "enc:hu9WTY8smroMVKXx5Zf1PwGWDdaTQzrLK7bYASJ+6hO+l4+fYa1GGFyzsGTBgebg4jf2Byx1Ig9MFB+t3sACrBctjBEacYm/bTjbXn/vgQ1dcexO3A1AKHwFqnPR33CSGnTkeTYSf6kIsU3q9Uszq7wyFcfVftai5lYQyhlqnNY=",
+          "bg": "enc:NE1tTr06hBCZW4qLvlPcz/srP9okFMtvUqoTHn8VxdWxljTVQ4kpPKr7HyCqZhPMK4goNc/qogS9lBZgO9BfE+kcbmqmtfTDyFn6DWakRfqc0kp8da5OoqgwU8frYF8qe9kxWri52c6464M3ApqSYA+rlTABF45JFUnQp4ybbHQ=",
           "type": "video"
         },
         "onboard": {
@@ -21,7 +21,7 @@
       "type": "video"
     },
     "home": {
-      "bg": "enc:hu9WTY8smroMVKXx5Zf1PwGWDdaTQzrLK7bYASJ+6hO+l4+fYa1GGFyzsGTBgebg4jf2Byx1Ig9MFB+t3sACrBctjBEacYm/bTjbXn/vgQ1dcexO3A1AKHwFqnPR33CSGnTkeTYSf6kIsU3q9Uszq7wyFcfVftai5lYQyhlqnNY=",
+      "bg": "enc:NE1tTr06hBCZW4qLvlPcz/srP9okFMtvUqoTHn8VxdWxljTVQ4kpPKr7HyCqZhPMK4goNc/qogS9lBZgO9BfE+kcbmqmtfTDyFn6DWakRfqc0kp8da5OoqgwU8frYF8qe9kxWri52c6464M3ApqSYA+rlTABF45JFUnQp4ybbHQ=",
       "type": "video"
     }
   },
