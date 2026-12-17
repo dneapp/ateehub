@@ -9,13 +9,13 @@
         "onboard": {
           "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=",
           "type": "video",
-          "scrim": 90
+          "scrim": 95
         }
       }
     }
   },
 "config": { "onboardSnoozeHours": [1, 3, 5, 7, 9] },
-"onboardSnoozeNotice": {"mm": "ပြန်ပြမှာနော်", "en": "see you again"},
+"onboardSnoozeNotice": {"mm": "မပြရမယ့် အချိန်ရွေးပါ", "en": "choices one"},
   "version": 1,
   "screens": {
     "onboard": {
