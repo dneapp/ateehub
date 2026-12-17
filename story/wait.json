@@ -4,28 +4,28 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/s03/char/narrator.png",
-      "voice": "story/s03/voice/narrator.mp3"
+      "image": "https://drive.usercontent.google.com/download?id=1xL_4VYHw41y62t1__ubh4VgRuGC5SkVX&export=download",
+      "voice": "auds/f04.mp3"
     },
     {
       "id": "curious",
       "name": "စပ်စုစိန်များ",
       "color": "#7CFC9A",
       "side": "left",
-      "image": "https://example.com/s03/char/curious.png",
-      "voice": "story/s03/voice/curious.mp3"
+      "image": "https://drive.usercontent.google.com/download?id=1rOyp-Ijh0lOqDWWELynOahtw-3DHkIIp&export=download",
+      "voice": "auds/m05.mp3"
     },
     {
       "id": "teelay",
       "name": "တီလေး",
       "color": "#FFD166",
       "side": "right",
-      "image": "https://example.com/s03/char/teelay.png",
-      "voice": "story/s03/voice/teelay.mp3",
+      "image": "https://drive.usercontent.google.com/download?id=1T7hW2AzseTpUpYv42RPM4nwxSz4Si66L&export=download",
+      "voice": "auds/f03.mp3",
       "moods": {
-        "happy": "https://example.com/s03/char/teelay_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1qyDTfEublkSn-E6r1NHTSljPgSY_MlmR&export=download"
       }
     }
   ],
@@ -33,7 +33,7 @@
     {
       "id": "p_s03",
       "title": "စာရေးသူရဲ့ အားအင် ပဟေဠိ",
-      "image": "https://example.com/s03/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1MmQMOFA1bLQ3ZonZKA2WzA1xnBS15VGV&export=download",
       "grid": 2
     }
   ],
@@ -46,8 +46,8 @@
     },
     {
       "id": "s03_s01",
-      "image": "https://example.com/s03/bg/desk.jpg",
-      "video_file": "story/s03/vid/s01.mp4",
+      "image": "https://drive.usercontent.google.com/download?id=1hfYpQl3yoa9m5QGOBzcwe4-yRb2HcLQO&export=download",
+      "video_file": "",
       "lines": [
         {
           "who": "narrator",
@@ -66,7 +66,7 @@
     },
     {
       "id": "s03_s02",
-      "image": "https://example.com/s03/bg/desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1IVbaZwXLdiuIkJIWKOT8o3dVems-o3Ti&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -85,7 +85,7 @@
     },
     {
       "id": "s03_s03",
-      "image": "https://example.com/s03/bg/window.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1fBuJbHDhVaWAraIdTPutbuPkjus1LTpM&export=download",
       "hint": "စာရေးသူကို ရှေ့ဆက် ရေးနိုင်အောင် ဘာက အားအင် ဖြစ်စေသလဲ။",
       "lines": [
         {
@@ -118,7 +118,7 @@
     },
     {
       "id": "s03_s04",
-      "image": "https://example.com/s03/bg/window.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1hfYpQl3yoa9m5QGOBzcwe4-yRb2HcLQO&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -138,7 +138,7 @@
     },
     {
       "id": "s03_s05",
-      "image": "https://example.com/s03/bg/desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1IVbaZwXLdiuIkJIWKOT8o3dVems-o3Ti&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -158,8 +158,8 @@
     },
     {
       "id": "s03_s06",
-      "image": "https://example.com/s03/bg/desk.jpg",
-      "video_file": "story/s03/vid/s06.mp4",
+      "image": "https://drive.usercontent.google.com/download?id=1V_vOWZmLCBe3NN-RgJ3XI2D9zBIhOGf9&export=download",
+      "video_file": "",
       "hint": "စာရေးသူ ဖန်တီးနေတဲ့ အရာက ဘာလဲ ပြန်စဉ်းစားပါ။",
       "lines": [
         {
@@ -191,7 +191,7 @@
     },
     {
       "id": "s03_s07",
-      "image": "https://example.com/s03/bg/window.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1R4AJmuyOFCTGUXERWrTLiqtFV7lPeAuD&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -211,7 +211,7 @@
     },
     {
       "id": "s03_s08",
-      "image": "https://example.com/s03/bg/window.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1fBuJbHDhVaWAraIdTPutbuPkjus1LTpM&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -230,7 +230,7 @@
     },
     {
       "id": "s03_s09",
-      "image": "https://example.com/s03/bg/window.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1vNt6D9yJ6xgOOogEqcxP0vj8ldktcS2o&export=download",
       "hint": "စာရေးသူရဲ့ ခံစားချက်တွေထဲမှာ ဘယ်နှစ်မျိုး ပါလဲ။",
       "lines": [
         {
@@ -263,7 +263,7 @@
     },
     {
       "id": "s03_s10",
-      "image": "https://example.com/s03/bg/desk.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=16yvzz0rUm1MPOspwwyBmJOuMHsardPTN&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -309,8 +309,8 @@
     },
     {
       "id": "s03_s11",
-      "image": "https://example.com/s03/bg/desk.jpg",
-      "video_file": "story/s03/vid/s11.mp4",
+      "image": "https://drive.usercontent.google.com/download?id=1hfYpQl3yoa9m5QGOBzcwe4-yRb2HcLQO&export=download",
+      "video_file": "",
       "hint": "စာဖတ်သူတို့ ဘာလို့ အချိန်ပို ပေးသင့်လဲ စဉ်းစားပါ။",
       "lines": [
         {
