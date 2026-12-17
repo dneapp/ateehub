@@ -1,6 +1,10 @@
 {
   "devices": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
+
+"config": {
+      "forceOnboard": true
+    },
       "screens": {
         "home": {
           "bg": "enc:NE1tTr06hBCZW4qLvlPcz/srP9okFMtvUqoTHn8VxdWxljTVQ4kpPKr7HyCqZhPMK4goNc/qogS9lBZgO9BfE+kcbmqmtfTDyFn6DWakRfqc0kp8da5OoqgwU8frYF8qe9kxWri52c6464M3ApqSYA+rlTABF45JFUnQp4ybbHQ=",
@@ -16,7 +20,8 @@
   },
 "config": { 
 "onboardSnoozeHours": [1, 3, 5, 7, 9],
-"onboardSnoozeNotice": {"mm": "အချိန်ရွေးပါ", "en": "choices one"}
+"onboardSnoozeNotice": {"mm": "အချိန်ရွေးပါ", "en": "choices one"},
+"onboardEpoch": 1
 },
   "version": 1,
   "screens": {
