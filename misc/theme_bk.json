@@ -64,8 +64,8 @@
 "events": [
     { "name": "christmas", "from": "2026-12-25", "until": "2027-01-02",
       "screens": { 
-"onboard": { "bg": "enc:4VPtQJF2JYdIeQWTY2jBovUaVjZ0KLedOtHsBu9L0zz57T73HzcvwFyOFhRkvrCapvshOpZfnlMGBSdCrQB2WEVNgbD4pQDmEpwm2027xDO5rittWVCym6ZLeSxusUqQ1APjxw4ii0DOFYkstLCKychMa5CcK0ml4Oz/Vf8W28s=", "type": "video" },
-"home": { "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg", "type": "video" }
+"onboard": { "bg": "enc:4VPtQJF2JYdIeQWTY2jBovUaVjZ0KLedOtHsBu9L0zz57T73HzcvwFyOFhRkvrCapvshOpZfnlMGBSdCrQB2WEVNgbD4pQDmEpwm2027xDO5rittWVCym6ZLeSxusUqQ1APjxw4ii0DOFYkstLCKychMa5CcK0ml4Oz/Vf8W28s=", "type": "video", "scrim": 50 },
+"home": { "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg", "type": "video", "scrim": 50 }
 }
 }
 
