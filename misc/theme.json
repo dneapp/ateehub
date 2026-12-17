@@ -16,8 +16,15 @@
           "scrim": 95
         }
       }
-    }
+    },
+  "colors": {
+    "blue": "#2F6BFF",
+    "accent": "#FFC933",
+    "buttonGradient": true
+  }
   },
+
+
 "config": { 
 "onboardSnoozeHours": [1, 3, 5, 7, 9],
 "onboardSnoozeNotice": {"mm": "အချိန်ရွေးပါ", "en": "choices one"},
