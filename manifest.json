@@ -88,8 +88,11 @@
       "v": 1
     }
   ],
+
   "media_file": "misc/media.json",
+
   "lessons_file": "misc/lessons.json",
+
   "books": [
     {
       "id": "ydy",
@@ -156,7 +159,9 @@
       "v": 1
     }
   ],
+
   "audsync_url": "enc:virwsWg4B6miXNCvDCVUOdKsADCyy+JotNZNXtgiro8pZe/4pq10BkzjHQr5EcawrCNdSfQj7SQat31pjL0dEloJlHnQ8bHHbwTYr2fLY0E=",
+
   "maharb": {
     "file": "docs/enc/a24mhb",
     "encrypted": true,
