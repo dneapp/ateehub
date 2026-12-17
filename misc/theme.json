@@ -66,5 +66,5 @@
       }
     }
   ],
-  "colors": { "blue": "#2F6BFF", "accent": "#FFC933", "buttonGradient": false }
+  "colors": { "blue": "#2F6BFF", "accent": "#FFC933", "buttonGradient": true }
 }
