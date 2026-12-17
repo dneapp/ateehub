@@ -7,7 +7,7 @@
     },
       "screens": {
         "home": {
-          "bg": "enc:NE1tTr06hBCZW4qLvlPcz/srP9okFMtvUqoTHn8VxdWxljTVQ4kpPKr7HyCqZhPMK4goNc/qogS9lBZgO9BfE+kcbmqmtfTDyFn6DWakRfqc0kp8da5OoqgwU8frYF8qe9kxWri52c6464M3ApqSYA+rlTABF45JFUnQp4ybbHQ=",
+          "bg": "https://drive.usercontent.google.com/download?id=1djR-koMmDV7R80_TENgNUjvnPbP22rd0&export=download",
           "type": "video"
         },
         "onboard": {
@@ -37,7 +37,7 @@
       "type": "video"
     },
     "home": {
-      "bg": "enc:NE1tTr06hBCZW4qLvlPcz/srP9okFMtvUqoTHn8VxdWxljTVQ4kpPKr7HyCqZhPMK4goNc/qogS9lBZgO9BfE+kcbmqmtfTDyFn6DWakRfqc0kp8da5OoqgwU8frYF8qe9kxWri52c6464M3ApqSYA+rlTABF45JFUnQp4ybbHQ=",
+      "bg": "https://drive.usercontent.google.com/download?id=1djR-koMmDV7R80_TENgNUjvnPbP22rd0&export=download",
       "type": "video"
     }
   },
