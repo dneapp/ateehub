@@ -2,6 +2,7 @@
   "stories": [
     {
       "id": "osho01",
+      "minutes": 6,
       "title": "အပိုင်း (၁)",
       "file": "story/await.json",
       "v": 1,
@@ -22,6 +23,7 @@
     {
       "after": "osho01",
       "id": "osho02",
+      "minutes": 6,
       "title": "အပိုင်း (၂)",
       "file": "story/await.json",
       "v": 2,
