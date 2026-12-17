@@ -3,7 +3,7 @@
 "story": { "file": "misc/story.json", "v": 1, "encrypted": false, "locked": true },
    "story_more": [
   { "file": "misc/story_p1.json", "v": 2, "encrypted": false, "locked": true },
-{ "file": "misc/story_p2.json", "v": 1, "encrypted": false, "locked": true }
+{ "file": "misc/story_p2.json", "v": 2, "encrypted": false, "locked": true }
 ],
 
   "tarot": [
