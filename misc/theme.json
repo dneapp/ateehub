@@ -14,7 +14,7 @@
       }
     }
   },
-"config": { "onboardSnoozeHours": [6, 12, 24] },
+"config": { "onboardSnoozeHours": [1, 3, 5, 7, 9] },
 "onboardSnoozeNotice": {"mm": "ပြန်ပြမှာနော်", "en": "see you again"},
   "version": 1,
   "screens": {
