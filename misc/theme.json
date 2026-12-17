@@ -5,9 +5,7 @@
 "fakeNow": "2026-12-26",
     "screens": {
 
-"home": { "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg", "type": "video" },
-
-"onboard": { "bg": "enc:KYzEXLXs/8aJNhQe/KUWClOK/6KkXQr/vivdp6StPFDzsppVXXIwLI22I4twrWaUQNQ253goRtH/zBq/0DR3ilxupWv71HcES4Sxyomnrb2uN9Mv9hcBsz0Uj81GXZ55YQup5rzUE3b+BNZ/82bgEhbUf+Buj9mKoWv6SZCQzEo=", "type": "video" }
+"home": { "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg", "type": "video" }
 
 
     }
@@ -26,9 +24,9 @@
   "icons": {
 
   "onb_card0": "",
-  "onb_card1": "enc:...",
-  "onb_card2": "enc:...",
-  "onb_card3": "enc:...",
+  "onb_card1": "",
+  "onb_card2": "",
+  "onb_card3": "",
 
   "onb_icon0": "https://drive.usercontent.google.com/download?id=1ar3Ot8FJ0EmmASvp--22fdGOA_5meNWQ&export=download",
   "onb_icon1": "https://drive.usercontent.google.com/download?id=1affBnsDw5WPWka_5svjqVA_idauHPSs8&export=download",
