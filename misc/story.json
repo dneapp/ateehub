@@ -4,6 +4,7 @@
   "stories": [
     {
       "id": "stosho",
+      "minutes": 6,
       "title": "အိုရှိုး ဆိုတာ ဘယ်သူလဲ",
       "file": "story/oshogemini.json",
       "v": 1,
