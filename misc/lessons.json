@@ -2,15 +2,15 @@
 
 "lessons": [
 
-  {"id": "test01", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "", "encrypted": true, "locked": true, "v": 1 },
+  {"id": "test01", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "lesns/", "encrypted": true, "locked": true, "v": 1 },
 
-  {"id": "test02", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "", "encrypted": true, "locked": true, "v": 1 },
+  {"id": "test02", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "lesns/", "encrypted": true, "locked": true, "v": 1 },
 
-  {"id": "test03", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "", "encrypted": true, "locked": true, "v": 1 },
+  {"id": "test03", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "lesns/", "encrypted": true, "locked": true, "v": 1 },
 
-  {"id": "test04", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "", "encrypted": true, "locked": true, "v": 1 },
+  {"id": "test04", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "lesns/", "encrypted": true, "locked": true, "v": 1 },
 
-  {"id": "test05", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "", "encrypted": true, "locked": true, "v": 1 },
+  {"id": "test05", "lang": "mm", "title": "လေ့ကျင့်စမ်းသပ်", "summary": "စမ်းသပ်", "file": "lesns/", "encrypted": true, "locked": true, "v": 1 },
 
    {"id": "hacker", "lang": "mm", "title": "ဟက်ကာလက်စွဲ", "summary": "ဘန်ကောက်လို့ ဘာလို့ခေါ်လဲ", "type": "pdf", "file": "pdfs/enc/hacker.pdf", "encrypted": true, "locked": true, "v": 1 },
 
