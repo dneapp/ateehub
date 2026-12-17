@@ -6,7 +6,9 @@
         "home": {
           "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg",
           "type": "video"
-        }
+        },
+"onboard": { "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=", "type": "video", "scrim": 75 }
+
       }
     }
   },
