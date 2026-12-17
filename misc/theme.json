@@ -1,5 +1,18 @@
 {
 
+"devices": {
+  "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
+"fakeNow": "2026-12-26",
+    "screens": {
+
+"home": { "bg": "enc:FqCMF2BvsLoI6rtKQ+vd0PmFpEhU2TmtSN6DKNfZKvswIpxcN4URQfcwJtkIS92qCSOIElW6GTweBUSow+NBOzBw1F8BKHKrX1KMqaXHnG8uxS3/0W4jo2TLy+RZsPEtAoqFIStsp5XvlLhSEwDt8gYF7cMCZEBk6lcoHFVQlVJ+xm9HBsCI0V/woaFDiBpg", "type": "video" },
+
+"onboard": { "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=", "type": "video" }
+
+    }
+  }
+},
+
   "version": 1,
   "screens": {
 
@@ -40,7 +53,7 @@
 "rfive": "https://drive.usercontent.google.com/download?id=1gfP4KqrjearfGp46GovohK063y_c_n_t&export=download",
 
         "premium": "https://drive.usercontent.google.com/download?id=1b9RFKT5LogqEQg9OOBB7lbk-ketXSMGS&export=download",
-         
+
          "shuu": "https://drive.usercontent.google.com/download?id=1bDScb6jMBbcEmcJyS_1YJrfnzOiOeQQF&export=download",
        "hi": "enc:AWlOi0U1yNAwiCRYLqRvNL9gfyWjyBGxF40uHadMcugVnRGZq64W/P/vqpYC6a8k9rqAMSZrBZPKdrn53MDKzA==",
        "about": "https://drive.usercontent.google.com/download?id=1b5nOnkYefooDrgJxU6a3mro-kp2dvYIU&export=download",
@@ -53,11 +66,5 @@
       "screens": { "onboard": { "bg": "enc:4VPtQJF2JYdIeQWTY2jBovUaVjZ0KLedOtHsBu9L0zz57T73HzcvwFyOFhRkvrCapvshOpZfnlMGBSdCrQB2WEVNgbD4pQDmEpwm2027xDO5rittWVCym6ZLeSxusUqQ1APjxw4ii0DOFYkstLCKychMa5CcK0ml4Oz/Vf8W28s=", "type": "video" } } }
   ],
 
-"devices": {
-  "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": { "fakeNow": "2026-12-26",
-   "screens": { "home": {}, "onboard": {} } }
-},
-
     "colors": { "blue": "#2F6BFF", "yellow": "#FFC933" }
-
 }
