@@ -273,6 +273,7 @@
 "onb_k3": { 
 "mm": "စာဖတ်ကြပါ", "en": "Let's read now" },
 "onb_hold":  {"mm": "ကြာကြာဖိပါ", "eng": "longpress" },
+"onb_snooze": {"mm": "မပြနဲ့ဦး", "eng": "not show yet" },
 
   "fg_tag": {
     "mm": "အခမဲ့",
