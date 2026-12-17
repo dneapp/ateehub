@@ -52,8 +52,8 @@
   "events": [
     {
       "name": "christmas",
-      "from": "2026-12-25",
-      "until": "2027-01-02",
+      "from": "12-25", "until": "01-02", "repeat": "yearly",
+"colors": { "blue": "#C62828", "accent": "#2E7D32", "buttonGradient": true },
       "screens": {
         "onboard": {
           "bg": "enc:4VPtQJF2JYdIeQWTY2jBovUaVjZ0KLedOtHsBu9L0zz57T73HzcvwFyOFhRkvrCapvshOpZfnlMGBSdCrQB2WEVNgbD4pQDmEpwm2027xDO5rittWVCym6ZLeSxusUqQ1APjxw4ii0DOFYkstLCKychMa5CcK0ml4Oz/Vf8W28s=",
