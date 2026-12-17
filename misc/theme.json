@@ -7,7 +7,7 @@
     },
       "screens": {
         "home": {
-          "bg": "https://drive.usercontent.google.com/download?id=1djR-koMmDV7R80_TENgNUjvnPbP22rd0&export=download",
+          "bg": "https://drive.usercontent.google.com/download?id=1VMsk8RfbHAiswOpuTd-p5C-aJdTw7rpR&export=download",
           "type": "video"
         },
         "onboard": {
@@ -37,7 +37,7 @@
       "type": "video"
     },
     "home": {
-      "bg": "https://drive.usercontent.google.com/download?id=1djR-koMmDV7R80_TENgNUjvnPbP22rd0&export=download",
+      "bg": "https://drive.usercontent.google.com/download?id=1VMsk8RfbHAiswOpuTd-p5C-aJdTw7rpR&export=download",
       "type": "video"
     }
   },
