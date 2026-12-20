@@ -3,7 +3,7 @@
 "story": { "file": "misc/story.json", "v": 1, "encrypted": false, "locked": true },
    "story_more": [
   { "file": "misc/story_p1.json", "v": 2, "encrypted": false, "locked": true },
-{ "file": "misc/story_p2.json", "v": 1, "encrypted": false, "locked": true }
+{ "file": "misc/story_p2.json", "v": 2, "encrypted": false, "locked": true }
 ],
 
   "tarot": [
@@ -88,8 +88,11 @@
       "v": 1
     }
   ],
+
   "media_file": "misc/media.json",
+
   "lessons_file": "misc/lessons.json",
+
   "books": [
     {
       "id": "ydy",
@@ -156,7 +159,9 @@
       "v": 1
     }
   ],
+
   "audsync_url": "enc:virwsWg4B6miXNCvDCVUOdKsADCyy+JotNZNXtgiro8pZe/4pq10BkzjHQr5EcawrCNdSfQj7SQat31pjL0dEloJlHnQ8bHHbwTYr2fLY0E=",
+
   "maharb": {
     "file": "docs/enc/a24mhb",
     "encrypted": true,
@@ -208,13 +213,21 @@
     "en": "docs/hypno_en.md"
   },
   "banners": [
+{
+      "id": "b7",
+      "image": "https://drive.usercontent.google.com/download?id=1ktXu_Z6ZnGzEGIwypiVaY2Owi5MJuBzD&export=download",
+      "title": "ဉာဏ်စမ်း ကစားမယ်",
+      "encrypted": false,
+      "action_type": "act",
+      "action_target": "rfive"
+    },
     {
       "id": "b1",
       "image": "https://drive.usercontent.google.com/download?id=1cWZo1NfzrheOLpqDc_6UKqqaUgVWIQm7&export=download",
       "title": "Sudoku ကစားမယ်",
       "encrypted": false,
       "action_type": "act",
-      "action_target": "rfive:long"
+      "action_target": "rfive:1"
     },
     {
       "id": "b2",
@@ -246,8 +259,17 @@
       "action_type": "tab",
       "action_target": "lessons",
       "encrypted": false
+    },
+{
+      "id": "b6",
+      "image": "https://drive.usercontent.google.com/download?id=1utGAhnlWZOicsVK9-PDRXf46MXrYFFy1&export=download",
+      "title": "စာရင်းတွေလုပ်မယ်",
+      "encrypted": false,
+      "action_type": "act",
+      "action_target": "rone:long"
     }
   ],
+
   "files": [
     {
       "name": "docs/hypno_mm.md",
@@ -271,6 +293,9 @@
       "v": 1
     }
   ],
+  
+  "free_keys": ["mmcal" ],
+
   "access": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
@@ -305,8 +330,9 @@
         "audsync",
         "accgen",
         "lch",
-        "lock_01",
-        "lock_02",
+        "vidlk_01",
+        "imglk_01",
+        "imglk_02",
         "mhbc",
         "igwzc",
         "img_intro",
@@ -440,7 +466,6 @@
         "quiz",
         "qplay",
         "storyv",
-        "mmcal",
         "apos",
         "igwzfull",
         "mhbc",
@@ -453,7 +478,6 @@
         "quiz",
         "qplay",
         "storyv",
-        "mmcal",
         "ချုန်းကဒီး release"
       ]
     }
