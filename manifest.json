@@ -227,7 +227,7 @@
       "title": "Sudoku ကစားမယ်",
       "encrypted": false,
       "action_type": "act",
-      "action_target": "rfive:long"
+      "action_target": "rfive:1"
     },
     {
       "id": "b2",
