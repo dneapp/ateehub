@@ -294,7 +294,7 @@
     }
   ],
   
-  "free_keys": ["mmcal" ],
+  "free_keys": ["mmcal", "qplay" ],
 
   "access": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
@@ -302,7 +302,6 @@
       "keys": [
         "storyv",
         "dream",
-        "mmcal",
         "tarot",
         "jsonfix",
         "jsonck",
@@ -326,7 +325,6 @@
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -370,7 +368,6 @@
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -390,7 +387,6 @@
         "tarot",
         "storyv",
         "dream",
-        "mmcal",
         "ggdrive",
         "sdkhints",
         "apos",
@@ -410,7 +406,6 @@
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -427,7 +422,6 @@
       "keys": [
         "storyv",
         "dream",
-        "mmcal",
         "ggdrive",
         "sdkhints",
         "apos",
@@ -447,7 +441,6 @@
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -464,7 +457,6 @@
       "keys": [
         "tarot",
         "quiz",
-        "qplay",
         "storyv",
         "apos",
         "igwzfull",
@@ -476,7 +468,6 @@
       "value": "w1:FA4vzy3cdMAAdmwzAnxAu43t7yk6BlxXEWJ/NQ8xyYbObecdWUY+PJIPVxE=",
       "keys": [
         "quiz",
-        "qplay",
         "storyv",
         "ချုန်းကဒီး release"
       ]
