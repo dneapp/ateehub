@@ -293,6 +293,9 @@
       "v": 1
     }
   ],
+  
+  "free_keys": ["mmcal" ],
+
   "access": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
@@ -463,7 +466,6 @@
         "quiz",
         "qplay",
         "storyv",
-        "mmcal",
         "apos",
         "igwzfull",
         "mhbc",
@@ -476,7 +478,6 @@
         "quiz",
         "qplay",
         "storyv",
-        "mmcal",
         "ချုန်းကဒီး release"
       ]
     }
