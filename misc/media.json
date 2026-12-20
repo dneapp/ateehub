@@ -6,7 +6,7 @@
   {"id": "aud_intro", "type": "audio", "title": "အသံ စမ်းသပ်", "url": "auds/enc/aud01.mp3", "thumb" :"thumbs/thumbaud.webp", "encrypted": true, "locked": true, "size": 500000, "v": 2 },
   {"id": "vid_intro", "type": "video", "title": "ဗီဒီယို စမ်းသပ်", "url": "vids/enc/sample.mp4", "thumb":"thumbs/thumbvid.webp", "encrypted": true, "locked": true, "size": 5000000, "v": 1 },
 
-  {"id": "vidlk_01", "type": "video", "title": "video စမ်းသပ်", "url": "https://drive.usercontent.google.com/download?id=1CCohEpTPXfvcYfsKP8wsKe1wbCMij0y_&export=download", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "vidlk_01", "type": "image", "title": "video စမ်းသပ်", "url": "https://drive.usercontent.google.com/download?id=1CCohEpTPXfvcYfsKP8wsKe1wbCMij0y_&export=download", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
   {"id": "gif_01", "type": "image", "title": "ဂဖ်စမ်းသပ်", "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/tenor_1.gif", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
   {"id": "ss_01", "type": "image", "title": "01", "url": "https://drive.usercontent.google.com/download?id=1K4n8Ai10y9dyGLYMkt-6RleMaHMB2Hou&export=download", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
   {"id": "ss_02", "type": "image", "title": "02", "url": "https://drive.usercontent.google.com/download?id=1GgJBnYE_GYjM2qAHsWX1aMHJr3MGFl-L&export=download", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
