@@ -196,16 +196,16 @@
   "screenshot": "enc:oV1ZXcylIyCtR65rSYhUj09IMnUWzPkIlwdbqWwbMMVpgQLWIlPu4HPKIpcfFHJG",
 
   "update": {
-    "version":  7,
-    "name": "7.1",
+    "version":  10,
+    "name": "10.3",
     "url": "apk/update.apk",
     "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 လုပ်နေစဉ် မနှောင့်ယှက်ဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
     "notes_en": "Not including file",
     "enabled": true,
     "cancel": false,
-    "min_version": 7,
-    "size": "10 MB",
-    "sha256": "",
+    "min_version": 10,
+    "size": "9 MB",
+    "sha256": "f64465b25f3c971f4dbffb68bdcf6ab2007d7956fe74ed4d9f20cc6025f258d5",
     "web_url": ""
   },
   "guide": {
