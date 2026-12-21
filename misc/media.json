@@ -7,10 +7,10 @@
   {"id": "vid_intro", "type": "video", "title": "ဗီဒီယို စမ်းသပ်", "url": "vids/enc/sample.mp4", "thumb":"thumbs/thumbvid.webp", "encrypted": true, "locked": true, "gallery": false, "size": 5000000, "v": 1 },
 
 
-  {"id": "img_01", "type": "image", "title": "ပျင်းလို့ထိုင်နေတာ", "format": "ပုံ", "url": "https://i.pinimg.com/736x/90/a9/61/90a961ad76bcfe745067563c5fb0926e.jpg", "thumb": "thumbs/gallery.webp", "size": 0, "w": 500, "h": 500, "color": "#C9A27A", "v": 1, "group": "g01", "order": 1 },
-  {"id": "img_02", "type": "image", "title": "ပျင်းလို့ထိုင်နေတာ", "url": "https://i.pinimg.com/736x/31/32/08/3132085531fdfeff17c1564b4212b786.jpg", "thumb": "thumbs/gallery.webp", "size": 0, "v": 1, "group": "g01", "order": 2 },
-  {"id": "img_03", "type": "image", "title": "ပျင်းလို့ထိုင်နေတာ", "url": "https://i.pinimg.com/736x/80/9a/e2/809ae2328b9901c900915d79573781d1.jpg", "thumb": "thumbs/gallery.webp", "size": 0, "v": 1, "group": "g01", "order": 3 },
-  {"id": "vidlk_01", "type": "video", "title": "video စမ်းသပ်", "url": "https://drive.usercontent.google.com/download?id=1CCohEpTPXfvcYfsKP8wsKe1wbCMij0y_&export=download", "thumb": "thumbs/gallery.webp", "size": 0, "v": 1 },
+  {"id": "img_01", "type": "image", "title": "ပျင်းလို့ထိုင်နေတာ", "format": "ပုံ", "url": "https://i.pinimg.com/736x/90/a9/61/90a961ad76bcfe745067563c5fb0926e.jpg", "thumb": "", "size": 0, "w": 500, "h": 500, "color": "#C9A27A", "v": 1, "group": "g01", "order": 1 },
+  {"id": "img_02", "type": "image", "title": "ပျင်းလို့ထိုင်နေတာ", "url": "https://i.pinimg.com/736x/31/32/08/3132085531fdfeff17c1564b4212b786.jpg", "thumb": "", "size": 0, "v": 1, "group": "g01", "order": 2 },
+  {"id": "img_03", "type": "image", "title": "ပျင်းလို့ထိုင်နေတာ", "url": "https://i.pinimg.com/736x/80/9a/e2/809ae2328b9901c900915d79573781d1.jpg", "thumb": "", "size": 0, "v": 1, "group": "g01", "order": 3 },
+  {"id": "vidlk_01", "type": "video", "title": "video စမ်းသပ်", "url": "https://drive.usercontent.google.com/download?id=1CCohEpTPXfvcYfsKP8wsKe1wbCMij0y_&export=download", "thumb": "", "size": 0, "v": 1 },
   {"id": "gif_01", "type": "image", "title": "ဂဖ်စမ်းသပ်", "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/tenor_1.gif", "thumb": "thumbs/gallery.webp", "size": 0, "v": 1 },
   {"id": "ss_01", "type": "image", "title": "01", "url": "https://drive.usercontent.google.com/download?id=1K4n8Ai10y9dyGLYMkt-6RleMaHMB2Hou&export=download", "thumb": "", "size": 0, "v": 1 },
   {"id": "ss_02", "type": "image", "title": "02", "url": "https://drive.usercontent.google.com/download?id=1GgJBnYE_GYjM2qAHsWX1aMHJr3MGFl-L&export=download", "thumb": "", "size": 0, "v": 1 },
@@ -31,10 +31,10 @@
   {"id": "ss_17", "type": "image", "title": "17", "url": "https://drive.usercontent.google.com/download?id=1RqlcjK1Af7Kmud7HfyB8v-82lgF_isAQ&export=download", "thumb": "", "size": 0, "v": 1 },
   {"id": "ss_18", "type": "image", "title": "18", "url": "https://drive.usercontent.google.com/download?id=1bwSFMvjops5s1C77IvuqkNjmnSnz1LD0&export=download", "thumb": "", "size": 0, "v": 1 },
   {"id": "ss_19", "type": "image", "title": "19", "url": "https://drive.usercontent.google.com/download?id=1oV7eQBhfVBGWCCrCcjbBzXo8Y9uQP7qg&export=download", "thumb": "", "size": 0, "v": 1 },
-  {"id": "ss_20", "type": "image", "title": "အိပ်ရေးမဝဘူး", "url": "enc:H7U5oIyFaP6Ec9zNo1umHTDbsXWOO7ux9EFHYUY8Bj3vcwg/7YQ1M+OaL9U4V4TTLGa1r+0KukHLv6x0taOcanCyy5vUQJhQmzj3E2d+6zvDL352MxgQYfQn5D8kkvdpTErM+ZFhk7fQjaiQw/zkU57v2zsJUzSqz/AS53xQSaY=", "thumb": "thumbs/gallery.webp", "encrypted": true, "size": 0, "v": 1 },
+  {"id": "ss_20", "type": "image", "title": "အိပ်ရေးမဝဘူး", "url": "enc:H7U5oIyFaP6Ec9zNo1umHTDbsXWOO7ux9EFHYUY8Bj3vcwg/7YQ1M+OaL9U4V4TTLGa1r+0KukHLv6x0taOcanCyy5vUQJhQmzj3E2d+6zvDL352MxgQYfQn5D8kkvdpTErM+ZFhk7fQjaiQw/zkU57v2zsJUzSqz/AS53xQSaY=", "thumb": "", "encrypted": true, "size": 0, "v": 1 },
 
-  {"id": "imglk_01", "type": "image", "title": "မူရင်းနှစ်", "url": "enc:cEuSR4qU5ifwMsQiME7fU6IS7KdAtkomrR/SFbcLfVa3c8mQwxWqSMYB7sM2mXqy9WIf6xOlkWOXBRsIIiVGp20YWC0iXqYIkiJGl0hLytfd8JVK8J4i/SZx5TsaTk9lx6ikzHB2UwidsRJwBPoj86HZr9VOWxOCBdv147TDgRo=", "thumb": "thumbs/gallery.webp", "encrypted": true, "locked": true, "size": 0, "v": 1 },
-{"id": "imglk_02", "type": "image", "title": "မူရင်းတစ်", "url": "enc:bvkpg1+sVZm4tpmVQ2Q1PU00nQonmSTBanBOGW/f5YHue8wxp4KlNTkclvfWLWUrtea7ayWfcn3reQigY/s3SXotVIDrOGvC0mA5JKBKWrK/joKMtt9GGNu4HpgWoxWEYUATK1z2uWCnLZcgPyD/lHdcEtnDp225FbYXDhJSUTo=", "thumb": "thumbs/gallery.webp", "encrypted": true, "locked": true, "size": 0, "v": 1 }
+  {"id": "imglk_01", "type": "image", "title": "မူရင်းနှစ်", "url": "enc:cEuSR4qU5ifwMsQiME7fU6IS7KdAtkomrR/SFbcLfVa3c8mQwxWqSMYB7sM2mXqy9WIf6xOlkWOXBRsIIiVGp20YWC0iXqYIkiJGl0hLytfd8JVK8J4i/SZx5TsaTk9lx6ikzHB2UwidsRJwBPoj86HZr9VOWxOCBdv147TDgRo=", "thumb": "", "encrypted": true, "locked": true, "size": 0, "v": 1 },
+{"id": "imglk_02", "type": "image", "title": "မူရင်းတစ်", "url": "enc:bvkpg1+sVZm4tpmVQ2Q1PU00nQonmSTBanBOGW/f5YHue8wxp4KlNTkclvfWLWUrtea7ayWfcn3reQigY/s3SXotVIDrOGvC0mA5JKBKWrK/joKMtt9GGNu4HpgWoxWEYUATK1z2uWCnLZcgPyD/lHdcEtnDp225FbYXDhJSUTo=", "thumb": "", "encrypted": true, "locked": true, "size": 0, "v": 1 }
 
 ]
 
