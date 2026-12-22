@@ -296,12 +296,10 @@
   ],
    
   "access": {
-    "free_keys": ["mmcal", "qplay" ],
+    "free_keys": ["quiz", "mmcal", "qplay" ],
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
       "keys": [
-
-        "quiz",
         "storyv",
         "dream",
         "tarot",
@@ -343,7 +341,6 @@
     "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
       "value": "w1:3p9GtiBQIF7W/tU5/V93UFhRSycPWmBpC8CZQocWUkZSx3O/5VyPeCrNTaM=",
       "keys": [
-        "quiz",
         "storyv",
         "dream",
         "mmcal",
@@ -385,7 +382,6 @@
     "enc:atTexWa2ae46DLb4I5g1hyJMcNr6IsSRywWlFtMlY7CDfCjmqBckTIz2uc8P2Y7H": {
       "value": "w1:MV1WH3wen1tbB5ZztWalj53lt7oBjMqIGb86GEpUX+CaCdS53/cWyKxYAa4=",
       "keys": [
-        "quiz",
         "tarot",
         "storyv",
         "dream",
@@ -421,7 +417,6 @@
     "enc:WW2QzA3qmlEkqARaO2825sXHTzyLTGI+j8pQooFK0JUa6jERc1PWx5zAQO9DlPSN": {
       "value": "w1:XB25bWx31kivuGVzNFP4BUWYinezHUobQMV1jNN2+xclQkESxn+8tXTfbDY=",
       "keys": [
-        "quiz",
         "storyv",
         "dream",
         "ggdrive",
@@ -456,7 +451,6 @@
     "enc:p3Jbk3NH/wictLw096Qt48seY0irrgZCyK9S4x+uYoxDgLO17KN4oVMuAqXvHUmY": {
       "value": "w1:N0yGInC3ReRhXwZy3QuUGsMc6ADbQWTJI2A8v30iUQxQwmnC+2ehNjKendk=",
       "keys": [
-        "quiz",
         "tarot",
         "storyv",
         "apos",
@@ -468,7 +462,6 @@
     "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": {
       "value": "w1:FA4vzy3cdMAAdmwzAnxAu43t7yk6BlxXEWJ/NQ8xyYbObecdWUY+PJIPVxE=",
       "keys": [
-        "quiz",
         "storyv",
         "ချုန်းကဒီး release"
       ]
