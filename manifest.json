@@ -183,7 +183,8 @@
     "locked": true,
     "v": 1,
     "time": 35,
-    "maxError": 5
+    "maxError": 5,
+    "quizHalf": 3
   },
   "watermark": {
     "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": "ချုန်းကဒီး ဖာခေါင်း အကြွေးပေးရန်",
