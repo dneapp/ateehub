@@ -3,6 +3,7 @@
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
 
 "config": {
+      "perfOverlay": true,
       "forceOnboard": false
     },
       "screens": {
