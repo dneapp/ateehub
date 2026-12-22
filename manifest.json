@@ -181,7 +181,7 @@
     "file": "others/quiz",
     "encrypted": true,
     "locked": true,
-    "v": 1,
+    "v": 2,
     "time": 35,
     "maxError": 5,
     "quizHalf": 3
