@@ -181,7 +181,7 @@
     "file": "others/quiz",
     "encrypted": true,
     "locked": true,
-    "v": 2,
+    "v": 3,
     "time": 35,
     "maxError": 5,
     "quizHalf": 3
@@ -200,7 +200,7 @@
     "version":  10,
     "name": "10.3",
     "url": "apk/update.apk",
-    "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 လုပ်နေစဉ် မနှောင့်ယှက်ဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
+    "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 သောက်နေပါသည် မနှောင့်ယှက်ဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
     "notes_en": "Not including file",
     "enabled": true,
     "cancel": false,
