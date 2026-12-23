@@ -72,7 +72,7 @@
   "events": [
     {
       "name": "christmas",
-      "from": "12-25",
+      "from": "12-23",
       "until": "01-02",
       "repeat": "yearly",
       "forceOnboard": true,
