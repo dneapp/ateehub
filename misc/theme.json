@@ -75,7 +75,7 @@
       "from": "12-23",
       "until": "01-02",
       "repeat": "yearly",
-      "forceOnboard": true,
+      "forceOnboard": false,
       "colors": {
         "blue": "#C62828",
         "accent": "#2E7D32",
