@@ -6,6 +6,8 @@
 { "file": "misc/story_p2.json", "v": 2, "encrypted": false, "locked": true }
 ],
 
+"garhtar": {"file": "misc/garhtar.json", "encrypted": false, "locked": false, "v": 1},
+
   "tarot": [
     {
       "id": "tarot_major",
