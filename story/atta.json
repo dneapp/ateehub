@@ -4,7 +4,7 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "လေဒီဟဂ်"
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
       "image": "https://drive.usercontent.google.com/download?id=102T0W0UlOii9KzhaAm2M42yMnhiOwalB&export=download",
       "voice": "story/ego_slate/voice/narrator.mp3"
