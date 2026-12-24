@@ -1,0 +1,226 @@
+{
+  "message": "ဒုက္ခဝေဒနာကို အဖော်လုပ်ထားသရွေ့ ပြောင်းလဲဖို့ ခက်နေမယ်။ မြွေလို အရေခွံဟောင်းကို စွန့်ပြီး ပကတိဘဝကို လက်ခံကြိုဆိုလိုက်ပါ။",
+  "bgm": "story/prob_p2/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/prob_p2/char/narrator.png",
+      "voice": "story/prob_p2/voice/narrator.mp3"
+    },
+    {
+      "id": "math_patient",
+      "name": "ကိန်းဂဏန်းလူနာ",
+      "color": "#F48FB1",
+      "side": "left",
+      "image": "https://example.com/prob_p2/char/math_patient.png",
+      "voice": "story/prob_p2/voice/math_patient.mp3",
+      "moods": {
+        "happy": "https://example.com/prob_p2/char/math_patient_happy.png"
+      }
+    },
+    {
+      "id": "doctor",
+      "name": "စိတ်ရောဂါကုဆရာဝန်",
+      "color": "#80CBC4",
+      "side": "right",
+      "image": "https://example.com/prob_p2/char/doctor.png",
+      "voice": "story/prob_p2/voice/doctor.mp3"
+    },
+    {
+      "id": "wife",
+      "name": "ဇနီးသည်",
+      "color": "#CE93D8",
+      "side": "left",
+      "image": "https://example.com/prob_p2/char/wife.png",
+      "voice": "story/prob_p2/voice/wife.mp3"
+    },
+    {
+      "id": "actor",
+      "name": "ရုပ်ရှင်မင်းသား",
+      "color": "#90CAF9",
+      "side": "left",
+      "image": "https://example.com/prob_p2/char/actor.png",
+      "voice": "story/prob_p2/voice/actor.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_prob_p2",
+      "title": "ဂဏန်း၊ အိမ်ထောင်နဲ့ မြွေအရေခွံပဟေဠိ",
+      "image": "https://example.com/prob_p2/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "prob_p2_start",
+      "type": "chapter_title",
+      "subtitle": "အပိုင်း ၂ - ဂဏန်းလှည့်ကွက်နဲ့ အရေခွံဟောင်း",
+      "next_scene": "prob_p2_s01"
+    },
+    {
+      "id": "prob_p2_s01",
+      "image": "https://example.com/prob_p2/bg/clinic.jpg",
+      "video_file": "story/prob_p2/vid/s01.mp4",
+      "lines": [
+        { "who": "narrator", "text": "သင်္ချာစမ်းသပ်မယ်တဲ့၊ ဒါပေမဲ့ လူနာရဲ့စိတ်က ဘယ်ရောက်နေလဲ။" },
+        { "who": "doctor", "text": "ကိန်းဂဏန်းတစ်ခုပေးစမ်းပါ၊ ဖုန်းနံပါတ်တော့ မဟုတ်စေနဲ့။" },
+        { "who": "math_patient", "text": "၇၉၂၅-၃၃၄၇ ပေးမယ်၊ အဲဒီမှာ ရည်းစား အလုပ်လုပ်တယ်။" }
+      ],
+      "next_scene": "prob_p2_s02"
+    },
+    {
+      "id": "prob_p2_s02",
+      "image": "https://example.com/prob_p2/bg/clinic.jpg",
+      "hint": "ဆက်တိုက်ပြောလိုက်တဲ့ ဂဏန်းသုံးခုကို မှတ်ထားပါ။",
+      "lines": [
+        { "who": "narrator", "text": "ဆရာဝန်က သာမန်ဂဏန်းတွေ တောင်းလိုက်တော့ သူပေးတာက ၃၇၊ ၂၂၊ ၃၇။" },
+        { "who": "math_patient", "text": "၃၇-၂၂-၃၇ ဆိုတဲ့ ကိုယ်ခန္ဓာအချိုးအစားက စိတ်ကြွစရာပဲ။", "mood": "happy" },
+        { "who": "narrator", "text": "ဖုန်းနံပါတ်မဟုတ်ရင်လည်း ရည်းစားကိုယ်ပေါ် ပြန်ရောက်သွားတာပဲ။" }
+      ],
+      "next_scene": "prob_p2_q1"
+    },
+    {
+      "id": "prob_p2_q1",
+      "type": "quiz",
+      "question": "လူနာပြောတဲ့ ကိုယ်ခန္ဓာအချိုးအစား ဂဏန်းတွေက ဘာလဲ။",
+      "options": [
+        "၃၆-၂၄-၃၆",
+        "၃၇-၂၂-၃၇",
+        "၃၈-၂၅-၃၈",
+        "၃၅-၂၁-၃၅"
+      ],
+      "answer": 1,
+      "hint": "အစနဲ့အဆုံးက ၃၇၊ အလယ်က ၂၂ ပါ။",
+      "from_scene": "prob_p2_s02",
+      "reward_jigsaw": "p_prob_p2:1",
+      "next_scene": "prob_p2_s03"
+    },
+    {
+      "id": "prob_p2_s03",
+      "image": "https://example.com/prob_p2/bg/home.jpg",
+      "lines": [
+        { "who": "narrator", "text": "၁၅ နှစ်လုံး ရန်ဖြစ်နေကြတဲ့ ဇနီးမောင်နှံ၊ ဘာလို့ မကွဲကြတာလဲ။" },
+        { "who": "wife", "text": "နေ့တိုင်း စကားများနေပေမဲ့ ခွဲသွားရင် ဘယ်လိုနေရမလဲ။" },
+        { "who": "narrator", "text": "သောကဝေဒနာက အထီးကျန်မှုထက်တော့ အဖော်ဖြစ်နေလို့ပေါ့။" }
+      ],
+      "next_scene": "prob_p2_s04"
+    },
+    {
+      "id": "prob_p2_s04",
+      "image": "https://example.com/prob_p2/bg/studio.jpg",
+      "video_file": "story/prob_p2/vid/s04.mp4",
+      "hint": "နှစ်ပေါင်း ဘယ်လောက်ကြာပြီလဲဆိုတာ နားထောင်ကြည့်။",
+      "lines": [
+        { "who": "narrator", "text": "မင်းသားကြီးကတော့ ကိုယ့်ကိုယ်ကိုယ် နှိမ့်ချပြီး ဆက်ရိုက်နေတုန်း။" },
+        { "who": "actor", "text": "ပါရမီမရှိဘူးလို့ ပြောပေမဲ့ ၂၀ နှစ်ရှိပြီ၊ နာမည်ကြီးတော့မယ်။" },
+        { "who": "doctor", "text": "မထက်မြက်ဘူးဆိုရင် ဘာလို့ ရုပ်ရှင်ရိုက်တာ မရပ်သေးတာလဲ။" }
+      ],
+      "summary": "မင်းသားရဲ့ အခြေအနေကို ဘယ်လို မြင်သလဲ။",
+      "choices": [
+        {
+          "text": "ရိုက်ကွင်းချက်ချင်းထွက် 🎬",
+          "next_scene": "prob_p2_s04a",
+          "note": "နှစ် ၂၀ ကျင့်သားရထားတဲ့ အလေ့အကျင့်က ချက်ချင်းမပြတ်ဘူး။"
+        },
+        {
+          "text": "အသားကျမှုကို နားလည် 💡",
+          "next_scene": "prob_p2_q2"
+        }
+      ]
+    },
+    {
+      "id": "prob_p2_s04a",
+      "image": "https://example.com/prob_p2/bg/studio.jpg",
+      "lines": [
+        { "who": "narrator", "text": "နှစ်ပေါင်းများစွာ ကျင့်သားရထားတဲ့ ပုံစံဟောင်းကို စွန့်ရတာ ကြောက်စရာပဲ။" },
+        { "who": "narrator", "text": "နာကျင်တဲ့ ဘာသာစကားနဲ့ပဲ အချိန်ကုန်နေကြတာ များတယ်။" }
+      ],
+      "next_scene": "prob_p2_q2"
+    },
+    {
+      "id": "prob_p2_q2",
+      "type": "quiz",
+      "question": "မင်းသားက ဒီနယ်ပယ်မှာ ဘယ်နှနှစ် ကြာပြီလဲ။",
+      "options": [
+        "၁၅ နှစ်",
+        "၁၀ နှစ်",
+        "၂၀ နှစ်",
+        "၂၅ နှစ်"
+      ],
+      "answer": 2,
+      "hint": "ဇနီးမောင်နှံထက် ငါးနှစ် ပိုကြာပါတယ်။",
+      "from_scene": "prob_p2_s04",
+      "reward_jigsaw": "p_prob_p2:2",
+      "next_scene": "prob_p2_s05"
+    },
+    {
+      "id": "prob_p2_s05",
+      "image": "https://example.com/prob_p2/bg/snake.jpg",
+      "lines": [
+        { "who": "narrator", "text": "ပြဿနာတစ်ခု ပျောက်သွားရင် ဘာနဲ့တူသလဲ သိလား။" },
+        { "who": "doctor", "text": "အရေခွံဟောင်းချွတ်ပြီး အသစ်လဲတဲ့ မြွေလိုပဲ၊ မြွေကတော့ အတူတူပဲ။" }
+      ],
+      "next_scene": "prob_p2_q3"
+    },
+    {
+      "id": "prob_p2_q3",
+      "type": "quiz",
+      "question": "ပြဿနာပြောင်းလဲပုံကို ဘာနဲ့ နှိုင်းယှဉ်ထားသလဲ။",
+      "options": [
+        "ပန်းပွင့်တဲ့ သစ်ပင်",
+        "အရေခွံလဲတဲ့ မြွေ",
+        "ပျံသန်းတဲ့ ငှက်",
+        "စီးဆင်းတဲ့ မြစ်"
+      ],
+      "answer": 1,
+      "hint": "ငိုတာကနေ ရယ်တာပြောင်းလည်း အထဲကသူက မပြောင်းဘူး။",
+      "from_scene": "prob_p2_s05",
+      "reward_jigsaw": "p_prob_p2:3",
+      "next_scene": "prob_p2_s06"
+    },
+    {
+      "id": "prob_p2_s06",
+      "image": "https://example.com/prob_p2/bg/garden.jpg",
+      "video_file": "story/prob_p2/vid/s06.mp4",
+      "lines": [
+        { "who": "narrator", "text": "ငိုကြွေးခြင်းရော ရယ်မောခြင်းရော ဘဝရဲ့ အလှတရားတွေပါပဲ။" },
+        { "who": "doctor", "text": "ပြဿနာမဖန်တီးတော့တဲ့အခါ ဘဝက သူ့လျှို့ဝှက်ချက်ကို ဖွင့်ပြလိမ့်မယ်။" },
+        { "who": "narrator", "text": "သိပ္ပံပညာရှင်က မုန့်စကောက်နေပေမဲ့ ဘဝကို ကြိုဆိုသူက ဧည့်သည်တော်ပဲ။" }
+      ],
+      "next_scene": "prob_p2_q4"
+    },
+    {
+      "id": "prob_p2_q4",
+      "type": "quiz",
+      "question": "ဘဝရဲ့ လျှို့ဝှက်ချက် စဖွင့်ချိန်က ဘယ်အချိန်လဲ။",
+      "options": [
+        "ပုလင်းထဲ ယင်ဖမ်းချိန်",
+        "အိမ်ထောင် ၁၅ နှစ်ပြည့်ချိန်",
+        "ရုပ်ရှင်ရိုက် ရပ်လိုက်ချိန်",
+        "ပြဿနာ မဖန်တီးတော့ချိန်"
+      ],
+      "answer": 3,
+      "hint": "မျက်လုံးကို ပိတ်မထားဘဲ လက်ခံကြိုဆိုချိန်ပါ။",
+      "from_scene": "prob_p2_s06",
+      "reward_jigsaw": "p_prob_p2:4",
+      "next_scene": "prob_p2_s07"
+    },
+    {
+      "id": "prob_p2_s07",
+      "image": "https://example.com/prob_p2/bg/garden.jpg",
+      "lines": [
+        { "who": "narrator", "text": "ကဲ၊ ဇာတ်လမ်းလည်း ပြီးသွားပြီ၊ ပြဿနာတွေကို ခဏချထားကြည့်ပါ။" },
+        { "who": "narrator", "text": "ဟာတာတာ ဗလာထဲမှာပဲ ဘဝရဲ့ အထူးဧည့်သည်တော် ဖြစ်လာနိုင်ပါတယ်။" }
+      ],
+      "next_scene": "prob_p2_end"
+    },
+    {
+      "id": "prob_p2_end",
+      "type": "chapter_end",
+      "subtitle": "အပိုင်း ၂ ပြီးပါပြီ"
+    }
+  ]
+}
