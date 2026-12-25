@@ -222,7 +222,7 @@
       "encrypted": false,
       "title": "စမ်းသပ်",
       "action_type": "web",
-      "action_target": "others/test.html"
+      "action_target": "https://dneapp.github.io/ateehub/others/test.html"
     },
 {
       "id": "b7",
