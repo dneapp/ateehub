@@ -218,10 +218,11 @@
   "banners": [
 {
       "id": "b8",
-      "image": "https://drive.usercontent.google.com/download?id=1gAFdOi94A3uVFoIOQlz4s4nVIvYEOg1q&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
       "encrypted": false,
       "title": "စမ်းသပ်",
-      "url": "others/test.html"
+      "action_type": "web",
+      "action_target": "others/test.html"
     },
 {
       "id": "b7",
