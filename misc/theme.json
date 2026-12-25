@@ -99,7 +99,7 @@
 
 "notices": [
   { "id": "daily-read",
-    "from": "2026-12-26", "until": "2027-01-31",
+    "from": "2026-12-25", "until": "2027-01-31",
     "repeat": "daily",
     "title": { "mm": "ဒီနေ့စာဖတ်ပါ", "en": "Read today" },
     "pages": [
