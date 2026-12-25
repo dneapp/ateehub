@@ -216,6 +216,16 @@
     "en": "docs/hypno_en.md"
   },
   "banners": [
+
+{
+      "id": "b9",
+      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
+      "encrypted": true,
+      "title": "Rubik's Cube",
+      "action_type": "zip",
+      "action_target": "https://drive.usercontent.google.com/download?id=1Bl3XBA97R2GMzGNsWGOuP_eC6arehPPh&export=download#rbc/dist/index.html",
+      "v": 1
+    },
 {
       "id": "b8",
       "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
