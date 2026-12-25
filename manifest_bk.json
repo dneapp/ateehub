@@ -6,6 +6,8 @@
 { "file": "misc/story_p2.json", "v": 2, "encrypted": false, "locked": true }
 ],
 
+"garhtar": {"file": "misc/garhtar.json", "encrypted": false, "locked": false, "v": 1},
+
   "tarot": [
     {
       "id": "tarot_major",
@@ -181,9 +183,10 @@
     "file": "others/quiz",
     "encrypted": true,
     "locked": true,
-    "v": 1,
+    "v": 3,
     "time": 35,
-    "maxError": 5
+    "maxError": 5,
+    "quizHalf": 3
   },
   "watermark": {
     "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": "ချုန်းကဒီး ဖာခေါင်း အကြွေးပေးရန်",
@@ -196,16 +199,16 @@
   "screenshot": "enc:oV1ZXcylIyCtR65rSYhUj09IMnUWzPkIlwdbqWwbMMVpgQLWIlPu4HPKIpcfFHJG",
 
   "update": {
-    "version":  7,
-    "name": "7.1",
+    "version":  10,
+    "name": "10.3",
     "url": "apk/update.apk",
-    "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 လုပ်နေစဉ် မနှောင့်ယှက်ဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
+    "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 သောက်နေပါသည် မနှောင့်ယှက်ဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
     "notes_en": "Not including file",
     "enabled": true,
     "cancel": false,
-    "min_version": 7,
-    "size": "10 MB",
-    "sha256": "",
+    "min_version": 10,
+    "size": "9 MB",
+    "sha256": "f64465b25f3c971f4dbffb68bdcf6ab2007d7956fe74ed4d9f20cc6025f258d5",
     "web_url": ""
   },
   "guide": {
@@ -213,6 +216,24 @@
     "en": "docs/hypno_en.md"
   },
   "banners": [
+
+{
+      "id": "b9",
+      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
+      "encrypted": true,
+      "title": "Rubik's Cube",
+      "action_type": "zip",
+      "action_target": "https://drive.usercontent.google.com/download?id=1Bl3XBA97R2GMzGNsWGOuP_eC6arehPPh&export=download#rbc/dist/index.html",
+      "v": 1
+    },
+{
+      "id": "b8",
+      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
+      "encrypted": false,
+      "title": "စမ်းသပ်",
+      "action_type": "web",
+      "action_target": "others/test.html"
+    },
 {
       "id": "b7",
       "image": "https://drive.usercontent.google.com/download?id=1ktXu_Z6ZnGzEGIwypiVaY2Owi5MJuBzD&export=download",
@@ -293,15 +314,14 @@
       "v": 1
     }
   ],
-   
+
   "access": {
-   "free_keys": ["mmcal", "qplay" ],
+    "free_keys": ["quiz", "mmcal", "arrone", "qplay" ],
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
       "keys": [
         "storyv",
         "dream",
-        "mmcal",
         "tarot",
         "jsonfix",
         "jsonck",
@@ -321,11 +341,9 @@
         "uztk",
         "igwzb",
         "books",
-        "quiz",
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -365,11 +383,9 @@
         "uztk",
         "igwzb",
         "books",
-        "quiz",
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -389,7 +405,6 @@
         "tarot",
         "storyv",
         "dream",
-        "mmcal",
         "ggdrive",
         "sdkhints",
         "apos",
@@ -405,11 +420,9 @@
         "uztk",
         "igwzb",
         "books",
-        "quiz",
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -426,7 +439,6 @@
       "keys": [
         "storyv",
         "dream",
-        "mmcal",
         "ggdrive",
         "sdkhints",
         "apos",
@@ -442,11 +454,9 @@
         "uztk",
         "igwzb",
         "books",
-        "quiz",
         "hypno",
         "hacker",
         "pdf01",
-        "qplay",
         "audsync",
         "accgen",
         "lch",
@@ -462,8 +472,6 @@
       "value": "w1:N0yGInC3ReRhXwZy3QuUGsMc6ADbQWTJI2A8v30iUQxQwmnC+2ehNjKendk=",
       "keys": [
         "tarot",
-        "quiz",
-        "qplay",
         "storyv",
         "apos",
         "igwzfull",
@@ -474,8 +482,6 @@
     "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": {
       "value": "w1:FA4vzy3cdMAAdmwzAnxAu43t7yk6BlxXEWJ/NQ8xyYbObecdWUY+PJIPVxE=",
       "keys": [
-        "quiz",
-        "qplay",
         "storyv",
         "ချုန်းကဒီး release"
       ]
