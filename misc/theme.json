@@ -1,7 +1,6 @@
 {
   "devices": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
-"fakeNow": "2026-12-25",
 "notices": [ { "id": "test", "title": "...", "body": "..." } ],
 
 "config": {
