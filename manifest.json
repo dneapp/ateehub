@@ -217,6 +217,13 @@
   },
   "banners": [
 {
+      "id": "b8",
+      "image": "https://drive.usercontent.google.com/download?id=1gAFdOi94A3uVFoIOQlz4s4nVIvYEOg1q&export=download",
+      "encrypted": false,
+      "title": "စမ်းသပ်",
+      "url": "others/test.html"
+    },
+{
       "id": "b7",
       "image": "https://drive.usercontent.google.com/download?id=1ktXu_Z6ZnGzEGIwypiVaY2Owi5MJuBzD&export=download",
       "title": "ဉာဏ်စမ်း ကစားမယ်",
