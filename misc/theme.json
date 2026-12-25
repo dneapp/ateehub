@@ -2,6 +2,8 @@
   "devices": {
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
 
+"notices": [ { "id": "test", "title": "...", "body": "..." } ],
+
 "config": {
       "perfOverlay": true,
       "forceOnboard": false
@@ -94,6 +96,19 @@
       }
     }
   ],
+
+"notices": [
+  { "id": "daily-read",
+    "from": "2026-12-26", "until": "2027-01-31",
+    "repeat": "daily",
+    "title": { "mm": "ဒီနေ့စာဖတ်ပါ", "en": "Read today" },
+    "pages": [
+      { "text": { "mm": "...", "en": "..." }, "image": "https://..." },
+      "စာတိုတစ်ခုလည်း ရတယ်"
+    ] },
+  { "id": "welcome-help", "help": "myHelpId", "repeat": "once" }
+],
+
   "colors": {
     "blue": "#2F6BFF",
     "accent": "#FFC933",
