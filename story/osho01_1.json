@@ -1,159 +1,166 @@
 {
-  "message": "ပြဿနာတွေကို ဖန်တီးနေသမျှ ဘဝရဲ့အနှစ်သာရကို မတွေ့နိုင်ဘူး။ ဟင်းလင်းပြင်ကို ကြောက်လို့ အတုအယောင်ပြဿနာတွေကို ဆုပ်ကိုင်မထားပါနဲ့။",
-  "bgm": "story/prob_p1/audio/bgm.mp3",
+  "message": "ပြဿနာဆိုတာ တစ်ခုပြီးရင် တစ်ခု ထပ်ပေါ်နေတတ်ပေမယ့်၊ ကိုယ့်စိတ်ထဲက အကြောက်တရားနဲ့ အကျင့်ဟောင်းကိုသာ သတိထားမိရင် အမှန်တရားကို မြင်လာနိုင်ပါတယ်။",
+  "bgm": "story/c03_p1/audio/bgm.mp3",
   "characters": [
     {
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/prob_p1/char/narrator.png",
-      "voice": "story/prob_p1/voice/narrator.mp3"
+      "image": "https://example.com/c03_p1/char/narrator.png",
+      "voice": "story/c03_p1/voice/narrator.mp3"
+    },
+    {
+      "id": "doc",
+      "name": "စိတ်ရောဂါကုဆရာဝန်",
+      "color": "#7CFC9A",
+      "side": "left",
+      "image": "https://example.com/c03_p1/char/doc.png",
+      "voice": "story/c03_p1/voice/doc.mp3",
+      "moods": {
+        "happy": "https://example.com/c03_p1/char/doc_happy.png"
+      }
     },
     {
       "id": "zebra_man",
       "name": "မြင်းကျားလူနာ",
-      "color": "#FFAB91",
-      "side": "left",
-      "image": "https://example.com/prob_p1/char/zebra_man.png",
-      "voice": "story/prob_p1/voice/zebra_man.mp3",
-      "moods": {
-        "happy": "https://example.com/prob_p1/char/zebra_man_happy.png"
-      }
-    },
-    {
-      "id": "doctor",
-      "name": "စိတ်ရောဂါကုဆရာဝန်",
-      "color": "#80CBC4",
+      "color": "#FFD54F",
       "side": "right",
-      "image": "https://example.com/prob_p1/char/doctor.png",
-      "voice": "story/prob_p1/voice/doctor.mp3"
+      "image": "https://example.com/c03_p1/char/zebra_man.png",
+      "voice": "story/c03_p1/voice/zebra_man.mp3"
     },
     {
       "id": "fly_youth",
       "name": "ယင်ကောင်လူငယ်",
-      "color": "#FFF59D",
-      "side": "left",
-      "image": "https://example.com/prob_p1/char/fly_youth.png",
-      "voice": "story/prob_p1/voice/fly_youth.mp3"
+      "color": "#FF8A80",
+      "side": "right",
+      "image": "https://example.com/c03_p1/char/fly_youth.png",
+      "voice": "story/c03_p1/voice/fly_youth.mp3"
     }
   ],
   "puzzles": [
     {
-      "id": "p_prob_p1",
-      "title": "အမည်းစင်းနဲ့ ယင်ကောင်ပဟေဠိ",
-      "image": "https://example.com/prob_p1/puzzle.jpg",
+      "id": "p_c03_p1",
+      "title": "အမည်းစင်းနဲ့ ယင်ကောင်ပုလင်း",
+      "image": "https://example.com/c03_p1/puzzle.jpg",
       "grid": 2
     }
   ],
   "scenes": [
     {
-      "id": "prob_p1_start",
+      "id": "c03_p1_start",
       "type": "chapter_title",
-      "subtitle": "အပိုင်း ၁ - အမည်းစင်းနဲ့ ဒစ္စကိုယင်ကောင်",
-      "next_scene": "prob_p1_s01"
+      "subtitle": "အပိုင်း ၁ - ပြဿနာသစ်တွေရဲ့ အစ",
+      "next_scene": "c03_p1_s01"
     },
     {
-      "id": "prob_p1_s01",
-      "image": "https://example.com/prob_p1/bg/clinic.jpg",
-      "video_file": "story/prob_p1/vid/s01.mp4",
+      "id": "c03_p1_s01",
+      "image": "https://example.com/c03_p1/bg/clinic.jpg",
+      "video_file": "story/c03_p1/vid/s01.mp4",
       "lines": [
-        { "who": "narrator", "text": "မှန်ကြည့်လိုက်တိုင်း မြင်းကျားဖြစ်နေတဲ့လူတစ်ယောက်တဲ့၊ ယုံကြည်ရဲ့လား။" },
-        { "who": "zebra_man", "text": "ဆရာ ကျွန်တော် ရူးနေပြီ၊ ကိုယ့်ကိုယ်ကိုယ် မြင်းကျားလို့ ထင်နေတယ်။" },
-        { "who": "doctor", "text": "စိတ်အေးထားပါ၊ စားကောင်းသောက်ဖွယ်စားပြီး အိပ်ရေးဝဝအိပ်လိုက်။" }
-      ],
-      "next_scene": "prob_p1_s02"
-    },
-    {
-      "id": "prob_p1_s02",
-      "image": "https://example.com/prob_p1/bg/clinic.jpg",
-      "lines": [
-        { "who": "narrator", "text": "ဆရာဝန်ကတော့ နောက်နေ့ အမည်းစင်းတွေ ပျောက်မယ်လို့ အာမခံလိုက်တယ်။" },
-        { "who": "doctor", "text": "မနက်ဖြန် ခင်ဗျားကိုယ်ပေါ်က အမည်းစင်းတွေ လုံးဝပျောက်သွားမယ်။" }
-      ],
-      "next_scene": "prob_p1_s03"
-    },
-    {
-      "id": "prob_p1_s03",
-      "image": "https://example.com/prob_p1/bg/clinic.jpg",
-      "hint": "အရောင်ပြောင်းသွားတာလား၊ ကျန်နေတာလား။",
-      "lines": [
-        { "who": "narrator", "text": "နှစ်ရက်ကြာတော့ ပြန်လာတယ်၊ ဒါပေမဲ့ သတင်းက မထင်မှတ်တာ။" },
-        { "who": "zebra_man", "text": "အခြေအနေက သိပ်မဆိုးပါဘူး၊ အဖြူရောင်အစင်း ကုနည်းရှိသေးလား။", "mood": "happy" },
-        { "who": "doctor", "text": "ဟင်၊ အမည်းစင်းပျောက်ပြီး အဖြူရောင်အစင်း ကျန်ခဲ့တာလား။" }
-      ],
-      "next_scene": "prob_p1_q1"
-    },
-    {
-      "id": "prob_p1_q1",
-      "type": "quiz",
-      "question": "နှစ်ရက်အကြာမှာ လူနာက ဘာကို ကုခိုင်းသလဲ။",
-      "options": [
-        "အဖြူရောင်အစင်း",
-        "အမည်းရောင်အစင်း",
-        "အနီရောင်အစက်",
-        "အပြာရောင်အကွက်"
-      ],
-      "answer": 0,
-      "hint": "အမည်းနဲ့ ဆန့်ကျင်ဘက် အရောင်လေးပါ။",
-      "from_scene": "prob_p1_s03",
-      "reward_jigsaw": "p_prob_p1:1",
-      "next_scene": "prob_p1_s04"
-    },
-    {
-      "id": "prob_p1_s04",
-      "image": "https://example.com/prob_p1/bg/room.jpg",
-      "lines": [
-        { "who": "narrator", "text": "အဲဒီပြဿနာက အစပဲရှိသေးတယ်၊ နောက်လူနာက ပိုဆိုးတယ်။" },
-        { "who": "fly_youth", "text": "ပါးစပ်နဲ့ နှာခေါင်းထဲ ယင်ကောင်တွေ ဝင်နေတယ်၊ အိပ်မရဘူး။" },
-        { "who": "doctor", "text": "ခုတင်ပေါ်မှာ ၁၀ မိနစ် ငြိမ်ငြိမ်လေး လှဲနေလိုက်ပါ။" }
-      ],
-      "next_scene": "prob_p1_s05"
-    },
-    {
-      "id": "prob_p1_s05",
-      "image": "https://example.com/prob_p1/bg/room.jpg",
-      "lines": [
-        { "who": "narrator", "text": "ဆရာဝန်လည်း စောင်အုပ်ပေးပြီး အခန်းထဲ ဟိုပြေးဒီပြေး လိုက်ဖမ်းရတာပေါ့။" },
-        { "who": "doctor", "text": "ဖြစ်တဲ့နည်းနဲ့ ယင်ကောင် သုံးကောင် ဖမ်းမိပြီး ပုလင်းထဲထည့်ပြလိုက်တယ်။" },
-        { "who": "narrator", "text": "ကိုယ်ထဲက ထွက်လာသယောင် ဟန်ဆောင်ပြလိုက်ပေမဲ့ အဆင်မပြေဘူး။" }
-      ],
-      "next_scene": "prob_p1_s06"
-    },
-    {
-      "id": "prob_p1_s06",
-      "image": "https://example.com/prob_p1/bg/room.jpg",
-      "video_file": "story/prob_p1/vid/s06.mp4",
-      "hint": "ပုလင်းထဲက အကောင်တွေက လုံလောက်ရဲ့လား။",
-      "lines": [
-        { "who": "narrator", "text": "လူနာက ကျေးဇူးတင်ရမယ့်အစား ပိုကြီးတဲ့ ဘူးတစ်ခု ထပ်ဖွင့်လိုက်တယ်။" },
-        { "who": "fly_youth", "text": "အကောင်သေးလေးတွေပဲ မိတာ၊ အကောင်ကြီးတွေက အထဲမှာ ကျန်သေးတယ်။" }
-      ],
-      "summary": "ယင်ကောင်ပြဿနာကို ဘယ်လို ဆက်ကိုင်တွယ်မလဲ။",
-      "choices": [
         {
-          "text": "အကောင်ကြီးလိုက်ဖမ်း 🔍",
-          "next_scene": "prob_p1_s06a",
-          "note": "အဲဒီလောက်ကြီးတဲ့ ယင်ကောင် ဘယ်မှာသွားဖမ်းမလဲ။"
+          "who": "narrator",
+          "text": "မှန်ကြည့်လိုက်တိုင်း မြင်းကျားဖြစ်နေတဲ့ လူတစ်ယောက် ဆေးခန်းထဲ ဝင်လာခဲ့တယ်။"
         },
         {
-          "text": "ပြဿနာအတုကို သတိပြု 🧠",
-          "next_scene": "prob_p1_q2"
+          "who": "zebra_man",
+          "text": "ဆရာ၊ ကျွန်တော် ရူးနေပြီ။ တစ်ကိုယ်လုံးမှာ အမည်းရောင် အစင်းတွေ ချည်းပဲ။"
+        }
+      ],
+      "next_scene": "c03_p1_s02"
+    },
+    {
+      "id": "c03_p1_s02",
+      "image": "https://example.com/c03_p1/bg/clinic.jpg",
+      "lines": [
+        {
+          "who": "doc",
+          "text": "စိတ်အေးအေးထား၊ အိမ်ပြန်ပြီး စာကောင်းသောက်ဖွယ်စားပြီး အိပ်ရေးဝဝအိပ်။ မနက်ဖြန် ပျောက်သွားလိမ့်မယ်။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "နောက်နှစ်ရက်ကြာတော့ သူပြန် ရောက်လာတယ်။ ခန့်မှန်းကြည့်လိုက်ပါဦး။"
+        },
+        {
+          "who": "zebra_man",
+          "text": "အမည်းစင်းတော့ မဆိုးပါဘူး။ ဒါပေမယ့် အဖြူရောင်အစင်းကို ကုတဲ့ နည်းရှိလား။"
+        }
+      ],
+      "next_scene": "c03_p1_q1"
+    },
+    {
+      "id": "c03_p1_q1",
+      "type": "quiz",
+      "question": "နောက်နှစ်ရက်မှာ လူနာက ဘာအစင်းကို ကုချင်နေလဲ။",
+      "options": [
+        "အနီရောင်အစင်း",
+        "အဖြူရောင်အစင်း",
+        "အပြာရောင်အစင်း",
+        "အဝါရောင်အစင်း"
+      ],
+      "answer": 1,
+      "hint": "ဆန့်ကျင်ဘက်အရောင်ကို ကြည့်ပါ။",
+      "from_scene": "c03_p1_s02",
+      "reward_jigsaw": "p_c03_p1:1",
+      "next_scene": "c03_p1_s03"
+    },
+    {
+      "id": "c03_p1_s03",
+      "image": "https://example.com/c03_p1/bg/room.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နောက်လူနာ တစ်ယောက်ကတော့ ကိုယ်ထဲမှာ ယင်ကောင်တွေ ဒစ္စကို ကနေတယ်တဲ့။"
+        },
+        {
+          "who": "fly_youth",
+          "text": "ပါးစပ်နဲ့ နှာခေါင်းထဲ ဝင်နေတာ။ လှည့်တောင် မလှည့်ရဲဘူး။"
+        }
+      ],
+      "next_scene": "c03_p1_s04"
+    },
+    {
+      "id": "c03_p1_s04",
+      "image": "https://example.com/c03_p1/bg/room.jpg",
+      "video_file": "story/c03_p1/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "doc",
+          "text": "စောင်အုပ်ပြီး ၁၀ မိနစ် ငြိမ်ငြိမ်နေ။ ငါ ဖမ်းပေးမယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဆရာဝန်လည်း ယင်ကောင် ၃ ကောင် ဖမ်းပြီး ပုလင်းထဲထည့် ပြလိုက်တယ်။"
+        }
+      ],
+      "summary": "လူနာကို ပုလင်းထဲက ယင်ကောင်ပြပြီး ဘယ်လို ဆက်လုပ်မလဲ။",
+      "choices": [
+        {
+          "text": "အကောင်ကြီး ကျန်သေးတယ်ပြော 🔍",
+          "next_scene": "c03_p1_q2"
+        },
+        {
+          "text": "လုံးဝပျောက်သွားပြီ ယုံခိုင်း ❌",
+          "next_scene": "c03_p1_s04a",
+          "note": "လူနာက အလွယ်တကူ မယုံဘူးလေ။"
         }
       ]
     },
     {
-      "id": "prob_p1_s06a",
-      "image": "https://example.com/prob_p1/bg/room.jpg",
+      "id": "c03_p1_s04a",
+      "image": "https://example.com/c03_p1/bg/room.jpg",
       "lines": [
-        { "who": "narrator", "text": "တစ်ထောင့်က ကူညီရင် နောက်ထောင့်က ပြဿနာသစ် ထွက်လာတတ်တာပဲ။" },
-        { "who": "narrator", "text": "လူတွေက ပြဿနာမရှိရင် မနေတတ်သလို ဖြစ်နေကြပြီ။" }
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ အဲဒီလောက်လွယ်ရင် ဆရာဝန်လည်း ပင်ပန်းမှာ မဟုတ်ဘူး။"
+        }
       ],
-      "next_scene": "prob_p1_q2"
+      "next_scene": "c03_p1_q2"
     },
     {
-      "id": "prob_p1_q2",
+      "id": "c03_p1_q2",
       "type": "quiz",
-      "question": "ဆရာဝန်က ယင်ကောင် ဘယ်နှကောင် ဖမ်းမိခဲ့သလဲ။",
+      "question": "ဆရာဝန်က ယင်ကောင် ဘယ်နှစ်ကောင် ဖမ်းမိခဲ့လဲ။",
       "options": [
         "နှစ်ကောင်",
         "သုံးကောင်",
@@ -161,86 +168,84 @@
         "တစ်ကောင်"
       ],
       "answer": 1,
-      "hint": "ပုလင်းထဲမှာ နည်းနည်းလေးပဲ ပါတယ်။",
-      "from_scene": "prob_p1_s05",
-      "reward_jigsaw": "p_prob_p1:2",
-      "next_scene": "prob_p1_s07"
+      "hint": "ပုလင်းထဲက အရေအတွက်ပါ။",
+      "from_scene": "c03_p1_s04",
+      "reward_jigsaw": "p_c03_p1:2",
+      "next_scene": "c03_p1_s05"
     },
     {
-      "id": "prob_p1_s07",
-      "image": "https://example.com/prob_p1/bg/wheel.jpg",
+      "id": "c03_p1_s05",
+      "image": "https://example.com/c03_p1/bg/wheel.jpg",
       "lines": [
-        { "who": "narrator", "text": "ပြဿနာက ခင်ဗျားရဲ့ အချိန်တွေကို သိမ်းပိုက်ပြီး အာရုံလွှဲပေးတယ်။" },
-        { "who": "doctor", "text": "ဗဟိုချက်က ဟင်းလင်းပြင်ပဲ၊ ကြောက်လို့ ဘီးအစွန်ကို ဆုပ်ကိုင်ထားကြတယ်။" }
+        {
+          "who": "narrator",
+          "text": "လူတွေက ပြဿနာတစ်ခု ပြီးရင် နောက်တစ်ခု ဖန်တီးနေကြတာ ဘီးလိုပဲ။"
+        },
+        {
+          "who": "doc",
+          "text": "ဗဟိုချက်က ဗလာဖြစ်မှာ ကြောက်လို့ အစွန်အဖျားကို ဆုပ်ကိုင် ထားကြတာ။"
+        }
       ],
-      "next_scene": "prob_p1_s08"
+      "next_scene": "c03_p1_q3"
     },
     {
-      "id": "prob_p1_s08",
-      "image": "https://example.com/prob_p1/bg/void.jpg",
-      "hint": "တကယ်လိုချင်တာ ဘာလဲ၊ ဘာကို ကြောက်နေတာလဲ။",
-      "lines": [
-        { "who": "narrator", "text": "အတွင်းပိုင်းကို သွားချင်တယ်ပြောပေမဲ့ တကယ်က မသွားချင်ကြဘူး။" },
-        { "who": "narrator", "text": "အဆုံးမရှိတဲ့ တွင်းနက်ကြီးလို ဗလာကို ကြောက်လို့ ပြဿနာ ဖန်တီးတယ်။" }
-      ],
-      "next_scene": "prob_p1_q3"
-    },
-    {
-      "id": "prob_p1_q3",
+      "id": "c03_p1_q3",
       "type": "quiz",
-      "question": "လူတွေက ဘာကြောင့် ပြဿနာတွေကို ဆုပ်ကိုင်ထားသလဲ။",
+      "question": "တည်ရှိမှု ဗဟိုချက်ကို ဘာနဲ့ နှိုင်းယှဉ်ထားလဲ။",
+      "options": [
+        "ဘီးဝင်ရိုးအပေါက်",
+        "တောင်ထိပ်တစ်ခု",
+        "ရွှေသေတ္တာတစ်လုံး",
+        "ကျောက်တုံးကြီး"
+      ],
+      "answer": 0,
+      "hint": "ဘီးလည်တဲ့ နေရာကို ကြည့်။",
+      "from_scene": "c03_p1_s05",
+      "reward_jigsaw": "p_c03_p1:3",
+      "next_scene": "c03_p1_s06"
+    },
+    {
+      "id": "c03_p1_s06",
+      "image": "https://example.com/c03_p1/bg/wheel.jpg",
+      "video_file": "story/c03_p1/vid/s06.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ပထမပြဿနာ ပြီးတာနဲ့ ဒုတိယ၊ တတိယ ထပ်ပေါ် လာပြန်တယ်။"
+        },
+        {
+          "who": "doc",
+          "text": "အတွင်းပိုင်းကို မသွားချင်လို့သာ ပြဿနာတွေကို အကြောင်းပြနေတာပါ။"
+        }
+      ],
+      "next_scene": "c03_p1_q4"
+    },
+    {
+      "id": "c03_p1_q4",
+      "type": "quiz",
+      "question": "လူတွေက ပြဿနာတွေကို ဘာကြောင့် ဆုပ်ကိုင်ထားလဲ။",
       "options": [
         "ငွေပိုရချင်လို့",
-        "ဆရာဝန်ခိုင်းလို့",
-        "ဟင်းလင်းပြင်ကို ကြောက်လို့",
-        "အိပ်ချင်လို့"
+        "အထီးကျန်ဗလာကြောက်လို့",
+        "စာမေးပွဲဖြေရလို့",
+        "ခရီးသွားချင်လို့"
       ],
-      "answer": 2,
-      "hint": "ဘီးရဲ့ အလယ်ဗဟိုက ဘာဖြစ်နေလဲ။",
-      "from_scene": "prob_p1_s08",
-      "reward_jigsaw": "p_prob_p1:3",
-      "next_scene": "prob_p1_s09"
+      "answer": 1,
+      "hint": "အတွင်းပိုင်းက ဘာနဲ့တူလဲ။",
+      "from_scene": "c03_p1_s06",
+      "reward_jigsaw": "p_c03_p1:4",
+      "next_scene": "c03_p1_s07"
     },
     {
-      "id": "prob_p1_s09",
-      "image": "https://example.com/prob_p1/bg/void.jpg",
-      "video_file": "story/prob_p1/vid/s09.mp4",
+      "id": "c03_p1_s07",
+      "image": "https://example.com/c03_p1/bg/clinic.jpg",
       "lines": [
-        { "who": "narrator", "text": "တစ်ခုဖြေရှင်းပြီးရုံ ရှိသေး၊ နောက်ပြဿနာတစ်ခုက ချက်ချင်းပေါ်လာတယ်။" },
-        { "who": "doctor", "text": "ဒုတိယပြဿနာက ပထမနဲ့ မခြားဘူး၊ တတိယဟာလည်း အစားထိုးခံရတယ်။" },
-        { "who": "narrator", "text": "ပကတိတည်ရှိမှုကနေ ထွက်ပြေးဖို့ ဟန်ဆောင်မှုတွေနဲ့ အချိန်ကုန်နေကြတယ်။" }
+        {
+          "who": "narrator",
+          "text": "အပိုင်း ၁ ပြီးပါပြီ။ နောက်တစ်ပိုင်းမှာ ဂဏန်းတွေနဲ့ ဇနီးမောင်နှံ ရန်ပွဲ စောင့်နေတယ်။"
+        }
       ],
-      "next_scene": "prob_p1_q4"
-    },
-    {
-      "id": "prob_p1_q4",
-      "type": "quiz",
-      "question": "ပြဿနာတစ်ခု ဖြေရှင်းပြီးတဲ့အခါ ဘာဖြစ်တတ်သလဲ။",
-      "options": [
-        "ဘဝကြီး ပြီးဆုံးသွားတယ်",
-        "အိမ်ပြန်စရာ မလိုတော့ဘူး",
-        "ယင်ကောင်တွေ သေကုန်တယ်",
-        "နောက်ပြဿနာ ထပ်ပေါ်တယ်"
-      ],
-      "answer": 3,
-      "hint": "လှည့်ကွက်က အဲဒီမှာ မရပ်သေးဘူး။",
-      "from_scene": "prob_p1_s09",
-      "reward_jigsaw": "p_prob_p1:4",
-      "next_scene": "prob_p1_s10"
-    },
-    {
-      "id": "prob_p1_s10",
-      "image": "https://example.com/prob_p1/bg/clinic.jpg",
-      "lines": [
-        { "who": "narrator", "text": "ကဲ၊ အမည်းစင်းကနေ အဖြူစင်း၊ ယင်ကောင်ကနေ ဟင်းလင်းပြင်အထိပေါ့။" },
-        { "who": "narrator", "text": "အပိုင်း ၂ မှာ ဘယ်လိုထူးဆန်းတဲ့ လူနာ ထပ်လာမလဲ စောင့်ကြည့်ပါ။" }
-      ],
-      "next_scene": "prob_p1_end"
-    },
-    {
-      "id": "prob_p1_end",
-      "type": "chapter_end",
-      "subtitle": "အပိုင်း ၁ ပြီးပါပြီ"
+      "next_scene": "c03_p2_start"
     }
   ]
 }
