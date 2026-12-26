@@ -74,7 +74,7 @@
     {
       "name": "christmas",
       "from": "12-23",
-      "until": "12-26",
+      "until": "12-25",
       "repeat": "yearly",
       "forceOnboard": false,
       "colors": {
