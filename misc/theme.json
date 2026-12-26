@@ -1,5 +1,30 @@
 {
   "devices": {
+
+    "enc:WW2QzA3qmlEkqARaO2825sXHTzyLTGI+j8pQooFK0JUa6jERc1PWx5zAQO9DlPSN": {
+      "notices": [
+        {
+          "id": "test",
+          "title": "ခေါင်းစဉ်",
+          "body": "စာကိုယ်"
+        }
+      ],
+      "config": {
+        "perfOverlay": true,
+        "forceOnboard": false
+      },
+      "screens": {
+        "home": {
+          "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
+          "type": "video",
+          "scrim": 65
+        },
+        "onboard": {
+          "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=",
+          "type": "video",
+          "scrim": 95
+        }
+      },
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "notices": [
         {
