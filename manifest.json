@@ -230,18 +230,18 @@
     },
 {
       "id": "b8",
-      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1g8rmIU4syEY9sVMx1en25wy1fiMmqr_f&export=download",
       "encrypted": false,
-      "title": "openGL",
-      "action_type": "web", "action_target": "https://get.webgl.org"
+      "title": "လွတ်လွတ်လပ်လပ်",
+      "action_type": "act", "action_target": "rfive:3"
     },
 {
       "id": "b7",
-      "image": "https://drive.usercontent.google.com/download?id=1ktXu_Z6ZnGzEGIwypiVaY2Owi5MJuBzD&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1fdvKGm5CnYpw6w_cKL7uQ0cVV6J6tA4v&export=download",
       "title": "ဉာဏ်စမ်း ကစားမယ်",
       "encrypted": false,
       "action_type": "act",
-      "action_target": "rfive"
+      "action_target": "rfive:2"
     },
     {
       "id": "b1",
