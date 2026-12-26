@@ -7,7 +7,7 @@
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
       "image": "https://example.com/c03_p1/char/narrator.png",
-      "voice": "story/c03_p1/voice/narrator.mp3"
+      "voice": "auds/f01.mp3"
     },
     {
       "id": "doc",
@@ -15,7 +15,7 @@
       "color": "#7CFC9A",
       "side": "left",
       "image": "https://example.com/c03_p1/char/doc.png",
-      "voice": "story/c03_p1/voice/doc.mp3",
+      "voice": "auds/m04.mp3",
       "moods": {
         "happy": "https://example.com/c03_p1/char/doc_happy.png"
       }
@@ -26,7 +26,7 @@
       "color": "#FFD54F",
       "side": "right",
       "image": "https://example.com/c03_p1/char/zebra_man.png",
-      "voice": "story/c03_p1/voice/zebra_man.mp3"
+      "voice": "auds/m04.mp3"
     },
     {
       "id": "fly_youth",
@@ -34,7 +34,7 @@
       "color": "#FF8A80",
       "side": "right",
       "image": "https://example.com/c03_p1/char/fly_youth.png",
-      "voice": "story/c03_p1/voice/fly_youth.mp3"
+      "voice": "auds/m02.mp3"
     }
   ],
   "puzzles": [
