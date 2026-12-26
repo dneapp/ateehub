@@ -1,12 +1,11 @@
 {
-
   "devices": {
-"enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
+    "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "notices": [
         {
           "id": "test",
-          "title": "ခေါင်းစဉ်",
-          "body": "စာကိုယ်"
+          "title": "...",
+          "body": "..."
         }
       ],
       "config": {
@@ -24,154 +23,126 @@
           "type": "video",
           "scrim": 95
         }
-        }
-      },
-
-  "devices": {
-"enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
-        "notices": [
-          {
-            "id": "test",
-            "title": "...",
-            "body": "..."
-          }
-        ],
-        "config": {
-          "perfOverlay": true,
-          "forceOnboard": false
-        },
-        "screens": {
-          "home": {
-            "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
-            "type": "video",
-            "scrim": 65
-          },
-          "onboard": {
-            "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=",
-            "type": "video",
-            "scrim": 95
-          }
-        }
-      },
-      "colors": {
-        "blue": "#2F6BFF",
-        "accent": "#FFC933",
-        "buttonGradient": true
       }
     },
-    "config": {
-      "onboardAnimate": true,
-      "onboardSnoozeHours": [
-        1,
-        3,
-        5,
-        7,
-        9
-      ],
-      "onboardSnoozeNotice": {
-        "mm": "အချိန်ရွေးပါ",
-        "en": "choices one"
-      },
-      "onboardEpoch": 1
-    },
-    "version": 1,
-    "screens": {
-      "onboard": {
-        "bg": "enc:ERIoMgql8a6AKejzFbQJ788RSPlCi65A/a6hPm76m0FZHJ3LUf6XDdtqVLyJL3hDIFfTjbJP9opwBkiz4Q78jaj2tynUvC5ywYHLjffePnQQQZt6p8AnDHJ2IqrKTTt1wpl0BqAVMiSRn309AhfIiY2GiZHxYmVsL5OuCXbdW69qiqfehXvwDUjkkkEcyRS8",
-        "type": "video",
-        "scrim": 95
-      },
-      "home": {
-        "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
-        "type": "video",
-        "scrim": 65
-      }
-    },
-    "icons": {
-      "onb_card0": "",
-      "onb_card1": "",
-      "onb_card2": "",
-      "onb_card3": "",
-      "onb_icon0": "https://drive.usercontent.google.com/download?id=1ar3Ot8FJ0EmmASvp--22fdGOA_5meNWQ&export=download",
-      "onb_icon1": "https://drive.usercontent.google.com/download?id=1affBnsDw5WPWka_5svjqVA_idauHPSs8&export=download",
-      "onb_icon2": "https://drive.usercontent.google.com/download?id=1bIpKSZL-XFeisMSrU_Uk6wAZXSWiuAk-&export=download",
-      "onb_icon3": "https://drive.usercontent.google.com/download?id=1b4MeKrG-cN8aeMAFxxyc0AJ_54bvv5zq&export=download",
-      "quiz_bg": "enc:+snmwFf2sB2EQkUJH+BKuGeMLhDzl+QZwAjmgpsjmnBg7fIUj+6xF27IxRMBsRE+Xf+mwXZhV5twvj19rQHHKi70fZZgK/wHoqRx4K3ZugrSQLcoumY/Q41UYAs7e9KNluYtUOZld2tQzlHTlAKe2a/3w3wBIaJvVXTIoupmdZg=",
-      "dialog_bg": "enc:UZ6onLcrytH7TBxoX3rwqLo2pddyV8JJIUrU0E+F5CPUgSphjYQnHomNj/XcE3Iqt5u4ICNbU1giMM8tSBJcyYmyGdgA7X4vsgRW7MLrHxrnAUc+FpFTOJ/pSXJvfgg3EP8qOlug0OM4S9lBnUcMTawDxlnEB2GnpLml30E4ATA=",
-      "dialog_bg_dark": "enc:+snmwFf2sB2EQkUJH+BKuGeMLhDzl+QZwAjmgpsjmnBg7fIUj+6xF27IxRMBsRE+Xf+mwXZhV5twvj19rQHHKi70fZZgK/wHoqRx4K3ZugrSQLcoumY/Q41UYAs7e9KNluYtUOZld2tQzlHTlAKe2a/3w3wBIaJvVXTIoupmdZg=",
-      "new": "https://www.dropbox.com/scl/fi/amt6o9sfybxep8e4o97tl/NewTag.json?rlkey=t6pw65bx3bb51b0xuib0yturn&st=je5livsi&dl=1",
-      "logo": "https://drive.usercontent.google.com/download?id=1iLHUD1gJXQbUrpXqCr8Tr0lN8bFyP-2j&export=download",
-      "rone": "https://drive.usercontent.google.com/download?id=1auzCwiEyrtLf45DLYqQEttbwW6zPkLi4&export=download",
-      "rtwo": "https://drive.usercontent.google.com/download?id=1ykydasW0APhCOChlBeC9mKVAYGxdHANZ&export=download",
-      "rthree": "https://drive.usercontent.google.com/download?id=1b4MeKrG-cN8aeMAFxxyc0AJ_54bvv5zq&export=download",
-      "buy": "https://drive.usercontent.google.com/download?id=1b9RFKT5LogqEQg9OOBB7lbk-ketXSMGS&export=download",
-      "rfour": "https://drive.usercontent.google.com/download?id=1agU2203L3ZLv2q_qYVISmOiXoIatE3Ss&export=download",
-      "rfive": "https://drive.usercontent.google.com/download?id=1gfP4KqrjearfGp46GovohK063y_c_n_t&export=download",
-      "premium": "https://drive.usercontent.google.com/download?id=1b9RFKT5LogqEQg9OOBB7lbk-ketXSMGS&export=download",
-      "shuu": "https://drive.usercontent.google.com/download?id=1bDScb6jMBbcEmcJyS_1YJrfnzOiOeQQF&export=download",
-      "hi": "enc:AWlOi0U1yNAwiCRYLqRvNL9gfyWjyBGxF40uHadMcugVnRGZq64W/P/vqpYC6a8k9rqAMSZrBZPKdrn53MDKzA==",
-      "about": "https://drive.usercontent.google.com/download?id=1b5nOnkYefooDrgJxU6a3mro-kp2dvYIU&export=download",
-      "fav": "enc:mwZSwiB87wuWieX5y+xQOtTeWe0yjdV+5lJeg8PomDr+aMdYMzRXNARXup1ofT0alLrMW/9/ok/WqXpN98kj6Q=="
-    },
-    "events": [
-      {
-        "name": "christmas",
-        "from": "12-24",
-        "until": "12-25",
-        "enabled": false,
-        "graceDays": 0,
-        "repeat": "yearly",
-        "forceOnboard": false,
-        "colors": {
-          "blue": "#C62828",
-          "accent": "#2E7D32",
-          "buttonGradient": true
-        },
-        "screens": {
-          "onboard": {
-            "bg": "enc:SQ0ZGf6Wt9V1ldNj+C1CgboBNMUrJvY1u1qekEdrVQHgxWN3TJV7pMIVe5nzP/LX+CC1WPVYHPrlgEGm/FzFXPy0GH3dlo9/4fBUDy3VnMVVivLIP2sq4/ZJsGGlOQuZDuaeyqF9lEGe+hDqOA/pfS3hmhrugMBZyomzi2RqCcI=",
-            "type": "video",
-            "scrim": 50
-          },
-          "home": {
-            "bg": "https://drive.usercontent.google.com/download?id=1CINwYxakcz7mzBt-iI3b3_U_i5W6zGvw&export=download",
-            "type": "video",
-            "scrim": 65
-          }
-        }
-      }
-    ],
-    "notices": [
-      {
-        "id": "daily-read",
-        "from": "2026-12-25",
-        "until": "2027-01-31",
-        "repeat": "daily",
-        "title": {
-          "mm": "ဒီနေ့စာဖတ်ပါ",
-          "en": "Read today"
-        },
-        "pages": [
-          {
-            "text": {
-              "mm": "...",
-              "en": "..."
-            },
-            "image": "https://..."
-          },
-          "စာတိုတစ်ခုလည်း ရတယ်"
-        ]
-      },
-      {
-        "id": "welcome-help",
-        "help": "myHelpId",
-        "repeat": "once"
-      }
-    ],
     "colors": {
       "blue": "#2F6BFF",
       "accent": "#FFC933",
       "buttonGradient": true
     }
+  },
+  "config": {
+    "onboardAnimate": true,
+    "onboardSnoozeHours": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "onboardSnoozeNotice": {
+      "mm": "အချိန်ရွေးပါ",
+      "en": "choices one"
+    },
+    "onboardEpoch": 1
+  },
+  "version": 1,
+  "screens": {
+    "onboard": {
+      "bg": "enc:ERIoMgql8a6AKejzFbQJ788RSPlCi65A/a6hPm76m0FZHJ3LUf6XDdtqVLyJL3hDIFfTjbJP9opwBkiz4Q78jaj2tynUvC5ywYHLjffePnQQQZt6p8AnDHJ2IqrKTTt1wpl0BqAVMiSRn309AhfIiY2GiZHxYmVsL5OuCXbdW69qiqfehXvwDUjkkkEcyRS8",
+      "type": "video",
+      "scrim": 95
+    },
+    "home": {
+      "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
+      "type": "video",
+      "scrim": 65
+    }
+  },
+  "icons": {
+    "onb_card0": "",
+    "onb_card1": "",
+    "onb_card2": "",
+    "onb_card3": "",
+    "onb_icon0": "https://drive.usercontent.google.com/download?id=1ar3Ot8FJ0EmmASvp--22fdGOA_5meNWQ&export=download",
+    "onb_icon1": "https://drive.usercontent.google.com/download?id=1affBnsDw5WPWka_5svjqVA_idauHPSs8&export=download",
+    "onb_icon2": "https://drive.usercontent.google.com/download?id=1bIpKSZL-XFeisMSrU_Uk6wAZXSWiuAk-&export=download",
+    "onb_icon3": "https://drive.usercontent.google.com/download?id=1b4MeKrG-cN8aeMAFxxyc0AJ_54bvv5zq&export=download",
+    "quiz_bg": "enc:+snmwFf2sB2EQkUJH+BKuGeMLhDzl+QZwAjmgpsjmnBg7fIUj+6xF27IxRMBsRE+Xf+mwXZhV5twvj19rQHHKi70fZZgK/wHoqRx4K3ZugrSQLcoumY/Q41UYAs7e9KNluYtUOZld2tQzlHTlAKe2a/3w3wBIaJvVXTIoupmdZg=",
+    "dialog_bg": "enc:UZ6onLcrytH7TBxoX3rwqLo2pddyV8JJIUrU0E+F5CPUgSphjYQnHomNj/XcE3Iqt5u4ICNbU1giMM8tSBJcyYmyGdgA7X4vsgRW7MLrHxrnAUc+FpFTOJ/pSXJvfgg3EP8qOlug0OM4S9lBnUcMTawDxlnEB2GnpLml30E4ATA=",
+    "dialog_bg_dark": "enc:+snmwFf2sB2EQkUJH+BKuGeMLhDzl+QZwAjmgpsjmnBg7fIUj+6xF27IxRMBsRE+Xf+mwXZhV5twvj19rQHHKi70fZZgK/wHoqRx4K3ZugrSQLcoumY/Q41UYAs7e9KNluYtUOZld2tQzlHTlAKe2a/3w3wBIaJvVXTIoupmdZg=",
+    "new": "https://www.dropbox.com/scl/fi/amt6o9sfybxep8e4o97tl/NewTag.json?rlkey=t6pw65bx3bb51b0xuib0yturn&st=je5livsi&dl=1",
+    "logo": "https://drive.usercontent.google.com/download?id=1iLHUD1gJXQbUrpXqCr8Tr0lN8bFyP-2j&export=download",
+    "rone": "https://drive.usercontent.google.com/download?id=1auzCwiEyrtLf45DLYqQEttbwW6zPkLi4&export=download",
+    "rtwo": "https://drive.usercontent.google.com/download?id=1ykydasW0APhCOChlBeC9mKVAYGxdHANZ&export=download",
+    "rthree": "https://drive.usercontent.google.com/download?id=1b4MeKrG-cN8aeMAFxxyc0AJ_54bvv5zq&export=download",
+    "buy": "https://drive.usercontent.google.com/download?id=1b9RFKT5LogqEQg9OOBB7lbk-ketXSMGS&export=download",
+    "rfour": "https://drive.usercontent.google.com/download?id=1agU2203L3ZLv2q_qYVISmOiXoIatE3Ss&export=download",
+    "rfive": "https://drive.usercontent.google.com/download?id=1gfP4KqrjearfGp46GovohK063y_c_n_t&export=download",
+    "premium": "https://drive.usercontent.google.com/download?id=1b9RFKT5LogqEQg9OOBB7lbk-ketXSMGS&export=download",
+    "shuu": "https://drive.usercontent.google.com/download?id=1bDScb6jMBbcEmcJyS_1YJrfnzOiOeQQF&export=download",
+    "hi": "enc:AWlOi0U1yNAwiCRYLqRvNL9gfyWjyBGxF40uHadMcugVnRGZq64W/P/vqpYC6a8k9rqAMSZrBZPKdrn53MDKzA==",
+    "about": "https://drive.usercontent.google.com/download?id=1b5nOnkYefooDrgJxU6a3mro-kp2dvYIU&export=download",
+    "fav": "enc:mwZSwiB87wuWieX5y+xQOtTeWe0yjdV+5lJeg8PomDr+aMdYMzRXNARXup1ofT0alLrMW/9/ok/WqXpN98kj6Q=="
+  },
+  "events": [
+    {
+      "name": "christmas",
+      "from": "12-24",
+      "until": "12-25",
+      "enabled": false,
+      "graceDays": 0,
+      "repeat": "yearly",
+      "forceOnboard": false,
+      "colors": {
+        "blue": "#C62828",
+        "accent": "#2E7D32",
+        "buttonGradient": true
+      },
+      "screens": {
+        "onboard": {
+          "bg": "enc:SQ0ZGf6Wt9V1ldNj+C1CgboBNMUrJvY1u1qekEdrVQHgxWN3TJV7pMIVe5nzP/LX+CC1WPVYHPrlgEGm/FzFXPy0GH3dlo9/4fBUDy3VnMVVivLIP2sq4/ZJsGGlOQuZDuaeyqF9lEGe+hDqOA/pfS3hmhrugMBZyomzi2RqCcI=",
+          "type": "video",
+          "scrim": 50
+        },
+        "home": {
+          "bg": "https://drive.usercontent.google.com/download?id=1CINwYxakcz7mzBt-iI3b3_U_i5W6zGvw&export=download",
+          "type": "video",
+          "scrim": 65
+        }
+      }
+    }
+  ],
+  "notices": [
+    {
+      "id": "daily-read",
+      "from": "2026-12-25",
+      "until": "2027-01-31",
+      "repeat": "daily",
+      "title": {
+        "mm": "ဒီနေ့စာဖတ်ပါ",
+        "en": "Read today"
+      },
+      "pages": [
+        {
+          "text": {
+            "mm": "...",
+            "en": "..."
+          },
+          "image": "https://..."
+        },
+        "စာတိုတစ်ခုလည်း ရတယ်"
+      ]
+    },
+    {
+      "id": "welcome-help",
+      "help": "myHelpId",
+      "repeat": "once"
+    }
+  ],
+  "colors": {
+    "blue": "#2F6BFF",
+    "accent": "#FFC933",
+    "buttonGradient": true
   }
 }
