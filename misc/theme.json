@@ -10,7 +10,8 @@
       "screens": {
         "home": {
           "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
-          "type": "video"
+          "type": "video",
+        "scrim": 80
         },
         "onboard": {
           "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=",
@@ -43,7 +44,7 @@
     "home": {
       "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
       "type": "video",
-   "scrim": 95
+   "scrim": 80
     }
   },
   "icons": {
