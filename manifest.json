@@ -231,9 +231,8 @@
       "id": "b8",
       "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
       "encrypted": false,
-      "title": "စမ်းသပ်",
-      "action_type": "web",
-      "action_target": "others/test.html"
+      "title": "openGL",
+      "action_type": "web", "action_target": "https://get.webgl.org"
     },
 {
       "id": "b7",
