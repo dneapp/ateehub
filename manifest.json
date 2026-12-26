@@ -253,10 +253,11 @@
     },
     {
       "id": "b2",
-      "image": "https://drive.usercontent.google.com/download?id=1gAFdOi94A3uVFoIOQlz4s4nVIvYEOg1q&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1yZTMUxcmEzW32vAcj24ozj4lBXp2LLG4&export=download",
       "encrypted": true,
-      "title": "MRTV4",
-      "url": "enc:Kzlz/MO7vt+ieNPTlRpC3TNU/k5/N/Kq5Ysg5PrmmjxnWPZiMZJi6YbCAJFBF8i1cR1CJFFG84rDiwLNHx2jik3MYa5LF/tnlzTPbzvKQ6GB+kiAcLpTLmzbeGCsySIA"
+      "title": "စာအုပ်လှန်မယ်",
+      "action_type": "act",
+      "action_target": "rfive:4"
     },
     {
       "id": "b3",
@@ -268,11 +269,11 @@
     },
     {
       "id": "b4",
-      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1eB5zezm0xIUot9Ci8i77eUAnJKSgMjv7&export=download",
       "encrypted": false,
-      "title": "ရှာဖွေရေး",
-      "action_type": "web",
-      "action_target": "https://www.google.com"
+      "title": "ငယ်ဘဝ",
+      "action_type": "act",
+      "action_target": "rfive:5"
     },
     {
       "id": "b5",
