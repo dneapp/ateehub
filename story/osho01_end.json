@@ -1,215 +1,217 @@
 {
-  "message": "ပြဿနာတွေကို ဖန်တီးနေသမျှ ဘဝရဲ့ အနှစ်သာရကို မတွေ့နိုင်ဘူး။ ဟင်းလင်းပြင်ကို ကြောက်လို့ အတုအယောင်ပြဿနာတွေကို ဆုပ်ကိုင်မထားဘဲ ပကတိဘဝကို လက်ခံကြိုဆိုလိုက်ပါ။",
-  "bgm": "story/prob_p3/audio/bgm.mp3",
+  "message": "ပြဿနာဆိုတာ တစ်ခုပြီးရင် တစ်ခု ထပ်ပေါ်နေတတ်ပေမယ့်၊ ကိုယ့်စိတ်ထဲက အကြောက်တရားနဲ့ အကျင့်ဟောင်းကိုသာ သတိထားမိရင် အမှန်တရားကို မြင်လာနိုင်ပါတယ်။",
+  "bgm": "story/c03_p3/audio/bgm.mp3",
   "characters": [
     {
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/prob_p3/char/narrator.png",
-      "voice": "story/prob_p3/voice/narrator.mp3"
+      "image": "https://example.com/c03_p3/char/narrator.png",
+      "voice": "story/c03_p3/voice/narrator.mp3"
     },
     {
-      "id": "doctor",
+      "id": "doc",
       "name": "စိတ်ရောဂါကုဆရာဝန်",
-      "color": "#80CBC4",
-      "side": "right",
-      "image": "https://example.com/prob_p3/char/doctor.png",
-      "voice": "story/prob_p3/voice/doctor.mp3",
+      "color": "#7CFC9A",
+      "side": "left",
+      "image": "https://example.com/c03_p3/char/doc.png",
+      "voice": "story/c03_p3/voice/doc.mp3",
       "moods": {
-        "happy": "https://example.com/prob_p3/char/doctor_happy.png"
+        "happy": "https://example.com/c03_p3/char/doc_happy.png"
       }
     },
     {
       "id": "actor",
       "name": "ရုပ်ရှင်မင်းသား",
-      "color": "#90CAF9",
-      "side": "left",
-      "image": "https://example.com/prob_p3/char/actor.png",
-      "voice": "story/prob_p3/voice/actor.mp3"
-    },
-    {
-      "id": "wife",
-      "name": "ဇနီးသည်",
-      "color": "#CE93D8",
-      "side": "left",
-      "image": "https://example.com/prob_p3/char/wife.png",
-      "voice": "story/prob_p3/voice/wife.mp3"
+      "color": "#FFD54F",
+      "side": "right",
+      "image": "https://example.com/c03_p3/char/actor.png",
+      "voice": "story/c03_p3/voice/actor.mp3"
     }
   ],
   "puzzles": [
     {
-      "id": "p_prob_p3",
-      "title": "အရေခွံဟောင်းနဲ့ ဧည့်သည်တော်ပဟေဠိ",
-      "image": "https://example.com/prob_p3/puzzle.jpg",
+      "id": "p_c03_p3",
+      "title": "ရုပ်ရှင်မင်းသားနဲ့ မြွေအရေခွံ",
+      "image": "https://example.com/c03_p3/puzzle.jpg",
       "grid": 2
     }
   ],
   "scenes": [
     {
-      "id": "prob_p3_start",
+      "id": "c03_p3_start",
       "type": "chapter_title",
-      "subtitle": "အပိုင်း ၃ - မြွေအရေခွံကနေ ဧည့်သည်တော်ဆီ",
-      "next_scene": "prob_p3_s01"
+      "subtitle": "အပိုင်း ၃ - မြွေအရေခွံနဲ့ အထူးဧည့်သည်",
+      "next_scene": "c03_p3_s01"
     },
     {
-      "id": "prob_p3_s01",
-      "image": "https://example.com/prob_p3/bg/snake.jpg",
-      "video_file": "story/prob_p3/vid/s01.mp4",
+      "id": "c03_p3_s01",
+      "image": "https://example.com/c03_p3/bg/clinic.jpg",
+      "video_file": "story/c03_p3/vid/s01.mp4",
       "lines": [
-        { "who": "narrator", "text": "ပထမပိုင်းမှာ တွေ့ခဲ့တဲ့ လူနာတွေကို မှတ်မိသေးလား၊ အခုတော့ အနှစ်ချုပ်ကို ဆက်ကြည့်မယ်။" },
-        { "who": "doctor", "text": "ပြဿနာတစ်ခု ပျောက်သွားရင် အခြားတစ်ခုအဖြစ် ပြောင်းသွားတတ်တယ်။" },
-        { "who": "narrator", "text": "အရေခွံဟောင်းကို ချွတ်ပြီး အသစ်လဲတဲ့ မြွေလိုပဲ၊ မြွေကတော့ အတူတူပဲ။" }
-      ],
-      "next_scene": "prob_p3_s02"
-    },
-    {
-      "id": "prob_p3_s02",
-      "image": "https://example.com/prob_p3/bg/studio.jpg",
-      "hint": "နှစ်ပေါင်း ဘယ်လောက်ကြာအောင် ဆက်လုပ်နေသလဲ။",
-      "lines": [
-        { "who": "narrator", "text": "မင်းသားကြီးကတော့ ကိုယ့်ကိုယ်ကိုယ် နှိမ့်ချနေပေမဲ့ ရိုက်ကွင်းက မထွက်သေးဘူး။" },
-        { "who": "actor", "text": "၂၀ နှစ်ရှိပြီဆိုတော့ အခုမှ နာမည်ကြီးမင်းသား ဖြစ်တော့မှာလေ။" },
-        { "who": "wife", "text": "ကျွန်မတို့လည်း ၁၅ နှစ်လုံး ရန်ဖြစ်နေပေမဲ့ ခွဲဖို့ ကြောက်နေကြတယ်။" }
-      ],
-      "next_scene": "prob_p3_q1"
-    },
-    {
-      "id": "prob_p3_q1",
-      "type": "quiz",
-      "question": "ပြဿနာပြောင်းလဲပုံကို ဘာနဲ့ နှိုင်းယှဉ်ထားသလဲ။",
-      "options": [
-        "အရေခွံလဲတဲ့ မြွေ",
-        "ပန်းပွင့်တဲ့ သစ်ပင်",
-        "ပျံသန်းတဲ့ ငှက်",
-        "စီးဆင်းတဲ့ မြစ်"
-      ],
-      "answer": 0,
-      "hint": "ငိုတာကနေ ရယ်တာပြောင်းလည်း အထဲကသူက မပြောင်းဘူး။",
-      "from_scene": "prob_p3_s01",
-      "reward_jigsaw": "p_prob_p3:1",
-      "next_scene": "prob_p3_s03"
-    },
-    {
-      "id": "prob_p3_s03",
-      "image": "https://example.com/prob_p3/bg/garden.jpg",
-      "lines": [
-        { "who": "narrator", "text": "ဝမ်းနည်းမှုနဲ့ ပျော်ရွှင်မှုနှစ်ခုစလုံး ဘဝရဲ့ အသွင်အပြင်တွေပါပဲ။" },
-        { "who": "doctor", "text": "ထွက်ပြေးမသွားဘဲ အားလုံးကို လက်ခံကြိုဆိုလိုက်စမ်းပါ။", "mood": "happy" }
-      ],
-      "next_scene": "prob_p3_s04"
-    },
-    {
-      "id": "prob_p3_s04",
-      "image": "https://example.com/prob_p3/bg/garden.jpg",
-      "video_file": "story/prob_p3/vid/s04.mp4",
-      "hint": "ပြဿနာမရှိတော့ရင် ဘာဖြစ်လာမလဲ။",
-      "lines": [
-        { "who": "narrator", "text": "လူတွေက ပြဿနာကို ဖန်တီးနေသမျှ ဘဝက သူ့လျှို့ဝှက်ချက်ကို မဖွင့်ပြဘူး။" },
-        { "who": "doctor", "text": "ပြဿနာမဖန်တီးတော့တဲ့အခါ ဘဝက လျှို့ဝှက်ချက်ကို ဖွင့်ပြလိမ့်မယ်။" }
-      ],
-      "summary": "ဘဝရဲ့ လျှို့ဝှက်ချက်ကို ဘယ်လို ကြိုဆိုမလဲ။",
-      "choices": [
         {
-          "text": "ပေါင်မုန့်စကောက်နေ 🍞",
-          "next_scene": "prob_p3_s04a",
-          "note": "အဲဒါက စူးစမ်းမှုသက်သက်ပဲ၊ ဧည့်သည်တော်အနေနဲ့ မဖိတ်ခံရဘူး။"
+          "who": "narrator",
+          "text": "နာမည်ကြီး ရုပ်ရှင်မင်းသားတစ်ယောက်က ကိုယ့်ကိုယ်ကိုယ် မထက်မြက်ဘူးလို့ ဆရာဝန်ကို ရင်ဖွင့်တယ်။"
         },
         {
-          "text": "ပြဿနာမဖန်တီးဘဲ ကြိုဆို 🌸",
-          "next_scene": "prob_p3_q2"
+          "who": "actor",
+          "text": "တေးဂီတမှာလည်း ပါရမီမရှိဘူး။ မျက်နှာကလည်း ကြမ်းတမ်းတယ်။ ဘယ်လိုလုပ်ရမလဲ။"
+        }
+      ],
+      "next_scene": "c03_p3_s02"
+    },
+    {
+      "id": "c03_p3_s02",
+      "image": "https://example.com/c03_p3/bg/clinic.jpg",
+      "lines": [
+        {
+          "who": "doc",
+          "text": "ဒါဆို ဘာလို့ ရုပ်ရှင်ရိုက်တာ မရပ်သေးတာလဲ။ ကိုယ့်အလုပ် မဟုတ်ရင် ရပ်လိုက်ပေါ့။",
+          "mood": "happy"
+        },
+        {
+          "who": "actor",
+          "text": "၂၀ နှစ်တောင် ရှိပြီလေ။ အခုမှ နာမည်ကြီး မင်းသားဖြစ်တော့မယ့်ဟာ။"
+        }
+      ],
+      "next_scene": "c03_p3_q1"
+    },
+    {
+      "id": "c03_p3_q1",
+      "type": "quiz",
+      "question": "ရုပ်ရှင်မင်းသားက ဒီနယ်ပယ်မှာ ဘယ်နှစ်နှစ် လုပ်လာပြီလဲ။",
+      "options": [
+        "၁၀ နှစ်",
+        "၁၅ နှစ်",
+        "၂၀ နှစ်",
+        "၂၅ နှစ်"
+      ],
+      "answer": 2,
+      "hint": "သူပြောတဲ့ နှစ်အရေအတွက်ကို သတိရပါ။",
+      "from_scene": "c03_p3_s02",
+      "reward_jigsaw": "p_c03_p3:1",
+      "next_scene": "c03_p3_s03"
+    },
+    {
+      "id": "c03_p3_s03",
+      "image": "https://example.com/c03_p3/bg/snake.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ပြဿနာတစ်ခု ပျောက်သွားရင် နောက်တစ်ခု ပြောင်းသွားတာ မြွေအရေခွံလဲသလိုပါပဲ။"
+        },
+        {
+          "who": "doc",
+          "text": "ငိုကြွေးရာကနေ ရယ်မောခြင်းဆီ ပြောင်းသွားပေမယ့် မြွေကတော့ ဒီမြွေပါပဲ။"
+        }
+      ],
+      "next_scene": "c03_p3_q2"
+    },
+    {
+      "id": "c03_p3_q2",
+      "type": "quiz",
+      "question": "ပြဿနာ ပြောင်းလဲသွားပုံကို ဘာနဲ့ နှိုင်းယှဉ်ထားလဲ။",
+      "options": [
+        "မြွေအရေခွံလဲတဲ့ မြွေ",
+        "ရွက်ကြွေတဲ့ သစ်ပင်",
+        "လှိုင်းပုတ်တဲ့ ပင်လယ်",
+        "တိမ်တိုက်ပြောင်းတဲ့ ကောင်းကင်"
+      ],
+      "answer": 0,
+      "hint": "အရေခွံဟောင်းချွတ်ပြီး အသစ်လဲတဲ့ သတ္တဝါပါ။",
+      "from_scene": "c03_p3_s03",
+      "reward_jigsaw": "p_c03_p3:2",
+      "next_scene": "c03_p3_s04"
+    },
+    {
+      "id": "c03_p3_s04",
+      "image": "https://example.com/c03_p3/bg/stage.jpg",
+      "video_file": "story/c03_p3/vid/s04.mp4",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အားလုံးကို လက်ခံပြီး ကြိုဆိုလိုက်တဲ့အခါ အသက်က ကိုယ့်ကို ဖွင့်ပြလာတယ်။"
+        },
+        {
+          "who": "doc",
+          "text": "ပြဿနာ မဖန်တီးတော့ရင် အသက်ရဲ့ လျှို့ဝှက်ချက်ကို မြင်ရလိမ့်မယ်။"
+        }
+      ],
+      "summary": "အသက်ရဲ့ လျှို့ဝှက်ချက်ကို ဖွင့်ပြစေဖို့ ဘာလုပ်သင့်လဲ။",
+      "choices": [
+        {
+          "text": "အားလုံးကို လက်ခံကြိုဆို 🌱",
+          "next_scene": "c03_p3_q3"
+        },
+        {
+          "text": "ပြဿနာအသစ် ထပ်ရှာ ❌",
+          "next_scene": "c03_p3_s04a",
+          "note": "ပြဿနာ ဖန်တီးနေရင် မျက်လုံးပိတ်ထားသလိုပဲ။"
         }
       ]
     },
     {
-      "id": "prob_p3_s04a",
-      "image": "https://example.com/prob_p3/bg/garden.jpg",
+      "id": "c03_p3_s04a",
+      "image": "https://example.com/c03_p3/bg/stage.jpg",
       "lines": [
-        { "who": "narrator", "text": "သိပ္ပံပညာရှင်ကတော့ စားပွဲပေါ်က မုန့်စတွေကိုပဲ ကောက်သိမ်းနေတာပေါ့။" },
-        { "who": "narrator", "text": "အချစ်နဲ့ လက်ခံကြိုဆိုမှုကသာ တံခါးကို ဖွင့်ပေးနိုင်တယ်။" }
+        {
+          "who": "narrator",
+          "text": "ဟားဟား၊ ပေါင်မုန့်စကောက်နေသလို ဖြစ်သွားပြီလေ။"
+        }
       ],
-      "next_scene": "prob_p3_q2"
+      "next_scene": "c03_p3_q3"
     },
     {
-      "id": "prob_p3_q2",
+      "id": "c03_p3_q3",
       "type": "quiz",
-      "question": "ဘဝရဲ့ လျှို့ဝှက်ချက် စဖွင့်ချိန်က ဘယ်အချိန်လဲ။",
+      "question": "သိပ္ပံပညာရှင်က တစ်လျှောက်လုံး ဘာကို ကောက်သိမ်းနေခဲ့တယ်လို့ ဆိုလဲ။",
       "options": [
-        "ယင်ကောင် ဖမ်းမိချိန်",
-        "ပြဿနာ မဖန်တီးတော့ချိန်",
-        "အိမ်ထောင် ၁၅ နှစ်ချိန်",
-        "ရုပ်ရှင်ရိုက် ရပ်ချိန်"
+        "ပေါင်မုန့်စတွေ",
+        "ကျောက်စရစ်ခဲတွေ",
+        "စာအုပ်ဟောင်းတွေ",
+        "သော့တွဲတွေ"
       ],
-      "answer": 1,
-      "hint": "မျက်လုံးကို ပိတ်မထားဘဲ လက်ခံကြိုဆိုချိန်ပါ။",
-      "from_scene": "prob_p3_s04",
-      "reward_jigsaw": "p_prob_p3:2",
-      "next_scene": "prob_p3_s05"
+      "answer": 0,
+      "hint": "စားပွဲပေါ်က ပြုတ်ကျတဲ့ အရာလေးပါ။",
+      "from_scene": "c03_p3_s04",
+      "reward_jigsaw": "p_c03_p3:3",
+      "next_scene": "c03_p3_s05"
     },
     {
-      "id": "prob_p3_s05",
-      "image": "https://example.com/prob_p3/bg/clinic.jpg",
+      "id": "c03_p3_s05",
+      "image": "https://example.com/c03_p3/bg/stage.jpg",
       "lines": [
-        { "who": "narrator", "text": "သိပ္ပံနည်းနဲ့ အတင်းဖွင့်ခိုင်းနေတာထက် ကြည်ညိုကြိုဆိုတာက ကွာခြားတယ်။" },
-        { "who": "doctor", "text": "အထင်သေးနှိမ့်ချမှုဟာ အကြမ်းဖက်မှုနဲ့ တူပြီး ဘဝကို ဝေးစေတယ်။" }
+        {
+          "who": "narrator",
+          "text": "ဘာပြဿနာမှ မရှိတော့တဲ့အခါ ကိုယ်ဟာ အသက်ရဲ့ အထူးဧည့်သည်တော် ဖြစ်လာတယ်။"
+        },
+        {
+          "who": "doc",
+          "text": "အသက်ကို တန်ဖိုးထားသူတွေက ပျော်ရွှင်စွာ ကြိုဆိုကြမှာပါ။"
+        }
       ],
-      "next_scene": "prob_p3_q3"
+      "next_scene": "c03_p3_q4"
     },
     {
-      "id": "prob_p3_q3",
+      "id": "c03_p3_q4",
       "type": "quiz",
-      "question": "စားပွဲပေါ်က မုန့်စတွေ ကောက်နေသူက ဘယ်သူလဲ။",
+      "question": "ပြဿနာမရှိတဲ့သူတွေက ဘယ်လို ဧည့်သည်တွေ ဖြစ်သွားမလဲ။",
       "options": [
-        "မြင်းကျားလူနာ",
-        "ဇနီးသည်",
-        "သိပ္ပံပညာရှင်",
-        "ရုပ်ရှင်မင်းသား"
+        "အသက်ရဲ့ အထူးဧည့်သည်တော်",
+        "ဧည့်သည်စာရင်းပြင်ပ",
+        "အချိန်ပိုဝန်ထမ်း",
+        "လမ်းပြဧည့်သည်"
       ],
-      "answer": 2,
-      "hint": "အဖြေကို အကျပ်ကိုင်ပြီး ရှာနေသူပါ။",
-      "from_scene": "prob_p3_s04a",
-      "reward_jigsaw": "p_prob_p3:3",
-      "next_scene": "prob_p3_s06"
+      "answer": 0,
+      "hint": "နောက်ဆုံးစာကြောင်းကို ပြန်တွေးပါ။",
+      "from_scene": "c03_p3_s05",
+      "reward_jigsaw": "p_c03_p3:4",
+      "next_scene": "c03_p3_end"
     },
     {
-      "id": "prob_p3_s06",
-      "image": "https://example.com/prob_p3/bg/garden.jpg",
-      "video_file": "story/prob_p3/vid/s06.mp4",
-      "lines": [
-        { "who": "narrator", "text": "အဆုံးသတ်ကတော့ ရှင်းရှင်းလေးပါ၊ ပြဿနာမရှိသူတွေက ဧည့်သည်တော်ပဲ။" },
-        { "who": "doctor", "text": "ဘဝရဲ့ တန်ဖိုးကို ခံစားတတ်သူတွေက ပျော်ရွှင်စွာ ကြိုဆိုကြလိမ့်မယ်။" }
-      ],
-      "next_scene": "prob_p3_q4"
-    },
-    {
-      "id": "prob_p3_q4",
-      "type": "quiz",
-      "question": "ပြဿနာမရှိသူတွေက ဘဝရဲ့ ဘာအဖြစ် ပြောင်းလဲမလဲ။",
-      "options": [
-        "စစ်ဆေးသူ",
-        "အိမ်ရှင်",
-        "တရားသူကြီး",
-        "အထူးဧည့်သည်တော်"
-      ],
-      "answer": 3,
-      "hint": "နောက်ဆုံးစာကြောင်းမှာ ပါတဲ့ ဂုဏ်ပြုခေါ်ဝေါ်မှုပါ။",
-      "from_scene": "prob_p3_s06",
-      "reward_jigsaw": "p_prob_p3:4",
-      "next_scene": "prob_p3_s07"
-    },
-    {
-      "id": "prob_p3_s07",
-      "image": "https://example.com/prob_p3/bg/garden.jpg",
-      "lines": [
-        { "who": "narrator", "text": "ဇာတ်လမ်းတစ်ခုလုံး ပြီးဆုံးသွားပါပြီ၊ အမည်းစင်းကနေ ဧည့်သည်တော်အထိပေါ့။" },
-        { "who": "narrator", "text": "အတုအယောင်ပြဿနာတွေကို လွှတ်ချပြီး ယခုလက်ရှိဘဝကို ခံစားကြည့်ပါ။" }
-      ],
-      "next_scene": "prob_p3_end"
-    },
-    {
-      "id": "prob_p3_end",
+      "id": "c03_p3_end",
       "type": "chapter_end",
-      "subtitle": "ဇာတ်လမ်း ပြီးပါပြီ"
+      "subtitle": "ပြီးပါပြီ"
     }
   ]
 }
