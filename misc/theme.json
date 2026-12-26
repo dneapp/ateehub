@@ -73,8 +73,9 @@
   "events": [
     {
       "name": "christmas",
-      "from": "12-23",
+      "from": "12-24",
       "until": "12-25",
+      "graceDays": 0,
       "repeat": "yearly",
       "forceOnboard": false,
       "colors": {
