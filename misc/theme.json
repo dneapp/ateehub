@@ -9,7 +9,7 @@
     },
       "screens": {
         "home": {
-          "bg": "",
+          "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
           "type": "video"
         },
         "onboard": {
@@ -40,7 +40,7 @@
       "type": "video"
     },
     "home": {
-      "bg": "",
+      "bg": "https://drive.usercontent.google.com/download?id=1YXo-V79j5KvuMj9CUDiuTBFEVu_PuLco&export=download",
       "type": "video"
     }
   },
