@@ -224,6 +224,7 @@
       "title": "Rubik's Cube",
       "action_type": "zip",
       "action_target": "https://drive.usercontent.google.com/download?id=1Bl3XBA97R2GMzGNsWGOuP_eC6arehPPh&export=download#rbc/dist/index.html",
+      "zip_encrypted": true,
       "v": 1
     },
 {
