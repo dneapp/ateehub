@@ -132,7 +132,7 @@
           "scrim": 65
         },
         "onboard": {
-          "bg": "enc:K5lzPJwfJzsmhqWFfxdxfXKm4fqXRnB53xAecpTvdcEDZC9H57FbxCo9nJNmdIxyQDdrCtfafHW8Mreln4pg3HxA/kQJbNMS1z5N3IQ54dDUlf+JosQpGXoFtBpZ01ECy+z6Ji9cNRQ0+mZcmFN4Zqb0t4N3+eKtDOnDgQcmCTk=",
+          "bg": "https://drive.usercontent.google.com/download?id=1CCohEpTPXfvcYfsKP8wsKe1wbCMij0y_&export=download",
           "type": "video",
           "scrim": 95
         }
@@ -140,8 +140,8 @@
       "notices": [
         {
           "id": "test",
-          "title": "ခေါင်းစဉ်",
-          "body": "စာကိုယ်"
+          "title": "Release",
+          "body": "မင်္ဂလာပါ"
         }
       ],
       "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
@@ -169,8 +169,8 @@
         "notices": [
           {
             "id": "test",
-            "title": "...",
-            "body": "..."
+            "title": "Tester",
+            "body": "Unsign"
           }
         ]
         
