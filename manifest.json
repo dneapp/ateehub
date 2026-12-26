@@ -199,17 +199,17 @@
   "screenshot": "enc:oV1ZXcylIyCtR65rSYhUj09IMnUWzPkIlwdbqWwbMMVpgQLWIlPu4HPKIpcfFHJG",
 
   "update": {
-    "version":  10,
-    "name": "10.3",
-    "url": "apk/update.apk",
-    "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 သောက်နေပါသည် မနှောင့်ယှက်ဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
-    "notes_en": "Not including file",
+    "version":  11,
+    "name": "11.2",
+    "url": "enc:m8dbAZ8gjse4AUO10dtEKCmH89Smbc1+6KuvZF4WXISel+HTLKUQULLaZv/WoaiK",
+    "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 သောက်နေပါသည်\nမနှောင့်ယှက်မိဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
+    "notes_en": "တယ်လီဂရမ်သို့ ဆက်သွယ်ပါ",
     "enabled": true,
     "cancel": false,
     "min_version": 10,
     "size": "9 MB",
-    "sha256": "f64465b25f3c971f4dbffb68bdcf6ab2007d7956fe74ed4d9f20cc6025f258d5",
-    "web_url": ""
+    "sha256": "b105cf2e6b8160ca96f8fa052d59a7c13c5e23ac0826f7d50b8960f405eb443d",
+    "web_url": "enc:m8dbAZ8gjse4AUO10dtEKCmH89Smbc1+6KuvZF4WXISel+HTLKUQULLaZv/WoaiK"
   },
   "guide": {
     "mm": "docs/hypno_mm.md",
