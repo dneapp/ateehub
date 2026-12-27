@@ -143,7 +143,8 @@
           "title": "Release",
           "body": "မင်္ဂလာပါ"
         }
-      ],
+      ]
+},
       "enc:+fxfP2AkYcx6bjQzra8ug28poDmOJGVHJjj064KwKwK8JLw0wfq5djDS11er5SMT": {
         "config": {
           "perfOverlay": true,
@@ -193,9 +194,8 @@
       "repeat": "always"
     }
   ]
-        
-      }
     }
+    
     
   }
 }
