@@ -3,7 +3,7 @@
 "story": { "file": "misc/story.json", "v": 2, "encrypted": false, "locked": false },
    "story_more": [
       { "file": "misc/story_dhamma.json", "v": 1, "encrypted": false, "locked": true },
-  { "file": "misc/story_p1.json", "v": 2, "encrypted": false, "locked": true },
+  { "file": "misc/story_p1.json", "v": 1, "encrypted": false, "locked": true },
 { "file": "misc/story_p2.json", "v": 2, "encrypted": false, "locked": false }
 ],
 
@@ -219,14 +219,20 @@
   "banners": [
 
 {
-      "id": "b9",
-      "image": "https://drive.usercontent.google.com/download?id=1X606t9D0T-K4d9juelnyWfHAt_kM5YJW&export=download",
+      "id": "b01",
+      "image": "https://drive.usercontent.google.com/download?id=1nabZn-RiWHA6whL7NT6UuVLQH5F7aN2K&export=download",
       "encrypted": false,
-      "title": "Rubik's Cube",
-      "action_type": "zip",
-      "action_target": "https://drive.usercontent.google.com/download?id=1lLJso2_7n8PLxJftjWsFja24T39PLncW&export=download#rcube/dist/index.html",
-      "zip_encrypted": true,
-      "v": 2
+      "title": "တရားဓမ္မများနှင့်",
+      "action_type": "act",
+      "action_target": "rfour:1"
+    },
+ {
+      "id": "b3",
+      "image": "https://drive.usercontent.google.com/download?id=1zzEnuxbVHfTOTUS8v5mM_R3uGtMVTBub&export=download",
+      "encrypted": false,
+      "title": "ပညတ်ဖတ်စရာများ",
+      "action_type": "act",
+      "action_target": "rthree:1"
     },
 {
       "id": "b8",
@@ -245,7 +251,7 @@
     },
     {
       "id": "b1",
-      "image": "https://drive.usercontent.google.com/download?id=1cWZo1NfzrheOLpqDc_6UKqqaUgVWIQm7&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1AFYVGGSqpolJbYeXG0-FVzTtdeY6FB9N&export=download",
       "title": "Sudoku ကစားမယ်",
       "encrypted": false,
       "action_type": "act",
@@ -258,14 +264,6 @@
       "title": "စာအုပ်လှန်မယ်",
       "action_type": "act",
       "action_target": "rfive:4"
-    },
-    {
-      "id": "b3",
-      "image": "https://drive.usercontent.google.com/download?id=1abVnqp4UbRtM6BZlxuw4ld3W1zOylD2f&export=download",
-      "encrypted": false,
-      "title": "ပညတ်ဖတ်စရာများ",
-      "action_type": "act",
-      "action_target": "rthree:3"
     },
     {
       "id": "b4",
