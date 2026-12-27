@@ -1,5 +1,5 @@
 {
-  "message": "လူတွေဟာ ကိုယ့်စိတ်ထဲက ဟင်းလင်းပြင်ကို ကြောက်လို့ ပြဿနာ အတုတွေကို ကိုယ်တိုင် ဖန်တီးပြီး အဖော်လုပ်နေ တတ်ကြပါတယ်။",
+  "message": "လူတွေက ပြဿနာတွေကို ဖြေရှင်းရင်း ဟင်းလင်းပြင်ကို ရှောင်ပြေးနေကြပေမဲ့ ပြဿနာတစ်ခု ပျောက်သွားရင် နောက်တစ်ခု ထပ်ပေါ် လာတတ်ပါတယ်။ အရာအားလုံးကို လက်ခံကြိုဆိုမှသာ ဘဝရဲ့ အစစ်အမှန်ကို မြင်နိုင်ပါတယ်။",
   "bgm": "auds/loading.mp3",
   "characters": [
     {
@@ -11,20 +11,18 @@
     },
     {
       "id": "doctor",
-      "name": "ဆရာဝန်",
-      "color": "#4FC3F7",
-      "side": "left",
+      "name": "စိတ်ရောဂါကုဆရာဝန်",
+      "color": "#4DB6AC",
       "image": "https://drive.usercontent.google.com/download?id=1Z9olYOGDKHyXYh4x3hyJvtPe0FLvVkws&export=download",
       "voice": "auds/m03.mp3",
       "moods": {
-        "calm": "https://drive.usercontent.google.com/download?id=1J8bK4ITnNcxEmRMtQ7eluKwm9RmMSbsj&export=download"
+        "sad": "https://drive.usercontent.google.com/download?id=1J8bK4ITnNcxEmRMtQ7eluKwm9RmMSbsj&export=download"
       }
     },
     {
       "id": "zebra_man",
-      "name": "မြင်းကျားလူ",
+      "name": "မြင်းကျားအမျိုးသား",
       "color": "#FFB74D",
-      "side": "right",
       "image": "https://drive.usercontent.google.com/download?id=1bzRq6V2w8RwdaamQYl5Zpwe-AxHoufgQ&export=download",
       "voice": "auds/m01.mp3",
       "moods": {
@@ -33,229 +31,187 @@
     },
     {
       "id": "fly_youth",
-      "name": "လူငယ်",
-      "color": "#AED581",
-      "side": "right",
+      "name": "လူငယ်လူနာ",
+      "color": "#9575CD",
       "image": "https://drive.usercontent.google.com/download?id=1mi8EMm_C1hK7OYicyHHwplXfzFCF4UcX&export=download",
       "voice": "auds/m01.mp3"
-    },
-    {
-      "id": "master",
-      "name": "ဆရာကြီး",
-      "color": "#CE93D8",
-      "side": "left",
-      "image": "https://drive.usercontent.google.com/download?id=1Z9olYOGDKHyXYh4x3hyJvtPe0FLvVkws&export=download",
-      "voice": "auds/f05.mp3"
     }
   ],
   "puzzles": [
     {
-      "id": "p_z01_p1",
+      "id": "p_p01",
       "grid": 2,
       "image": "https://drive.usercontent.google.com/download?id=10dvCBOJ9KLfdIc-1dWDdre4fNLEBpmUo&export=download"
     }
   ],
   "scenes": [
     {
-      "id": "z01_p1_s01",
+      "id": "p01_s01",
       "type": "chapter_title",
-      "subtitle": "အပိုင်း ၁ - ပြဿနာအတုများ",
-      "next_scene": "z01_p1_s02"
+      "subtitle": "အပိုင်း ၁ — ပြဿနာများ",
+      "next_scene": "p01_s02"
     },
     {
-      "id": "z01_p1_s02",
-      "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=download",
-      "video_file": "story/z01_p1/vid/s02.mp4",
-      "lines": [
-        {
-          "who": "narrator",
-          "text": "ကိုယ့်ကိုယ်ကိုယ် မြင်းကျားဖြစ်နေပြီလို့ ယုံနေတဲ့ လူတစ်ယောက်ကို ခင်ဗျား ဘယ်လို ကုမလဲ။"
-        },
-        {
-          "who": "zebra_man",
-          "mood": "worried",
-          "text": "ဆရာ ကျွန်တော် ရူးနေပါပြီ။ မှန်ကြည့်တိုင်း တစ်ကိုယ်လုံး အမည်းရောင်အစင်းတွေချည်း မြင်နေရတယ်။"
-        },
-        {
-          "who": "doctor",
-          "mood": "calm",
-          "text": "ငြိမ်ငြိမ်လေးနေပါ။ အိမ်ပြန်ပြီး စားကောင်း သောက်ဖွယ်စား၊ အိပ်ရေးဝဝ အိပ်လိုက်ပါ။"
-        }
-      ],
-      "next_scene": "z01_p1_s03"
-    },
-    {
-      "id": "z01_p1_s03",
-      "image": "https://drive.usercontent.google.com/download?id=1R8CkXTu62M-iJl1wVQ4b2v_5zWouoUve&export=download",
-      "lines": [
-        {
-          "who": "doctor",
-          "text": "နောက်တစ်နေ့ ခင်ဗျား ကိုယ်ပေါ်က အမည်းစင်းတွေ လုံးဝ ပျောက်သွားမယ်လို့ ကျွန်တော် ပြောရဲတယ်။"
-        },
-        {
-          "who": "narrator",
-          "text": "ဆရာဝန် စကားကြောင့် အိမ်ပြန်သွားပေမယ့် နောက်နှစ်ရက်ကြာတော့ ဒီလူ ပြန်ရောက် လာပြန်တယ်။"
-        }
-      ],
-      "next_scene": "z01_p1_s04"
-    },
-    {
-      "id": "z01_p1_s04",
-     "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=download",
-      "lines": [
-        {
-          "who": "zebra_man",
-          "text": "ဆရာခင်ဗျား… ကျွန်တော့် အခြေအနေတော့ သိပ်မဆိုးပါဘူး။"
-        },
-        {
-          "who": "zebra_man",
-          "text": "ဒါနဲ့ ဆရာ့ဆီမှာ အဖြူရောင် အစင်းတွေကို ကုတဲ့ နည်းလေးများ ရှိသေးလားဗျာ။"
-        },
-        {
-          "who": "narrator",
-          "text": "ဟားဟား! အမည်းစင်းပျောက်တော့ အဖြူစင်းက ကျန်နေသေးတာကိုး။ ပြဿနာက မပြေလည်သေးဘူး။"
-        }
-      ],
-      "next_scene": "z01_p1_s05"
-    },
-    {
-      "id": "z01_p1_s05",
-      "image":"https://drive.google.com/file/d/1rUPVS5bY0UbufiKfx1pnz38n7skCRfnt/view?usp=drivesdk",
-      "type": "quiz",
-      "question": "နှစ်ရက်အကြာမှာ မြင်းကျားလူက ဘာထပ်တောင်းသလဲ။",
-      "options": [
-        "အဖြူရောင်အစင်း ကုနည်း",
-        "မှန်အသစ် တစ်ချပ်",
-        "အိပ်ဆေး ပုလင်းကြီး",
-        "မြင်းစီးသင်တန်း လိပ်စာ"
-      ],
-      "answer": 0,
-      "hint": "အမည်းစင်းတွေ ပျောက်သွားပြီတဲ့နော်။",
-      "from_scene": "z01_p1_s04",
-      "reward_jigsaw": "p_z01_p1:1",
-      "next_scene": "z01_p1_s06"
-    },
-    {
-      "id": "z01_p1_s06",
-     "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=download",
-      "lines": [
-        {
-          "who": "narrator",
-          "text": "ဒီတစ်ခါတော့ လူကြီးတစ်ယောက်က ရူးနေတဲ့လူငယ်ကို ခေါ်ပြီး ဆရာကြီးဆီ ရောက်လာတယ်။"
-        },
-        {
-          "who": "fly_youth",
-          "text": "ယင်ကောင်တွေ ပါးစပ်နဲ့ နှာခေါင်းက ဝင်ပြီး ကိုယ်ထဲမှာ တဝီဝီ မြည်နေတယ်။"
-        },
-        {
-          "who": "fly_youth",
-          "text": "ဟိုဘက် ဒီဘက် တောင် မလှည့်ရဲဘူး၊ အထဲမှာ ယင်ကောင်တွေ ဒစ္စကို ကနေကြတာဗျ!"
-        }
-      ],
-      "next_scene": "z01_p1_s07"
-    },
-    {
-      "id": "z01_p1_s07",
-      "image": "https://drive.usercontent.google.com/download?id=1mzvodiWUvjLWo7jInrsVtIcQDt9hVwvV&export=download",
-      "video_file": "story/z01_p1/vid/s07.mp4",
-      "lines": [
-        {
-          "who": "master",
-          "text": "ခုတင်ပေါ်မှာ ၁၀ မိနစ်လောက် ငြိမ်ငြိမ်လေး လှဲနေပါ။ ကျွန်တော် အစွမ်းကုန် ကြိုးစားပေးမယ်။"
-        },
-        {
-          "who": "narrator",
-          "text": "ဆရာကြီးက စောင်နဲ့ အုပ်ထားပြီး အခန်းထဲမှာ ယင်ကောင် သုံးကောင်ကို ဖြစ်တဲ့နည်းနဲ့ လိုက်ဖမ်း ပါလေရော။"
-        }
-      ],
-      "summary": "လူငယ်ကို ယင်ကောင် ထွက်သွားပြီလို့ ယုံအောင် ဘယ်လိုလုပ်မလဲ။",
-      "choices": [
-        {
-          "text": "ပုလင်းထဲ ထည့်ပြီး ပြမယ် 🫙",
-          "next_scene": "z01_p1_s08"
-        },
-        {
-          "text": "အကောင်မရှိဘူး ငြင်းမယ် 🙅",
-          "next_scene": "z01_p1_s07",
-          "note": "ငြင်းနေရုံနဲ့ သူယုံမှာ မဟုတ်ဘူး၊ ပရိယာယ်လေး သုံးကြည့်ဦး။"
-        },
-        {
-          "text": "စောင်ကို အမြန်ဖွင့်ပြမယ် 🛏️",
-          "next_scene": "z01_p1_s07",
-          "note": "ဖမ်းမိတာ မပြဘဲ ဖွင့်ရင် သူပိုလန့် သွားလိမ့်မယ်။"
-        }
-      ]
-    },
-    {
-      "id": "z01_p1_s08",
-      "image": "https://drive.google.com/file/d/1rUPVS5bY0UbufiKfx1pnz38n7skCRfnt/view?usp=drivesdk",
-      "lines": [
-        {
-          "who": "narrator",
-          "text": "ဆရာကြီးက ယင်ကောင် သုံးကောင်ကို ပုလင်းထဲထည့်ပြီး လူငယ်ရဲ့ ကိုယ်ထဲက ထွက်လာသလို ပြလိုက်တယ်။"
-        },
-        {
-          "who": "fly_youth",
-          "text": "ဖမ်းမိသွားပြီ ဟုတ်လား၊ ကျေးဇူးပါပဲ… ဒါပေမယ့် ဖမ်းမိတာ အကောင် သေးသေးလေးတွေဗျ။"
-        },
-        {
-          "who": "fly_youth",
-          "text": "အကောင်ကြီးတွေက အထဲမှာ ကျန်နေသေးတယ်။ တကယ့်ကို ကြီးတာဗျို့!"
-        }
-      ],
-      "next_scene": "z01_p1_s09"
-    },
-    {
-      "id": "z01_p1_s09",
-      "image": "https://drive.usercontent.google.com/download?id=1nCgPjtDn5Uk8R9lNu0FhrHRDgmv0Wf7T&export=download",
+      "id": "p01_s02",
+      "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=downloadg",
       "video_file": "",
       "lines": [
         {
           "who": "narrator",
-          "text": "လူတွေက ဒီလိုပါပဲ။ ထောင့်တစ်ခုက ကူညီရင် နောက်ထောင့်က ပြဿနာအသစ် ထပ်တင်ပြကြတယ်။"
+          "text": "အမည်းစင်းတွေ ပျောက်သွားပေမဲ့ ပြဿနာက ပိုဆိုးသွားတယ်ဆိုရင် ယုံမလား..."
         },
         {
-          "who": "master",
-          "text": "ပြဿနာက ခင်ဗျားရဲ့ အချိန်တွေကို သိမ်းပိုက်ပြီး အလုပ်မရှိ အလုပ်ရှာ ခိုင်းနေတာပါ။"
+          "who": "zebra_man",
+          "text": "ဆရာ ကျွန်တော် ရူးနေပါပြီ။ မှန်ကြည့်တိုင်း တစ်ကိုယ်လုံးမှာ အမည်းရောင် အစင်းတွေချည်း မြင်နေရတယ်။"
         },
         {
-          "who": "narrator",
-          "text": "တကယ့် ဗဟိုချက်ဟာ ဘီးဝင်ရိုး အပေါက်လို ဟင်းလင်းပြင်ကြီး ဖြစ်နေလို့ လူတွေ ကြောက်နေကြတာကိုး။"
+          "who": "doctor",
+          "text": "ငြိမ်ငြိမ် သက်သက်နေပါ။ အိမ်ပြန်ပြီး စားကောင်း သောက်ဖွယ်စား၊ အိပ်ရေးဝဝ အိပ်လိုက်ရင် မနက်ဖြန် ပျောက်သွား ပါလိမ့်မယ်။"
         }
       ],
-      "next_scene": "z01_p1_s10"
+      "next_scene": "p01_s03"
     },
     {
-      "id": "z01_p1_s10",
-      "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=download",
-      "type": "quiz",
-      "question": "လူတွေက ပြဿနာမရှိဘဲ ဘာလို့ မနေနိုင်ကြတာလဲ။",
-      "options": [
-        "ပျင်းရိလွန်းလို့ပါ",
-        "ဟင်းလင်းပြင်ကို ကြောက်လို့",
-        "သူငယ်ချင်း မရှိလို့ပါ",
-        "ပိုက်ဆံ လိုချင်လို့ပါ"
-      ],
-      "answer": 1,
-      "hint": "ဘီးဝင်ရိုး အပေါက်လို ဗလာကြီးကို သတိရလိုက်ပါ။",
-      "from_scene": "z01_p1_s09",
-      "reward_jigsaw": "p_z01_p1:2",
-      "next_scene": "z01_p1_s11"
-    },
-    {
-      "id": "z01_p1_s11",
-      "image": "https://drive.usercontent.google.com/download?id=1I-j9dgFFv5zA7wMgq8O07kpfX8bJHzf2&export=download",
+      "id": "p01_s03",
+      "image": "https://drive.usercontent.google.com/download?id=1R8CkXTu62M-iJl1wVQ4b2v_5zWouoUve&export=download",
       "lines": [
         {
-          "who": "master",
-          "text": "လူတွေက ပြဿနာရှိလို့ အတွင်းပိုင်း မသွားနိုင်ဘူးလို့ ထင်ကြတာပါ။ တကယ်က မသွားချင် ကြတာပါ။"
+          "who": "narrator",
+          "text": "နှစ်ရက်ကြာတော့ သူပြန်ရောက် လာတယ်။ မျက်နှာက မျှော်လင့်ချက်လေးနဲ့ပေါ့။"
+        },
+        {
+          "who": "zebra_man",
+          "text": "အခြေအနေက သိပ်မဆိုးပါဘူး။ ဒါပေမဲ့ ဆရာ့ဆီမှာ အဖြူရောင် အစင်းကို ကုတဲ့နည်း ရှိသေးလား။"
         },
         {
           "who": "narrator",
-          "text": "ဒါပေမယ့် ဒီပြဿနာအတုတွေရဲ့ အကြောင်းက ဒီမှာတင် မပြီးသေးပါဘူး။"
+          "text": "ပြဿနာက မပြေလည်သေးတာတော့ အမှန်ပါပဲ။"
         }
       ],
-      "next_scene": "z01_p2_s01"
+      "next_scene": "p01_s04"
+    },
+    {
+      "id": "p01_s04",
+      "type": "quiz",
+      "question": "၂ ရက်အကြာမှာ အမျိုးသားက ဘာကို ကုဖို့ ထပ်မေးခဲ့သလဲ။",
+      "options": [
+        "အမည်းရောင်အစင်းများ",
+        "အဖြူရောင်အစင်းများ",
+        "ကိုယ်ခန္ဓာအလေးချိန်",
+        "အိပ်မပျော်တဲ့ရောဂါ"
+      ],
+      "answer": 1,
+      "hint": "အမည်းပျောက်တော့ တခြားအရောင်ကို ကြည့်မိတယ်",
+      "from_scene": "p01_s03",
+      "reward_jigsaw": "p_p01:1",
+      "next_scene": "p01_s05"
+    },
+    {
+      "id": "p01_s05",
+      "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နောက်တစ်ယောက်ကတော့ ကိုယ်ထဲမှာ ယင်ကောင်တွေ ဒစ္စကို ကနေတယ်တဲ့..."
+        },
+        {
+          "who": "fly_youth",
+          "text": "ပါးစပ်နဲ့ နှာခေါင်းကနေ ယင်ကောင်တွေ ဝင်နေတယ်။ အိပ်မရ စားမရနဲ့ ဒုက္ခရောက်နေပြီ။"
+        },
+        {
+          "who": "doctor",
+          "text": "ခုတင်ပေါ်မှာ ၁၀ မိနစ် ငြိမ်ငြိမ်နေပါ။ စောင်အုပ်ပြီး ကျွန်တော် ကြိုးစား ဖမ်းပေးမယ်။"
+        }
+      ],
+      "next_scene": "p01_s06"
+    },
+    {
+      "id": "p01_s06",
+      "image": "https://drive.usercontent.google.com/download?id=1rUPVS5bY0UbufiKfx1pnz38n7skCRfnt&export=download",
+      "video_file": "",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အခန်းထဲ ဟိုပြေးဒီပြေး ဖမ်းပြီး ယင်ကောင် ၃ ကောင် ပုလင်းထဲ ထည့်ပြ လိုက်တယ်။"
+        },
+        {
+          "who": "fly_youth",
+          "text": "ဖမ်းမိတာက အကောင် သေးလေးတွေဗျ။ အကောင်ကြီးက အထဲမှာ ကျန်နေသေးတယ်။"
+        },
+        {
+          "who": "doctor",
+          "text": "အခု ပိုဆိုးသွားပြီ။ ဒီလောက်ကြီးတဲ့ ယင်ကောင်တွေကို ဘယ်မှာ သွားဖမ်းရမလဲ။",
+          "mood": "sad"
+        }
+      ],
+      "summary": "လူနာက အကောင်ကြီးတွေ ကျန်သေးတယ်လို့ ပြောနေတယ်။",
+      "choices": [
+        {
+          "text": "အမှန်ကို လက်ခံပြော",
+          "next_scene": "p01_s07"
+        },
+        {
+          "text": "ပုလင်းနဲ့ ထပ်ပြေးဖမ်း",
+          "next_scene": "p01_s06",
+          "note": "နောက်ထပ် ပုလင်း တစ်လုံးနဲ့လည်း အကောင်ကြီးက မပြီး သေးဘူးလေ။"
+        }
+      ]
+    },
+    {
+      "id": "p01_s07",
+      "image": "https://drive.usercontent.google.com/download?id=1UIa_SiWeUlG1jJK-_Yvn0nfQtrRNic6t&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူတွေက ပြဿနာတစ်ခု ပြီးရင် နောက်တစ်ခု ထပ်ဖန်တီး နေကြတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဘီးတစ်ဘီးရဲ့ ဝင်ရိုးအပေါက်လို အတွင်းပိုင်းဟာ ဟင်းလင်းပြင်ပါပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "အဲဒီဗလာကို ကြောက်လို့ ပြဿနာတွေနဲ့ ထွက်ပြေးနေကြတာပါ။"
+        }
+      ],
+      "next_scene": "p01_s08"
+    },
+    {
+      "id": "p01_s08",
+      "type": "quiz",
+      "question": "လူတွေက ပြဿနာ မရှိတဲ့ဘဝကို ဘာကြောင့် ကြောက်နေကြသလဲ။",
+      "options": [
+        "ဆေးဝါးမရှိလို့",
+        "အတွင်းပိုင်းဗလာကို ကြောက်လို့",
+        "သင်္ချာ မတော်လို့",
+        "မိတ်ဆွေ နည်းလို့"
+      ],
+      "answer": 1,
+      "hint": "ဘီးရဲ့ ဝင်ရိုးအပေါက်လို ဟင်းလင်းပြင်ကို စဉ်းစားပါ",
+      "from_scene": "p01_s07",
+      "reward_jigsaw": "p_p01:2",
+      "next_scene": "p01_s09"
+    },
+    {
+      "id": "p01_s09",
+      "image": "https://drive.usercontent.google.com/download?id=1mzvodiWUvjLWo7jInrsVtIcQDt9hVwvV&export=download",
+      "video_file": "",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ပြဿနာတစ်ခု ဖြေရှင်းပြီးတာနဲ့ နောက်တစ်ခု ထပ်ပေါ် လာတတ်တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အပိုင်း ၁ ပြီးပါပြီ။ အပိုင်း ၂ မှာ ကိန်းဂဏန်းနဲ့ အိမ်ထောင်ရေးကို ဆက်ကြမယ်။"
+        }
+      ],
+      "next_scene": "p01_s10"
+    },
+    {
+      "id": "p01_s10",
+      "type": "chapter_end",
+      "subtitle": "အပိုင်း ၂ ကို ဆက်ရန်"
     }
   ]
 }
