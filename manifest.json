@@ -3,7 +3,7 @@
 "story": { "file": "misc/story_start.json", "v": 1, "encrypted": false, "locked": false },
 
 "story_more": [
-{ "file": "misc/story_dhamma.json", "v": 1, "encrypted": false, "locked": fakse },
+{ "file": "misc/story_dhamma.json", "v": 1, "encrypted": false, "locked": false },
 { "file": "misc/story_01.json", "v": 1, "encrypted": false, "locked": false },
 { "file": "misc/story_02.json", "v": 1, "encrypted": false, "locked": false }
 
