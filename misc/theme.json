@@ -187,11 +187,6 @@
         },
         "မင်္ဂလာပါ"
       ]
-    },
-    {
-      "id": "unsign_me",
-      "help": "unsignId",
-      "repeat": "always"
     }
   ]
     }
