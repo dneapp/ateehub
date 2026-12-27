@@ -88,7 +88,7 @@
   ],
   "notices": [
     {
-      "id": "daily-read",
+      "id": "everyone",
       "from": "2026-12-25",
       "until": "2027-01-31",
       "repeat": "daily",
@@ -139,7 +139,7 @@
       },
       "notices": [
         {
-          "id": "test",
+          "id": "Release_me",
           "title": "Release",
           "body": "မင်္ဂလာပါ"
         }
@@ -169,12 +169,12 @@
         },
           "notices": [
     {
-      "id": "daily-read",
+      "id": "Unsign_me",
       "from": "2026-12-25",
       "until": "2027-01-31",
       "repeat": "daily",
       "title": {
-        "mm": "ဒီနေ့စာဖတ်ပါ",
+        "mm": "စမ်းသပ်နေသည်",
         "en": "Read today"
       },
       "pages": [
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "id": "unsign",
+      "id": "unsign_me",
       "help": "myHelpId",
       "repeat": "always"
     }
