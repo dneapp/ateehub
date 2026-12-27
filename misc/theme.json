@@ -133,12 +133,27 @@
         }
       },
       "notices": [
+    {
+      "id": "release",
+      "from": "2026-12-25",
+      "until": "2027-01-31",
+      "repeat": "daily",
+      "title": {
+        "mm": "ဒီနေ့စာဖတ်ပါ",
+        "en": "Read today"
+      },
+      "pages": [
         {
-          "id": "Release_me",
-          "title": "Release",
-          "body": "မင်္ဂလာပါ"
-        }
+          "text": {
+            "mm": "...",
+            "en": "..."
+          },
+          "image": "https://drive.usercontent.google.com/download?id=1bRSjENzKnHbvoYp7dHsz_zqHdhW_dwdM&export=download"
+        },
+        "release"
       ]
+    }
+  ]
 },
       "enc:88IyqQ4a1osnyQ637xhC3w12O4zsrL+FJ3S0tZgPelO8QfVpYKM9tmqhKR7/tuhb": {
         "config": {
@@ -164,7 +179,7 @@
         },
           "notices": [
     {
-      "id": "Unsign_me",
+      "id": "Unsign",
       "from": "2026-12-25",
       "until": "2027-01-31",
       "repeat": "daily",
