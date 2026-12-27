@@ -190,7 +190,7 @@
     },
     {
       "id": "unsign_me",
-      "help": "myHelpId",
+      "help": "unsignId",
       "repeat": "always"
     }
   ]
