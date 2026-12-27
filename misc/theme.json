@@ -166,13 +166,33 @@
             "scrim": 95
           }
         },
-        "notices": [
-          {
-            "id": "test",
-            "title": "Tester",
-            "body": "Unsign"
-          }
-        ]
+          "notices": [
+    {
+      "id": "daily-read",
+      "from": "2026-12-25",
+      "until": "2027-01-31",
+      "repeat": "daily",
+      "title": {
+        "mm": "ဒီနေ့စာဖတ်ပါ",
+        "en": "Read today"
+      },
+      "pages": [
+        {
+          "text": {
+            "mm": "အတီး စမ်းသပ်",
+            "en": "Testing"
+          },
+          "image": "https://drive.usercontent.google.com/download?id=1bRSjENzKnHbvoYp7dHsz_zqHdhW_dwdM&export=download"
+        },
+        "မင်္ဂလာပါ"
+      ]
+    },
+    {
+      "id": "welcome-help",
+      "help": "myHelpId",
+      "repeat": "always"
+    }
+  ]
         
       }
     }
