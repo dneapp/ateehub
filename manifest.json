@@ -254,7 +254,7 @@
     {
       "id": "b2",
       "image": "https://drive.usercontent.google.com/download?id=1yZTMUxcmEzW32vAcj24ozj4lBXp2LLG4&export=download",
-      "encrypted": true,
+      "encrypted": false,
       "title": "စာအုပ်လှန်မယ်",
       "action_type": "act",
       "action_target": "rfive:4"
