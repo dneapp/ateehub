@@ -46,6 +46,32 @@
       "cover": "https://drive.usercontent.google.com/download?id=1Oj2RR8IJBiThxz18CN7kjLA64Y8tBwpc&export=download",
       "cover_v": 2,
       "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ladyhugmm\nတေး - suno studio\nတည်းဖြတ် - ဦးဦးအတီး"
+    },
+    {
+
+      "after": "osho02",
+      "id": "osho03",
+      "minutes": 2,
+      "title": "ဇာတ်သိမ်း",
+      "file": "story/osho01_end.json",
+      "v": 1,
+      "series": "ဟင်းလင်းပြင်",
+      "level": "လူကြီး",
+      "age": "17-60",
+      "reading": "စာကြောင်းတိုတွေကို ကိုယ်တိုင်ဖတ်နိုင်သူ",
+      "rating": 3.1,
+      "talk": "သင်သာ ငြိမ်းချမ်းမှုကို ရှာချင်ရင်?",
+      "ref": "",
+      "group": "အိုရှိုးဟောကြားချက်များ",
+      "tags": [
+        "ဘဝမှာ အထူးဧည့်သည် အဖြစ်နေဖို့"
+      ],
+      "teaser": "လူတွေဟာ မြွေလို အရေခွံလဲပြီး ပြဿနာရှာနေကြတာပါ",
+      "intro": "ဒီဇာတ်လမ်းက တစ်ဆင့် လူတွေရဲ့  ပြဿနာ အတုတွေကို မြင်တွေ့ရမှာပါ။",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1Oj2RR8IJBiThxz18CN7kjLA64Y8tBwpc&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ladyhugmm\nတေး - suno studio\nတည်းဖြတ် - ဦးဦးအတီး"
     }
   ]
 }
