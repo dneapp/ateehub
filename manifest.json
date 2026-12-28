@@ -77,11 +77,11 @@
   ],
   "help": [
     {
-      "id": "help",
+      "id": "helpjs",
       "file": "misc/help.json",
       "encrypted": false,
       "locked": false,
-      "v": 4
+      "v": 1
     }
   ],
   "player": [
