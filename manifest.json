@@ -221,6 +221,15 @@
   "banners": [
 
 {
+      "id": "b02",
+      "image": "https://drive.usercontent.google.com/download?id=1nabZn-RiWHA6whL7NT6UuVLQH5F7aN2K&export=download",
+      "encrypted": false,
+      "title": "အကူအညီ",
+      "action_type": "help",
+      "action_target": "banner_news"
+    },
+
+{
       "id": "b01",
       "image": "https://drive.usercontent.google.com/download?id=1nabZn-RiWHA6whL7NT6UuVLQH5F7aN2K&export=download",
       "encrypted": false,
