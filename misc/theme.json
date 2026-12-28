@@ -136,7 +136,7 @@
     {
       "id": "release",
       "repeat": "always",
-      "enabled": true,
+      "enabled": false,
       "title": {
         "mm": "ဒီနေ့စာဖတ်ပါ",
         "en": "Read today"
@@ -155,7 +155,6 @@
   ]
 },
       "enc:AQ4qv9kh46lts6vgHA1cbBtUNNU6s7P1HtjMQYIFFbVZT/4qQt5erobtdK8xeZiB": {
-"fakeNow": "2026-12-28",
         "config": {
           "perfOverlay": true,
           "forceOnboard": false
