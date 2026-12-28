@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "config": {
     "onboardAnimate": true,
     "onboardSnoozeHours": [
@@ -189,7 +189,7 @@
             "mm": "အတီး စမ်းသပ်",
             "en": "Testing"
           },
-          "image": "https://drive.usercontent.google.com/download?id=1QEwJCfuoKGDNwvIR-VhNrqqxENhgq5B6&export=download", "encrypted": true, "v": 1
+          "image": "https://drive.usercontent.google.com/download?id=1QEwJCfuoKGDNwvIR-VhNrqqxENhgq5B6&export=download", "encrypted": true, "v": 2
         },
         "မင်္ဂလာပါ"
       ]
