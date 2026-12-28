@@ -5,7 +5,7 @@
 "story_more": [
 { "file": "misc/story_dhamma.json", "v": 1, "encrypted": false, "locked": false },
 { "file": "misc/story_01.json", "v": 1, "encrypted": false, "locked": false },
-{ "file": "misc/story_02.json", "v": 5, "encrypted": false, "locked": false }
+{ "file": "misc/story_02.json", "v": 6, "encrypted": false, "locked": false }
 
 ],
 
