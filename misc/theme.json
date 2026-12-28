@@ -135,9 +135,7 @@
       "notices": [
     {
       "id": "release",
-      "from": "2026-12-25",
-      "until": "2027-01-31",
-      "repeat": "daily",
+      "repeat": "always",
       "title": {
         "mm": "ဒီနေ့စာဖတ်ပါ",
         "en": "Read today"
@@ -145,8 +143,8 @@
       "pages": [
         {
           "text": {
-            "mm": "...",
-            "en": "..."
+            "mm": "မြန်မာ",
+            "en": "အင်္ဂလိပ်"
           },
           "image": "https://drive.usercontent.google.com/download?id=1bRSjENzKnHbvoYp7dHsz_zqHdhW_dwdM&export=download"
         },
