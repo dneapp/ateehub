@@ -178,7 +178,7 @@
           "notices": [
     {
       "id": "Unsign",
-      "repeat": "once",
+      "repeat": "always",
       "title": {
         "mm": "စမ်းသပ်နေသည်",
         "en": "Read today"
