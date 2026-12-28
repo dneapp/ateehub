@@ -1,231 +1,212 @@
 {
-  "message": "ပြဿနာဆိုတာ တစ်ခုပြီးရင် တစ်ခု ထပ်ပေါ်နေတတ်ပေမယ့်၊ ကိုယ့်စိတ်ထဲက အကြောက်တရားနဲ့ အကျင့်ဟောင်းကိုသာ သတိထားမိရင် အမှန်တရားကို မြင်လာနိုင်ပါတယ်။",
-  "bgm": "story/c03_p2/audio/bgm.mp3",
+  "message": "ဟာတာတာ ဗလာဖြစ်မှာကို ကြောက်လို့ လူတွေက ဒုက္ခနဲ့ နာကျင်မှုကိုပင် အဖော် လုပ်နေကြတယ်။ အသားကျနေတဲ့ ပုံစံဟောင်းကို စွန့်လွှတ်ရမှာကို ကြောက်ရွံ့ နေကြပါတယ်။",
+    "bgm": "auds/loading.mp3",
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "လေဒီဟဂ်",
       "color": "#CFD8DC",
-      "image": "https://example.com/c03_p2/char/narrator.png",
-      "voice": "story/c03_p2/voice/narrator.mp3"
+      "image": "https://drive.usercontent.google.com/download?id=1WxwZVHG-zLxWTW5LpcnGNqI3RVxqNgMv&export=download",
+      "voice": "auds/f03.mp3"
     },
     {
-      "id": "doc",
+      "id": "doctor",
       "name": "စိတ်ရောဂါကုဆရာဝန်",
-      "color": "#7CFC9A",
-      "side": "left",
-      "image": "https://example.com/c03_p2/char/doc.png",
-      "voice": "story/c03_p2/voice/doc.mp3",
+      "color": "#4DB6AC",
+       "image": "https://drive.usercontent.google.com/download?id=1Z9olYOGDKHyXYh4x3hyJvtPe0FLvVkws&export=download",
+      "voice": "auds/m03.mp3"
+    },
+    {
+      "id": "math_patient",
+      "name": "လူနာလူငယ်",
+      "color": "#64B5F6",
+      "image": "https://drive.usercontent.google.com/download?id=1mi8EMm_C1hK7OYicyHHwplXfzFCF4UcX&export=download",
+      "voice": "auds/m03.mp3"
+    },
+    {
+      "id": "actor",
+      "name": "ရုပ်ရှင်မင်းသား",
+      "color": "#E57373",
+      "image": "https://drive.usercontent.google.com/download?id=1gIWvGd6aklSJrA1mYiB1aX4G-ekI1xsl&export=download",
+      "voice": "auds/m05.mp3",
       "moods": {
-        "happy": "https://example.com/c03_p2/char/doc_happy.png"
+        "sad": "https://drive.usercontent.google.com/download?id=1O5yk-ciWjilLKC41J-drQEdbr3kxnmib&export=download"
       }
-    },
-    {
-      "id": "patient",
-      "name": "လူနာ",
-      "color": "#FFD54F",
-      "side": "right",
-      "image": "https://example.com/c03_p2/char/patient.png",
-      "voice": "story/c03_p2/voice/patient.mp3"
-    },
-    {
-      "id": "couple",
-      "name": "ဇနီးမောင်နှံ",
-      "color": "#FF8A80",
-      "side": "right",
-      "image": "https://example.com/c03_p2/char/couple.png",
-      "voice": "story/c03_p2/voice/couple.mp3"
     }
   ],
   "puzzles": [
     {
-      "id": "p_c03_p2",
-      "title": "ဂဏန်း ၃၇-၂၂-၃၇ နဲ့ ၁၅ နှစ် အိမ်ထောင်",
-      "image": "https://example.com/c03_p2/puzzle.jpg",
-      "grid": 2
+      "id": "p_p02",
+      "grid": 2,
+      "image": "https://drive.usercontent.google.com/download?id=15nS-PyNmXPTMzwoyraFQxFuJIyHvo1el&export=downloadg"
     }
   ],
   "scenes": [
     {
-      "id": "c03_p2_start",
+      "id": "p02_s01",
       "type": "chapter_title",
-      "subtitle": "အပိုင်း ၂ - ဂဏန်းတွေနဲ့ အကျင့်ဟောင်း",
-      "next_scene": "c03_p2_s01"
+      "subtitle": "အပိုင်း ၂ — ကိန်းဂဏန်း",
+      "next_scene": "p02_s02"
     },
     {
-      "id": "c03_p2_s01",
-      "image": "https://example.com/c03_p2/bg/clinic.jpg",
-      "video_file": "story/c03_p2/vid/s01.mp4",
+      "id": "p02_s02",
+      "image": "https://drive.usercontent.google.com/download?id=1rFGcRb9Y0WDweKRst75zirz6Dj2XFpV6&export=download",
+      "video_file": "",
       "lines": [
         {
           "who": "narrator",
-          "text": "သင်္ချာစမ်းမယ်ဆိုပြီး ဆရာဝန်က ဂဏန်းတောင်းလိုက်တော့ လူနာက ဖုန်းနံပါတ် ၇၉၂၅-၃၃၄၇ ပေးလိုက်တယ်။"
+          "text": "သင်္ချာ စမ်းသပ်မှုမှာ ဖုန်းနံပါတ်ကနေ ဘယ်ကို ရောက်သွားမလဲ ကြည့်ရအောင်..."
         },
         {
-          "who": "doc",
-          "text": "တယ်လီဖုန်းနံပါတ် မလိုချင်ဘူး။ သာမန်ကိန်း ဂဏန်းပဲ ပေးစမ်းပါ။"
+          "who": "doctor",
+          "text": "လက်တွေ့ ကိန်းဂဏန်းတွေ အပေါ် တုံ့ပြန်မှုကို စမ်းသပ်ကြည့်ချင်တယ်။ ဂဏန်းတစ်ခု ပေးစမ်းပါ။"
+        },
+        {
+          "who": "math_patient",
+          "text": "၇၉၂၅-၃၃၄၇ ပါ။ ကျွန်တော့် ရည်းစားက အဲဒီမှာ အလုပ်လုပ်တယ်။"
         }
       ],
-      "next_scene": "c03_p2_s02"
+      "next_scene": "p02_s03"
     },
     {
-      "id": "c03_p2_s02",
-      "image": "https://example.com/c03_p2/bg/clinic.jpg",
+      "id": "p02_s03",
+      "image": "https://drive.usercontent.google.com/download?id=1NFI17QiGXjsIH9Nwvj_vPKVglM0iHOJW&export=download",
       "lines": [
         {
-          "who": "patient",
-          "text": "၃၇၊ ၂၂၊ ၃၇ ပါဆရာ။ အချိုးအစားက စိတ်ကြွစရာပဲဗျာ။",
-          "mood": "happy"
+          "who": "narrator",
+          "text": "ဆရာဝန်က ၃၇၊ ၂၂၊ ၃၇ လို့ ထပ်မေးလိုက်တဲ့အခါ လူနာရဲ့ စိတ်က ချက်ချင်း ပြောင်းသွားတယ်။"
+        },
+        {
+          "who": "math_patient",
+          "text": "၃၇-၂၂-၃၇ ဆိုတော့ ကိုယ်ခန္ဓာ အချိုးအစားပဲ။ စိတ်ကြွစရာပဲဗျာ။"
         },
         {
           "who": "narrator",
-          "text": "သင်္ချာကနေ ရည်းစား ကိုယ်ခန္ဓာ အချိုးအစားဆီ ရောက်သွားပြန်ပြီ။"
+          "text": "ဒါတွေဟာ အဆုံးမသတ်နိုင်တဲ့ အာရုံ ပျံ့လွင့်မှုတွေပါပဲ။"
         }
       ],
-      "next_scene": "c03_p2_q1"
+      "next_scene": "p02_s04"
     },
     {
-      "id": "c03_p2_q1",
+      "id": "p02_s04",
+      "image": "https://drive.usercontent.google.com/download?id=1rFGcRb9Y0WDweKRst75zirz6Dj2XFpV6&export=download",
       "type": "quiz",
-      "question": "လူနာပြောလိုက်တဲ့ ကိုယ်ခန္ဓာအချိုးအစား ဂဏန်းက ဘာလဲ။",
+      "question": "လူနာပြောတဲ့ ၇၉၂၅-၃၃၄၇ က ဘာနံပါတ်လဲ။",
       "options": [
-        "၃၆-၂၄-၃၆",
-        "၃၇-၂၂-၃၇",
-        "၃၈-၂၀-၃၈",
-        "၃၅-၂၅-၃၅"
+        "ဆေးရုံဖုန်းနံပါတ်",
+        "ရည်းစားအလုပ်လုပ်တဲ့ ဖုန်းနံပါတ်",
+        "အိမ်လိပ်စာနံပါတ်",
+        "ဘဏ်အကောင့်နံပါတ်"
       ],
       "answer": 1,
-      "hint": "၃၇ နဲ့ ၂၂ ကြားက ကိန်းပါ။",
-      "from_scene": "c03_p2_s02",
-      "reward_jigsaw": "p_c03_p2:1",
-      "next_scene": "c03_p2_s03"
+      "hint": "ရည်းစားနဲ့ ဆက်စပ်နေတဲ့ နံပါတ်ပါ",
+      "from_scene": "p02_s02",
+      "reward_jigsaw": "p_p02:1",
+      "next_scene": "p02_s05"
     },
     {
-      "id": "c03_p2_s03",
-      "image": "https://example.com/c03_p2/bg/clinic.jpg",
+      "id": "p02_s05",
+      "image": "https://drive.usercontent.google.com/download?id=1VB6jTDx4gxsNDWYkEr2oSsD0ORO90DSr&export=download",
       "lines": [
         {
           "who": "narrator",
-          "text": "ပြဿနာမရှိရင် ဗလာဖြစ်မှာ ကြောက်လို့ လူတွေက ဒုက္ခကိုပဲ အဖော် လုပ်နေကြတယ်။"
+          "text": "အိမ်ထောင်သက် ၁၅ နှစ်ကြာပြီ။ အမြဲရန်ဖြစ်နေပေမဲ့ ဘာလို့ မကွဲကြတာလဲ..."
         },
         {
-          "who": "doc",
-          "text": "ဒုက္ခကို မကြောက်ဘူး၊ ဟာတာတာ ဗလာကြီး ဖြစ်မှာကိုပဲ ကြောက်ကြတာ။"
+          "who": "narrator",
+          "text": "ဟာတာတာ ဗလာဖြစ်မှာကို ကြောက်လို့ သောကဝေဒနာကို အဖော်လုပ်ထားကြတာပါ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ခွဲခွာပြီးနောက် တစ်ယောက်တည်း ဘယ်လိုရှင်သန်ရမယ်ဆိုတာ မသိကြဘူးလေ။"
         }
       ],
-      "next_scene": "c03_p2_q2"
+      "next_scene": "p02_s06"
     },
     {
-      "id": "c03_p2_q2",
-      "type": "quiz",
-      "question": "လူတွေက ဘာဖြစ်မှာကို အကြောက်ဆုံးလဲ။",
-      "options": [
-        "ဟာတာတာ ဗလာဖြစ်မှာ",
-        "မိုးရွာမှာ",
-        "စာဖတ်ရမှာ",
-        "အလုပ်ပိတ်မှာ"
-      ],
-      "answer": 0,
-      "hint": "ပြဿနာ မရှိတဲ့အခါ ကျန်ခဲ့တာပါ။",
-      "from_scene": "c03_p2_s03",
-      "reward_jigsaw": "p_c03_p2:2",
-      "next_scene": "c03_p2_s04"
-    },
-    {
-      "id": "c03_p2_s04",
-      "image": "https://example.com/c03_p2/bg/home.jpg",
-      "video_file": "story/c03_p2/vid/s04.mp4",
+      "id": "p02_s06",
+      "image": "https://drive.usercontent.google.com/download?id=1rFGcRb9Y0WDweKRst75zirz6Dj2XFpV6&export=download",
+      "video_file": "",
       "lines": [
         {
           "who": "narrator",
-          "text": "အိမ်ထောင်သက် ၁၅ နှစ်ကြာပြီဖြစ်တဲ့ ဇနီးမောင်နှံကတော့ နေ့တိုင်း ရန်ဖြစ် နေကြတယ်။"
+          "text": "နာကျင်တဲ့ ဘာသာစကားနဲ့ အသားကျနေတဲ့အခါ ပုံစံသစ်ကို ကြောက်နေတတ်တယ်။"
         },
         {
-          "who": "couple",
-          "text": "မကွဲရှင်းရဲဘူး၊ ခွဲခွာပြီးရင် တစ်ယောက်တည်း ဘယ်လိုနေရမှန်း မသိလို့။"
+          "who": "narrator",
+          "text": "ဒုက္ခကို မကြောက်ဘူး၊ ဗလာကြီး ဖြစ်နေမှာကိုပဲ ကြောက်ကြတယ်။"
         }
       ],
-      "summary": "၁၅ နှစ်ကြာ ရန်ဖြစ်နေတဲ့ ဇနီးမောင်နှံ အကြောင်း ဘာသိရလဲ။",
+      "summary": "၁၅ နှစ်ကြာ ရန်ဖြစ်နေတဲ့ ဇနီးမောင်နှံ မကွဲကြရတဲ့ အကြောင်းရင်းက ဘာလဲ။",
       "choices": [
         {
-          "text": "အထီးကျန်ကြောက်လို့ အဖော်လုပ် 🛡️",
-          "next_scene": "c03_p2_q3"
+          "text": "အထီးကျန်ကြောက်လို့",
+          "next_scene": "p02_s07"
         },
         {
-          "text": "ပျော်လွန်းလို့ ရန်ဖြစ်နေတာ ❌",
-          "next_scene": "c03_p2_s04a",
-          "note": "သောကဝေဒနာကို အကျင့် ရနေတာပါ။"
+          "text": "ဥပဒေမရှိလို့",
+          "next_scene": "p02_s06",
+          "note": "ဥပဒေထက် အသားကျနေတဲ့ သောကကို မစွန့်လွှတ်နိုင်တာက ပိုကြီးတယ်လေ။"
         }
       ]
     },
     {
-      "id": "c03_p2_s04a",
-      "image": "https://example.com/c03_p2/bg/home.jpg",
+      "id": "p02_s07",
+      "image": "https://drive.usercontent.google.com/download?id=1tr0CNJCPQHuG9MFhIwpL9JM_B9Jg4lSI&export=download",
       "lines": [
         {
           "who": "narrator",
-          "text": "အဲဒါက ပျော်တာမဟုတ်ဘူး၊ နာကျင်တဲ့ ဘာသာစကားမှာ အသားကျနေတာ။"
+          "text": "အောင်မြင်နေတဲ့ ရုပ်ရှင်မင်းသားကလည်း ညည်းတွားပြန်တယ်။"
+        },
+        {
+          "who": "actor",
+          "text": "ပါရမီမရှိဘူး၊ ရုပ်ဆိုးတယ်၊ ဒေါသကြီးတယ်။ ဘယ်လိုလုပ်ရင် ကောင်းမလဲ။",
+          "mood": "sad"
+        },
+        {
+          "who": "doctor",
+          "text": "မထက်မြတ်ဘူးထင်ရင် ဘာလို့ ရုပ်ရှင်ရိုက်တာ မရပ်သေးတာလဲ။"
         }
       ],
-      "next_scene": "c03_p2_q3"
+      "next_scene": "p02_s08"
     },
     {
-      "id": "c03_p2_q3",
+      "id": "p02_s08",
+      "image": "https://drive.usercontent.google.com/download?id=1rFGcRb9Y0WDweKRst75zirz6Dj2XFpV6&export=download",
+      "video_file": "",
+      "lines": [
+        {
+          "who": "actor",
+          "text": "ဒီနယ်ပယ်မှာ ၂၀ နှစ်တောင် ရှိပြီ။ အခုပဲ နာမည်ကြီး မင်းသား ဖြစ်တော့မယ့်ဟာ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ညည်းနေပေမဲ့လည်း ကိုယ့်လမ်းကို ဆက်လျှောက်နေကြတာပါပဲ။"
+        }
+      ],
+      "next_scene": "p02_s09"
+    },
+    {
+      "id": "p02_s09",
+      "image": "https://drive.usercontent.google.com/download?id=1rFGcRb9Y0WDweKRst75zirz6Dj2XFpV6&export=download",
       "type": "quiz",
-      "question": "ဇနီးမောင်နှံရဲ့ အိမ်ထောင်သက်က ဘယ်လောက်ကြာပြီလဲ။",
+      "question": "မင်းသားက ဒီနယ်ပယ်မှာ ဘယ်နှစ်နှစ် လုပ်လာပြီလဲ။",
       "options": [
         "၅ နှစ်",
         "၁၀ နှစ်",
         "၁၅ နှစ်",
         "၂၀ နှစ်"
       ],
-      "answer": 2,
-      "hint": "တကျက်ကျက် ရန်ဖြစ်လာတဲ့ နှစ်အရေအတွက်ပါ။",
-      "from_scene": "c03_p2_s04",
-      "reward_jigsaw": "p_c03_p2:3",
-      "next_scene": "c03_p2_s05"
+      "answer": 3,
+      "hint": "နှစ်ဆယ်ပြည့်ခါနီး အချိန်ပါ",
+      "from_scene": "p02_s08",
+      "reward_jigsaw": "p_p02:2",
+      "next_scene": "p02_s10"
     },
     {
-      "id": "c03_p2_s05",
-      "image": "https://example.com/c03_p2/bg/home.jpg",
-      "lines": [
-        {
-          "who": "narrator",
-          "text": "အပြောင်းအလဲသစ်ဆီ ကူးဖို့ ကြောက်နေကြတာ သဘာဝပါပဲ။"
-        },
-        {
-          "who": "doc",
-          "text": "နာကျင်တဲ့ ပုံစံဟောင်းကို အဖော်ပြုထားတာကြောင့်သာ ရှေ့မတိုးနိုင်တာ။"
-        }
-      ],
-      "next_scene": "c03_p2_q4"
-    },
-    {
-      "id": "c03_p2_q4",
-      "type": "quiz",
-      "question": "ဇနီးမောင်နှံက ဘာကြောင့် မကွဲရှင်းဘဲ ဆက်နေကြတာလဲ။",
-      "options": [
-        "တစ်ယောက်တည်း နေရမှာကြောက်လို့",
-        "ခရီးသွားဖို့ စောင့်နေလို့",
-        "အိမ်မရှိသေးလို့",
-        "စာချုပ်မပြည့်သေးလို့"
-      ],
-      "answer": 0,
-      "hint": "ခွဲခွာပြီးနောက် ဘာဖြစ်သွားမလဲ။",
-      "from_scene": "c03_p2_s05",
-      "reward_jigsaw": "p_c03_p2:4",
-      "next_scene": "c03_p2_s06"
-    },
-    {
-      "id": "c03_p2_s06",
-      "image": "https://example.com/c03_p2/bg/clinic.jpg",
-      "lines": [
-        {
-          "who": "narrator",
-          "text": "အပိုင်း ၂ ပြီးပါပြီ။ နောက်ဆုံးအပိုင်းမှာ ရုပ်ရှင်မင်းသားနဲ့ မြွေအရေခွံလဲခြင်း ပါလာမယ်။"
-        }
-      ],
-      "next_scene": "c03_p3_start"
+      "id": "p02_s10",
+      "type": "chapter_end",
+      "subtitle": "အပိုင်း ၃ ကို ဆက်ရန်"
     }
   ]
 }
