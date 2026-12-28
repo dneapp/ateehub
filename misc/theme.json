@@ -136,7 +136,6 @@
     {
       "id": "release",
       "repeat": "always",
-      "enabled": false,
       "title": {
         "mm": "ဒီနေ့စာဖတ်ပါ",
         "en": "Read today"
