@@ -11,17 +11,17 @@
       "age": "17-60",
       "reading": "စာကြောင်းတိုတွေကို ကိုယ်တိုင်ဖတ်နိုင်သူ",
       "rating": 4.1,
-"talk": "သင်သာ ပြဿနာ တစ်ခုတက်ရင်?",
+      "talk": "သင်သာ ပြဿနာ တစ်ခုတက်ရင်?",
       "ref": "",
       "group": "အိုရှိုးဟောကြားချက်များ",
       "tags": [
-        "ရေးသားနေဆဲ"
+        "လူတွေက ပြဿနာ မရှိရင် မနေတက်ဘူး"
       ],
       "teaser": "အမည်းစင်း ပျောက်တော့ ဘာကျန်နေသေးလဲ။",
       "intro": "မြင်းကျားလူနဲ့ ယင်ကောင် ဒစ္စကို ကနေတဲ့ လူငယ်တို့က တစ်ဆင့် လူတွေရဲ့  ပြဿနာ အတုတွေကို မြင်တွေ့ရမှာပါ။",
       "enc": false,
       "cover": "https://drive.usercontent.google.com/download?id=1Oj2RR8IJBiThxz18CN7kjLA64Y8tBwpc&export=download",
-      "cover_v": 2,
+      "cover_v": 3,
       "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ladyhugmm\nတေး - suno studio\nတည်းဖြတ် - ဦးဦးအတီး"
     },
     {
@@ -29,20 +29,23 @@
       "id": "osho02",
       "minutes": 6,
       "title": "အပိုင်း (၂)",
-      "file": "story/await.json",
+      "file": "story/osho01_2.json",
       "v": 2,
       "level": "လူကြီး",
+      "talk": "သင်သာ အထီးကျန်မှာကြောက်နေရင်?",
+      "age": "17-60",
+      "reading": "စာကြောင်းတိုတွေကို ကိုယ်တိုင်ဖတ်နိုင်သူ",
       "rating": 3.9,
       "group": "အိုရှိုးဟောကြားချက်များ",
       "tags": [
-        "ရေးသားနေဆဲ"
+        "မအောင်မြင်ဘူးသိတယ် ရှေ့ဆက်မယ်"
       ],
-      "teaser": "ရှုထောင့်တစ်မျိုးက ထပ်ကြည့်နိုင်မှ ဖတ်ပါ",
-      "intro": "ရေးသားနေဆဲ ဖြစ်ပါသည်။ စိတ်ရှည်စွာ စောင့်ဖတ်နေကြသူများကို ကျေးဇူးတင်ပါတယ်။",
+      "teaser": "တစ်ခုပြီးရင် နောက်တစ်ခုမျှော်မယ်",
+      "intro": "အကြောင်းပြချက် မရှိရင် မနေတက်ကြပါဘူး",
       "enc": false,
-      "cover": "https://drive.usercontent.google.com/download?id=1R4AJmuyOFCTGUXERWrTLiqtFV7lPeAuD&export=download",
-      "cover_v": 1,
-      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ladyhugmm\nတေး - suno studio"
+      "cover": "https://drive.usercontent.google.com/download?id=1Oj2RR8IJBiThxz18CN7kjLA64Y8tBwpc&export=download",
+      "cover_v": 2,
+      "credit": "ဇာတ်လမ်း - လေဒီဟဂ်မြန်မာ\nပုံ - ladyhugmm\nတေး - suno studio\တည်းဖြတ် - ဦးဦးအတီး"
     }
   ]
 }
