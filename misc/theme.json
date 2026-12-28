@@ -179,7 +179,7 @@
           "notices": [
     {
       "id": "Unsign",
-      "repeat": "always",
+      "repeat": "once",
       "title": {
         "mm": "စမ်းသပ်နေသည်",
         "en": "Read today"
