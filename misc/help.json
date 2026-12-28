@@ -27,31 +27,31 @@
 "pos_orders": {
 "title": "အော်ဒါ",
 "pages": [
-{"text": "အော်ဒါများ", "image": ""} ]},
+{"text": "အော်ဒါများ"} ]},
 
 "pos_products": {
 "title": "ပစ္စည်း", 
 "pages": [
-{"text": "ပစ္စည်းကို ကြာကြာဖိရင် ဝယ်ဈေး တစ်ချက်ကြည့်လို့ရ (ပိုင်ရှင် PIN)။", "image": "", "encrypted": false } ]},
+{"text": "ပစ္စည်းကို ကြာကြာဖိရင် ဝယ်ဈေး တစ်ချက်ကြည့်လို့ရ (ပိုင်ရှင် PIN)။" } ]},
 
 "pos_partners": {
 "title": "ပါတနာ", 
 "pages": [
-{"text": "ပါတနာ", "image": "", "encrypted": false } ]},
+{"text": "ပါတနာ" ]},
 
 "pos_expenses": {
 "title": "အသုံးစရိတ်", 
 "pages": [
-{"text": "အသုံးစရိတ်", "image": "", "encrypted": false } ]},
+{"text": "အသုံးစရိတ်" } ]},
 
 "pos_report": {
 "title": "ရီပို့", 
 "pages": [
-{"text": "ရီပို့", "image": "", "encrypted": false} ]},
+{"text": "ရီပို့"} ]},
 
 "pos_settings": {
 "title": "ဆက်တင်",
 "pages": [
-{"text": "Backup၊ ပိုင်ရှင် PIN၊ နေ့စဉ် သတိပေးတွေကို ဒီမှာ သတ်မှတ်ပါ။", "image": "", "encrypted": false } ]}
+{"text": "Backup၊ ပိုင်ရှင် PIN၊ နေ့စဉ် သတိပေးတွေကို ဒီမှာ သတ်မှတ်ပါ။" } ]}
 
 }
