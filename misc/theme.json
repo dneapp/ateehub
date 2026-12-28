@@ -155,6 +155,7 @@
   ]
 },
       "enc:AQ4qv9kh46lts6vgHA1cbBtUNNU6s7P1HtjMQYIFFbVZT/4qQt5erobtdK8xeZiB": {
+"fakeNow": "2026-12-28",
         "config": {
           "perfOverlay": true,
           "forceOnboard": false
