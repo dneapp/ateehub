@@ -186,7 +186,7 @@
       "pages": [
         {
           "text": {
-            "mm": "အတီး စမ်းသပ်\nhttps://example.com/page.html",
+            "mm": "အတီး စမ်းသပ်\n[ဒီမှာ](https://example.com/page.html)",
             "en": "Testing"
           },
           "image": "https://drive.usercontent.google.com/download?id=1QEwJCfuoKGDNwvIR-VhNrqqxENhgq5B6&export=download", "encrypted": true
