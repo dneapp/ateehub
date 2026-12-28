@@ -191,7 +191,7 @@
           },
           "image": "https://drive.usercontent.google.com/download?id=1QEwJCfuoKGDNwvIR-VhNrqqxENhgq5B6&export=download", "encrypted": true
         },
-        "text": {
+       { "text": {
             "mm": "အတီး စမ်းသပ်နှစ်\n[ဒီမှာ](https://example.com/page.html)",
             "en": "Testing"
           },
