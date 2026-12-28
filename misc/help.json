@@ -3,7 +3,7 @@
 "banner_news": {
     "title": "ခေါင်းစဉ်",
     "pages": [
-      { "text": "ပထမ စာမျက်နှာ စာသား", "image": "https://..." },
+      { "text": "ပထမ စာမျက်နှာ စာသား", "image": "https://...", "encrypted": false },
       "ဒုတိယ စာမျက်နှာ (စာသက်သက်)"
     ]
   },
@@ -21,7 +21,7 @@
 "pos_today": {
 "title": "ဒီနေ့",
 "pages": [
-{"text": "ဒီနေ့ ရောင်းရငွေ၊ ငွေလက်ခံ၊ ငွေထွက်ကို ဒီမှာ ကြည့်ပါ။\nအောက်က \"နေ့ပိတ်\" ကို ညဘက် ငွေရေတွက်ပြီးရင် နှိပ်ပါ။", "image": "https://drive.usercontent.google.com/download?id=1l-Sk4xn65VX-NSprwEleCe7tnzc2zeME&export=download"},
+{"text": "ဒီနေ့ ရောင်းရငွေ၊ ငွေလက်ခံ၊ ငွေထွက်ကို ဒီမှာ ကြည့်ပါ။\nအောက်က \"နေ့ပိတ်\" ကို ညဘက် ငွေရေတွက်ပြီးရင် နှိပ်ပါ။", "image": "https://drive.usercontent.google.com/download?id=1l-Sk4xn65VX-NSprwEleCe7tnzc2zeME&export=download", "encrypted": false },
 {"text": "ပစ္စည်းပြန်ပေးတာ၊ ငွေရွှေ့တာ (ငွေသား ↔ e-money) ကိုလည်း ဒီမှာ လုပ်ပါ။"} ]},
 
 "pos_orders": {
@@ -32,26 +32,26 @@
 "pos_products": {
 "title": "ပစ္စည်း", 
 "pages": [
-{"text": "ပစ္စည်းကို ကြာကြာဖိရင် ဝယ်ဈေး တစ်ချက်ကြည့်လို့ရ (ပိုင်ရှင် PIN)။", "image": ""} ]},
+{"text": "ပစ္စည်းကို ကြာကြာဖိရင် ဝယ်ဈေး တစ်ချက်ကြည့်လို့ရ (ပိုင်ရှင် PIN)။", "image": "", "encrypted": false } ]},
 
 "pos_partners": {
 "title": "ပါတနာ", 
 "pages": [
-{"text": "ပါတနာ", "image": ""} ]},
+{"text": "ပါတနာ", "image": "", "encrypted": false } ]},
 
 "pos_expenses": {
 "title": "အသုံးစရိတ်", 
 "pages": [
-{"text": "အသုံးစရိတ်", "image": ""} ]},
+{"text": "အသုံးစရိတ်", "image": "", "encrypted": false } ]},
 
 "pos_report": {
 "title": "ရီပို့", 
 "pages": [
-{"text": "ရီပို့", "image": ""} ]},
+{"text": "ရီပို့", "image": "", "encrypted": false} ]},
 
 "pos_settings": {
 "title": "ဆက်တင်",
 "pages": [
-{"text": "Backup၊ ပိုင်ရှင် PIN၊ နေ့စဉ် သတိပေးတွေကို ဒီမှာ သတ်မှတ်ပါ။", "image": ""} ]}
+{"text": "Backup၊ ပိုင်ရှင် PIN၊ နေ့စဉ် သတိပေးတွေကို ဒီမှာ သတ်မှတ်ပါ။", "image": "", "encrypted": false } ]}
 
 }
