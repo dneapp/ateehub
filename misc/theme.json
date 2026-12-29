@@ -93,7 +93,7 @@
       "until": "2027-01-31",
       "repeat": "daily",
       "title": {
-        "mm": "ဒီနေ့စာဖတ်ပါ",
+        "mm": "ဒီနေ့အတွက်",
         "en": "Read today"
       },
       "pages": [
@@ -102,9 +102,16 @@
             "mm": "စာဖတ်ကြပါ",
             "en": "Let's read"
           },
-          "image": "https://drive.usercontent.google.com/download?id=1-WTEHztXoJQRHNFsUDMhB7WhswNGOvJc&export=download"
+          "image": "https://drive.usercontent.google.com/download?id=13cFyg1M1PnxBOpSJr44eVRhztAfiEP3y&export=download", "encrypted": false
         },
-        "စာတိုတစ်ခုလည်း ရတယ်"
+{
+          "text": {
+            "mm": "စာအုပ်စာပေ လူ့မိတ်ဆွေ",
+            "en": "Let's read"
+          },
+          "image": "https://drive.usercontent.google.com/download?id=13cFyg1M1PnxBOpSJr44eVRhztAfiEP3y&export=download", "encrypted": false
+        }
+        
       ]
     }
   ],
@@ -148,7 +155,13 @@
           },
           "image": "https://drive.usercontent.google.com/download?id=1gXL8_ncvVeIbnLgN8q-AhMaPdCAmYhI5&export=download", "encrypted": true
         },
-        "release"
+        {
+          "text": {
+            "mm": "စာဖတ်ကြပါ",
+            "en": "Let's read"
+          },
+          "image": "https://drive.usercontent.google.com/download?id=13cFyg1M1PnxBOpSJr44eVRhztAfiEP3y&export=download", "encrypted": false
+        }
       ]
     }
   ]
