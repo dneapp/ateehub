@@ -4,11 +4,11 @@
   "video_enc": false,
   "stories": [
     {
-      "id": "stosho",
+      "id": "whisosho",
       "minutes": 4,
       "title": "အိုရှိုး ဆိုတာ ဘယ်သူလဲ",
       "file": "story/wsosho.json",
-      "v": 2,
+      "v": 3,
       "level": "လူလတ်",
       "age": "14-65",
       "reading": "ကိုယ်တိုင်ဖတ်နိုင်သူ",
