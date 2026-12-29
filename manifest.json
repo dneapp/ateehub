@@ -221,6 +221,14 @@
   "banners": [
 
 {
+      "id": "b01",
+      "image": "https://drive.usercontent.google.com/download?id=1nabZn-RiWHA6whL7NT6UuVLQH5F7aN2K&export=download",
+      "encrypted": false,
+      "title": "တရားဓမ္မများနှင့်",
+      "action_type": "act",
+      "action_target": "rfour:1"
+    },
+{
       "id": "b02",
       "image": "https://drive.usercontent.google.com/download?id=141a1fJjgrvcrOtwoS5IT6rtP1K_bWTno&export=download",
       "encrypted": false,
@@ -228,15 +236,6 @@
       "action_type": "help",
       "action_target": "banner_news",
       "v": 1
-    },
-
-{
-      "id": "b01",
-      "image": "https://drive.usercontent.google.com/download?id=1nabZn-RiWHA6whL7NT6UuVLQH5F7aN2K&export=download",
-      "encrypted": false,
-      "title": "တရားဓမ္မများနှင့်",
-      "action_type": "act",
-      "action_target": "rfour:1"
     },
  {
       "id": "b3",
