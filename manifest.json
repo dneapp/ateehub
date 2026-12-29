@@ -222,11 +222,12 @@
 
 {
       "id": "b02",
-      "image": "https://drive.usercontent.google.com/download?id=1nabZn-RiWHA6whL7NT6UuVLQH5F7aN2K&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=141a1fJjgrvcrOtwoS5IT6rtP1K_bWTno&export=download",
       "encrypted": false,
       "title": "အကူအညီ",
       "action_type": "help",
-      "action_target": "banner_news"
+      "action_target": "banner_news",
+      "v": 1
     },
 
 {
@@ -286,19 +287,21 @@
     },
     {
       "id": "b5",
-      "image": "https://drive.usercontent.google.com/download?id=1NmqTvq6noNZ9crv2jOgq-k-K8B4VOuDO&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=185u8V35M3pNMK-K527bWhoWUPWp63h04&export=download",
       "title": "‌လေ့ကျင့်ခန်းများ",
       "action_type": "tab",
       "action_target": "lessons",
-      "encrypted": false
+      "encrypted": false,
+      "v": 1
     },
 {
       "id": "b6",
-      "image": "https://drive.usercontent.google.com/download?id=1utGAhnlWZOicsVK9-PDRXf46MXrYFFy1&export=download",
+      "image": "https://drive.usercontent.google.com/download?id=1fKPuJ_JWwWE8lJ1YjigjLL1gGNqGHrPa&export=download",
       "title": "စာရင်းတွေလုပ်မယ်",
       "encrypted": false,
       "action_type": "act",
-      "action_target": "rone:long"
+      "action_target": "rone:long",
+      "v": 1
     }
   ],
 
