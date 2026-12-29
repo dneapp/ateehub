@@ -329,12 +329,13 @@
   ],
    
   "access": {
-    "free_keys": ["quiz", "mmcal", "arrone", "qtit", "qhint", "qthone", "qlay", "qngar" ],
+    "free_keys": ["quiz", "mmcal", "arrone", "qtit", "qhint", "qthone", "qlay", "qngar", "storyv" ],
     "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
       "value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
       "keys": [
         "storyv",
         "dream",
+        "victory",
         "tarot",
         "jsonfix",
         "jsonck",
@@ -375,6 +376,7 @@
       "keys": [
         "storyv",
         "dream",
+        "victory",
         "mmcal",
         "tarot",
         "jsonfix",
@@ -487,7 +489,6 @@
       "value": "w1:N0yGInC3ReRhXwZy3QuUGsMc6ADbQWTJI2A8v30iUQxQwmnC+2ehNjKendk=",
       "keys": [
         "tarot",
-        "storyv",
         "apos",
         "igwzfull",
         "mhbc",
@@ -497,7 +498,6 @@
     "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": {
       "value": "w1:FA4vzy3cdMAAdmwzAnxAu43t7yk6BlxXEWJ/NQ8xyYbObecdWUY+PJIPVxE=",
       "keys": [
-        "storyv",
         "ချုန်းကဒီး release"
       ]
     }
