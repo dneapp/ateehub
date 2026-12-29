@@ -1,0 +1,360 @@
+{
+  "message": "နိုင်ငံပေါင်း ၂၁ နိုင်ငံက တားမြစ်ခဲ့ပေမယ့် “ကျောင်းထိုင် ဆရာတော်ကြီး” ဟု အဓိပ္ပာယ်ရသော အိုရှိုး၏ အမည်နှင့် ဓမ္မပဒအယူအဆများ ကမ္ဘာအနှံ့ ပျံ့နှံ့ခဲ့သည်။ ရေနှင့်လေကဲ့သို့ ဖြစ်တည်မှုကို လက်ခံနားလည်ကာ ကျင့်ကြံအားထုတ်ခြင်းဖြင့် အမြင့်ဆုံးနေရာသို့ ယူဆောင်သွားမည့် ပြောင်းလဲမှုသည် ဘဝ၏ ရိုးစင်းသော အဓိပ္ပာယ်ပင် ဖြစ်သည်။",
+  "bgm": "auds/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ladyhugmm",
+      "color": "#CFD8DC",
+      "image": "https://drive.usercontent.google.com/download?id=1Nd6uaYdedDCumkhvfrbmuIzItrxkehiS&export=download",
+      "voice": "auds/f01.mp3"
+    },
+    {
+      "id": "osho",
+      "name": "အိုရှိုး",
+      "color": "#FF8A65",
+      "image": "https://drive.usercontent.google.com/download?id=1KdZ9LbxNP8LoPDZEJ58KMgtP4sMTyb8V&export=download",
+      "voice": "auds/m01.mp3",
+      "moods": {
+        "calm": "https://drive.usercontent.google.com/download?id=1frnPxAdS4pxq-ZYq9-dAvWb8w6WWsDAd&export=download",
+        "gentle": "https://drive.usercontent.google.com/download?id=1KdZ9LbxNP8LoPDZEJ58KMgtP4sMTyb8V&export=download""
+      }
+    },
+    {
+      "id": "disciple",
+      "name": "ယောဂီတပည့်",
+      "color": "#FFF59D",
+      "image": "https://drive.usercontent.google.com/download?id=10q9dol_m02Bz0ZRODd8ci45ZpNg-T3gN&export=download",
+      "voice": "auds/m02.mp3",
+      "moods": {
+        "sad": "https://drive.usercontent.google.com/download?id=1k4kGEiLL5RHnuSI0UM147I8YVQ2mEUGW&export=download"
+      }
+    },
+    {
+      "id": "doctor",
+      "name": "ဆရာဝန်",
+      "color": "#80CBC4",
+      "image": "https://drive.usercontent.google.com/download?id=1BeF6iWzGTRi38ux2vgZzXXl7m6fdJDAb&export=download",
+      "voice": "auds/m03.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_osho",
+      "grid": 2,
+      "image": "https://drive.usercontent.google.com/download?id=12ierWGcL_B6s-z-e1JqDMGzc41t3wf5X&export=download"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "osho_s01",
+      "type": "chapter_title",
+      "subtitle": "ဖြစ်တည်မှု၏ ပြောင်းလဲခြင်း",
+      "next_scene": "osho_s02"
+    },
+    {
+      "id": "osho_s02",
+      "image": "https://drive.usercontent.google.com/download?id=1OcRkAS5Wj5ZqWdHb4EJOg9G1-1Jg67ef&export=download",
+      "video_file": "",
+      "loop": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကမ္ဘာပတ် ဂန္ဓာရီ ခရီးစတင်ဖို့ ကြိုးပမ်းခဲ့ပေမယ့် နိုင်ငံပေါင်း ၂၁ နိုင်ငံက အိုရှိုးကို ပြည်ဝင်ခွင့် မပေးခဲ့ပါဘူး..."
+        },
+        {
+          "who": "narrator",
+          "text": "ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်၊ ဆွီဒင်၊ အင်္ဂလန်၊ အနောက်ဂျာမနီ၊ ဟော်လန်၊ ကနေဒါ၊ ဂျမေကာ၊ စပိန် စတဲ့ ဒီမိုကရေစီ နိုင်ငံကြီးများပဲ ဖြစ်ပါတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "တံခါးတွေ ပိတ်ထားလည်း အတွင်းစိတ်ရဲ့ ခရီးကတော့ ဘယ်တော့မှ မရပ်တန့်ပါဘူး။",
+          "mood": "calm"
+        }
+      ],
+      "next_scene": "osho_s03"
+    },
+    {
+      "id": "osho_s03",
+      "image": "https://drive.usercontent.google.com/download?id=1JJYoSCPeEyQeppW83TYJmo3Zl17l5KG-&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၈၉ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက်နေ့ ပူနားမြို့ အင်တာနေရှင်နယ်စင်တာမှာ တရားဟောပြောနေစဉ် ယောဂီ တစ်သောင်းကျော်က ရုတ်ချည်း ထကြွလာကြတယ်..."
+        },
+        {
+          "who": "disciple",
+          "text": "ကျွန်တော်တို့ရဲ့ ဆရာ ရဂျနီရှ်ကို အိုရှိုး (Osho) လို့ သောင်းသောင်းဖြဖြ ဘွဲ့ပေးကြပါစို့။"
+        },
+        {
+          "who": "narrator",
+          "text": "အဲဒီအချိန်ကစပြီး “အိုရှိုး” နာမည် တွင်ခဲ့တယ်လို့ မှတ်တမ်းများက ဆိုပါတယ်။"
+        }
+      ],
+      "next_scene": "osho_s04"
+    },
+    {
+      "id": "osho_s04",
+      "image": "https://drive.usercontent.google.com/download?id=1zlAa4dDNFEUc5IwSp-I8PJrrQ23Y-cwo&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးရဲ့ အနက်အဓိပ္ပာယ်က ဘာလဲ၊ ဘာကြောင့် မှည့်ခေါ်ရတာလဲဆိုတာ စာဖတ်သူ အတော်များများ မသိသေးပါဘူး။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဂျပန်ဘာသာစကားက ဆင်းသက်လာတာ ဖြစ်နိုင်ပြီး ဂျပန်ဒဿန နယ်ပယ်က လေးစားကြိုဆိုပြီး စတင်သမုတ်ခဲ့ပုံ ရပါတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ဂျပန်ဘာသာ စကားမှာ Osho ဆိုတာ ကျောင်းထိုင် ဆရာတော်ကြီးလို့ အဓိပ္ပါယ်ရပြီး ၁၉၈၉ နောက်ပိုင်းမှာ ဒီနာမည် ကမ္ဘာတစ်ဝှမ်း ဖြတ်သန်းသွားခဲ့ပါတယ်။",
+          "mood": "gentle"
+        }
+      ],
+      "next_scene": "osho_s05"
+    },
+    {
+      "id": "osho_s05",
+      "type": "quiz",
+      "question": "ဂျပန်ဘာသာစကားတွင် Osho ၏ အဓိပ္ပာယ်က ဘာလဲ။",
+      "options": [
+        "ကျောင်းထိုင် ဆရာတော်ကြီး",
+        "ခရီးသွား ဧည့်သည်ကြီး",
+        "ပညာရှင် မှတ်တမ်းထိန်း",
+        "တေးဂီတ ဆရာကြီး"
+      ],
+      "answer": 0,
+      "hint": "ဘုန်းတော်ကြီးကျောင်းရဲ့ အကြီးအကဲကို ခေါ်တဲ့ စကားလုံးပါ။",
+      "from_scene": "osho_s04",
+      "reward_jigsaw": "p_osho:1",
+      "next_scene": "osho_s06"
+    },
+    {
+      "id": "osho_s06",
+      "image": "https://drive.usercontent.google.com/download?id=1zlAa4dDNFEUc5IwSp-I8PJrrQ23Y-cwo&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "မကျန်းမမာတဲ့ကြားက အိုရှိုးဟာ ၁၉၈၉ ခုနှစ်၊ ဧပြီလမှ ၁၉၉ဝ ဇန်နဝါရီလ 16 ရက်နေ့အထိ နေ့စဉ်မပျက် တရားပြနေခဲ့ပါတယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "White robe brother အဖြူရောင် ဝတ်စုံအသင်းက တပည့်တွေအားလုံး ဆရာ့ရဲ့ တရားစကားတွေကို နေ့စဉ် ကြည်ညိုနာယူခဲ့ကြပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "တစ်ရက်ပြီးတစ်ရက် ကျန်းမာရေး မကောင်းတဲ့ကြားက အားတင်းပြီး ဟောပြောပေးခဲ့တာပါ။"
+        }
+      ],
+      "next_scene": "osho_s07"
+    },
+    {
+      "id": "osho_s07",
+      "image": "https://drive.usercontent.google.com/download?id=10IyGtOX2yTb_nQ5iYrnE2EkP0kCMZBLn&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဇန်နဝါရီ ၁၇ ရက်နေ့မှာတော့ ဘယ်သူမှ မထင်မှတ်တဲ့ အဖြစ်တစ်ခု ဖြစ်လာခဲ့တယ်..."
+        },
+        {
+          "who": "osho",
+          "text": "ဒီနေ့တော့ တရားမပြတော့ဘူး၊ နှုတ်ဆက်ပါတယ်။",
+          "mood": "gentle"
+        },
+        {
+          "who": "narrator",
+          "text": "ရုတ်တရက် နှုတ်ဆက်ပြီး သူ့အိပ်ဆောင်ကို ပြန်သွားခဲ့ပါတယ်။"
+        }
+      ],
+      "next_scene": "osho_s08"
+    },
+    {
+      "id": "osho_s08",
+      "image": "https://drive.usercontent.google.com/download?id=1zlAa4dDNFEUc5IwSp-I8PJrrQ23Y-cwo&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဇန်နဝါရီ ၁၈ ရက်နေ့မှာ ဆရာဝန်က တရားခန်းမကို ရောက်လာပြီး သတင်းဆိုးတစ်ခု ပို့လာခဲ့တယ်..."
+        },
+        {
+          "who": "doctor",
+          "text": "ဆရာကြီး အိုရှိုးဟာ အခုအခါ တရားမပြနိုင်တော့ပါဘူး။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒီသတင်းကို ကြားရတဲ့ ယောဂီအပေါင်းဟာ အိုရှိုးအတွက် စိတ်မကောင်းခြင်း များစွာ ဖြစ်နေခဲ့ကြပါတယ်။",
+          "mood": "sad"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာ့အတွက် ကျွန်တော်တို့ စိတ်မကောင်းလိုက်တာဗျာ။",
+          "mood": "sad"
+        }
+      ],
+      "next_scene": "osho_s09"
+    },
+    {
+      "id": "osho_s09",
+      "image": "https://drive.usercontent.google.com/download?id=10IyGtOX2yTb_nQ5iYrnE2EkP0kCMZBLn&export=download",
+      "video_file": "",
+      "loop": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ယောဂီတွေ စိတ်မကောင်း ဖြစ်နေဆဲမှာပဲ ဇန်နာဝါရီလ ၁၉ ရက်နေ့ ညနေ ၅ နာရီ ရောက်လာခဲ့တယ်..."
+        },
+        {
+          "who": "narrator",
+          "text": "အဲဒီအချိန်မှာ ဆရာကြီးအိုရှိုး ဘဝတစ်ပါးသို့ ပြောင်းသွားခဲ့ပါတယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီး ဘဝတစ်ပါး ပြောင်းသွားပြီတဲ့လား...",
+          "mood": "sad"
+        }
+      ],
+      "next_scene": "osho_s10"
+    },
+    {
+      "id": "osho_s10",
+      "type": "quiz",
+      "question": "ဆရာကြီးအိုရှိုး ဘဝတစ်ပါးသို့ ပြောင်းသွားသည့် အချိန်က မည်သည့်အချိန်လဲ။",
+      "options": [
+        "ဖေဖော်ဝါရီ ၂၇ ရက် မနက် ၉ နာရီ",
+        "ဇန်နဝါရီ ၁၇ ရက် နေ့လယ် ၁၂ နာရီ",
+        "ဇန်နဝါရီ ၁၉ ရက် ညနေ ၅ နာရီ",
+        "ဇန်နဝါရီ ၁၈ ရက် ည ၈ နာရီ"
+      ],
+      "answer": 2,
+      "hint": "ဇန်နဝါရီလရဲ့ ဒုတိယပတ်နှောင်းပိုင်း ညနေခင်းချိန်ပါ။",
+      "from_scene": "osho_s09",
+      "reward_jigsaw": "p_osho:2",
+      "next_scene": "osho_s11"
+    },
+    {
+      "id": "osho_s11",
+      "image": "https://drive.usercontent.google.com/download?id=16Ndqjh-3h8Q0FiuzAAeBxrkZVeBylRUk&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူဟာ ကျေးလက်လူတန်းစား မိသားစုက မွေးဖွားခဲ့သူ ဖြစ်ပါတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ငယ်ရွယ်စဉ်ကာလက ကျွန်တော်ဟာ ဂျိန်း (Jain) ဘာသာဝင် တစ်ဦး ဖြစ်ခဲ့ပါတယ်။",
+          "mood": "calm"
+        },
+        {
+          "who": "narrator",
+          "text": "ရိုးရှင်းတဲ့ ကျေးလက်ဘဝကနေ စတင်ခဲ့တဲ့ ခရီးလမ်းတစ်ခုပါ။"
+        }
+      ],
+      "next_scene": "osho_s12"
+    },
+    {
+      "id": "osho_s12",
+      "image": "https://drive.usercontent.google.com/download?id=1qqETGDIlORyFoUu1mY4yiAH3LdhT_J0Z&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူရေးသားခဲ့တဲ့ ကျမ်းဂန်များအနက် ထင်ရှားကျော်စောတဲ့ လက်ရာတွေကတော့ ဗုဒ္ဓ၊ ဥပနိသျှဒ်ကျမ်း၊ ဂီတာကျမ်းစာ၊ မဟာဝီရကျမ်း၊ (ဘဂဝါဂီတာ) ဟိန္ဒူဘာသာရေးကျမ်းတွေပါ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကဗီရ၊ ဒါဒူ၊ ပလေတို၊ သုန္ဒရဒတ်၊ အရှ်တာဝကရ မဟာဂီတ၊ နိဗ္ဗာန် စတဲ့ စာအုပ်များလည်း ပါဝင်ပါတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ကျွန်တော့်ရဲ့ ရေးသားဟောပြောချက်များမှာ ဗုဒ္ဓကို ပိုပြီး အရိုအသေပေးခဲ့တာကို တွေ့ရှိနိုင်ပါတယ်။",
+          "mood": "gentle"
+        }
+      ],
+      "next_scene": "osho_s13"
+    },
+    {
+      "id": "osho_s13",
+      "image": "https://drive.usercontent.google.com/download?id=1qqETGDIlORyFoUu1mY4yiAH3LdhT_J0Z&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးရေးသားခဲ့တဲ့ ထာဝရ တည်မြဲနေသော ဓမ္မတရားဟာ ဘုရားဟောဓမ္မပဒ ဂါထာကို သူ့အယူအဆသစ်နှင့်သူ အနက်ဖွင့်ပြီး ချဲ့ထွင် ရေးသားခဲ့သူ ဖြစ်ပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "တစ်တွဲကို စာမျက်နှာ ၃ဝဝ ကျော်ရှိတဲ့ ဓမ္မပဒ ၁၂ တွဲကို သူရေးသား ခဲ့ပါတယ်။"
+        }
+      ],
+      "next_scene": "osho_s14"
+    },
+    {
+      "id": "osho_s14",
+      "type": "quiz",
+      "question": "အိုရှိုး ရေးသားခဲ့သည့် ဓမ္မပဒ တွဲအရေအတွက်က မည်မျှလဲ။",
+      "options": [
+        "၆ တွဲ",
+        "၁၂ တွဲ",
+        "၂၁ တွဲ",
+        "၃ တွဲ"
+      ],
+      "answer": 1,
+      "hint": "တစ်နှစ်မှာ ရှိတဲ့ လအရေအတွက်နဲ့ တူပါတယ်။",
+      "from_scene": "osho_s13",
+      "reward_jigsaw": "p_osho:3",
+      "next_scene": "osho_s15"
+    },
+    {
+      "id": "osho_s15",
+      "image": "https://drive.usercontent.google.com/download?id=1qqETGDIlORyFoUu1mY4yiAH3LdhT_J0Z&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကျွန်တော်တို့ အမြဲတမ်း သတိရ နေသင့်တဲ့ အိုရှိုးရဲ့ စကားတစ်ခုက ဒီလိုဆိုပါတယ်..."
+        },
+        {
+          "who": "osho",
+          "text": "ရိုးစင်းတဲ့ အဓိပ္ပာယ် ဆိုတာ ရေနဲ့ လေလိုဖြစ်ရမယ်၊ ဖြစ်နေတာတွေဖြစ်ပါစေ၊ တည်ရှိနေတာတွေ တည်ရှိပါစေ၊ တည်ရှိနေမှုကနေ တခြားကိုထွက်ပြေးဖို့ မကြိုးစားပါနဲ့၊ ဖြစ်တည်မှုကိုလက်ခံပါ၊ နားလည်ပါ၊ ဒီအတိုင်းပဲ နေထိုင်ပါ၊ ဒါကို လက်ခံခြင်း၊ နာလည်းခြင်း၊ ကျင့်ကြံအားထုတ်ခြင်းဖြင့် ပြောင်းလဲမှု ဆိုတာ ဖြစ်လာပါလိမ့်မယ်၊ ဒီပြောင်းလဲမှုက ခင်ဗျားကို အမြင့်ဆုံးနေရာကို ယူဆောင်သွားပါလိမ့်မယ်",
+          "mood": "calm"
+        }
+      ],
+      "next_scene": "osho_s16"
+    },
+    {
+      "id": "osho_s16",
+      "image": "https://drive.usercontent.google.com/download?id=1qqETGDIlORyFoUu1mY4yiAH3LdhT_J0Z&export=download",
+      "video_file": "",
+      "loop": true,
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဖြစ်တည်မှုကို ရိုးရှင်းစွာ လက်ခံနားလည်ပြီး ကျင့်ကြံအားထုတ်ခြင်းဖြင့် အမြင့်ဆုံးနေရာသို့ ရောက်ရှိစေမယ့် ပြောင်းလဲမှုဟာ ကျွန်တော်တို့ ရှေ့မှာ ရှိနေပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးရဲ့ စကားများနဲ့ ဓမ္မပဒဆိုင်ရာ အတွေးအမြင်များက ဤဇာတ်လမ်းလေးထဲမှာ ငြိမ်းချမ်းစွာ တည်ရှိနေပါတယ်..."
+        }
+      ],
+      "next_scene": "osho_s17"
+    },
+    {
+      "id": "osho_s17",
+      "type": "quiz",
+      "question": "အိုရှိုး၏ စကားအရ ရိုးစင်းတဲ့ အဓိပ္ပာယ်သည် မည်သည့်အရာကဲ့သို့ ဖြစ်ရမည်နည်း။",
+      "options": [
+        "ကျောက်တုံးနဲ့ သံမဏိလို",
+        "မီးနဲ့ မီးခိုးလို",
+        "မြေကြီးနဲ့ သဲမှုန်လို",
+        "ရေနဲ့ လေလို"
+      ],
+      "answer": 3,
+      "hint": "ကျွန်တော်တို့ နေ့စဉ် သောက်သုံးပြီး ရှူရှိုက်နေရတဲ့ အရာနှစ်ခုပါ။",
+      "from_scene": "osho_s15",
+      "reward_jigsaw": "p_osho:4",
+      "next_scene": "osho_s18"
+    },
+    {
+      "id": "osho_s18",
+      "type": "chapter_end",
+      "subtitle": "ဖြစ်တည်မှုကို လက်ခံနားလည်ခြင်းဖြင့် မြင့်မားသော ပြောင်းလဲမှုသို့"
+    }
+  ]
+}
