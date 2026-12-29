@@ -135,7 +135,7 @@
       "notices": [
     {
       "id": "release",
-      "repeat": "always",
+      "repeat": "daily",
       "title": {
         "mm": "ဒီနေ့စာဖတ်ပါ",
         "en": "Read today"
