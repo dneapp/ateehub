@@ -205,13 +205,13 @@
 
   "update": {
     "version":  20,
-    "name": "27.1",
+    "name": "27.0",
     "url": "enc:m8dbAZ8gjse4AUO10dtEKCmH89Smbc1+6KuvZF4WXISel+HTLKUQULLaZv/WoaiK",
     "notes": "ဖန်တီးသူအား ဆက်သွယ်ပါ\n🍺 သောက်နေပါသည်\nမနှောင့်ယှက်မိဖို့\nသတိပြုပါ\nကျေးဇူးတင်ပါသည်",
     "notes_en": "တယ်လီဂရမ်သို့ ဆက်သွယ်ပါ",
     "enabled": true,
     "cancel": false,
-    "min_version": 10,
+    "min_version": 20,
     "size": "9 MB",
     "sha256": "",
     "web_url": "enc:m8dbAZ8gjse4AUO10dtEKCmH89Smbc1+6KuvZF4WXISel+HTLKUQULLaZv/WoaiK"
