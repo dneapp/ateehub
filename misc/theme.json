@@ -11,7 +11,7 @@
     ],
   "marquee": {
   "text": { "mm": "ပွဲတော်ကာလ လျှော့စျေးပါ", "en": "Festival discount" },
-  "from": "2026-12-31", "until": "2027-01-02",
+  "from": "2026-12-29", "until": "2027-01-02",
   "delaySec": 1, "loops": 3, "speed": 60,
   "enabled": true
 },
@@ -95,7 +95,7 @@
   "notices": [
     {
       "id": "everyone",
-      "from": "2026-12-25",
+      "from": "2026-12-24",
       "until": "2027-01-31",
       "repeat": "daily",
       "title": {
