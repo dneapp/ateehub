@@ -96,6 +96,8 @@
 
   "media_file": "misc/media.json",
 
+  "theme_file": "misc/theme.json",
+
   "lessons_file": "misc/lessons.json",
 
   "books": [
