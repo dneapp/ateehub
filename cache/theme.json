@@ -82,7 +82,7 @@
       },
       "screens": {
         "onboard": {
-          "bg": "https://drive.usercontent.google.com/download?id=1CINwYxakcz7mzBt-iI3b3_U_i5W6zGvw&export=download",
+          "bg": "https://drive.usercontent.google.com/download?id=15RpfETYKEL5jJRw5howwSOXU459M68oA&export=download",
           "type": "video",
           "scrim": 50
         },
@@ -233,7 +233,7 @@
             "scrim": 65
           },
           "onboard": {
-            "bg": "https://drive.usercontent.google.com/download?id=1CINwYxakcz7mzBt-iI3b3_U_i5W6zGvw&export=download",
+            "bg": "https://drive.usercontent.google.com/download?id=15RpfETYKEL5jJRw5howwSOXU459M68oA&export=download",
             "type": "video",
             "scrim": 95
           }
