@@ -233,7 +233,7 @@
             "scrim": 65
           },
           "onboard": {
-            "bg": "https://drive.usercontent.google.com/download?id=1CCohEpTPXfvcYfsKP8wsKe1wbCMij0y_&export=download",
+            "bg": "",
             "type": "video",
             "scrim": 95
           }
