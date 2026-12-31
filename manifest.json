@@ -310,7 +310,8 @@
   ],
 
   "files": [
-    { "name": "misc/strings.json", "encrypted": false, "v": 1 },
+    { "name": "misc/strings.json", "encrypted": false, "v": 1 
+},
     {
       "name": "docs/hypno_mm.md",
       "encrypted": true,
@@ -318,10 +319,6 @@
     },
     {
       "name": "docs/hypno_en.md",
-      "v": 1
-    },
-    {
-      "name": "strings.json",
       "v": 1
     },
     {
