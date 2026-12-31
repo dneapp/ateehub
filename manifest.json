@@ -96,7 +96,7 @@
 
   "media_file": "misc/media.json",
 
-  "theme_file": "misc/theme.json",
+  "theme_file": "cache/theme.json",
 
   "lessons_file": "misc/lessons.json",
 
