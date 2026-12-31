@@ -234,10 +234,19 @@
       "action_target": "rfour:1"
     },
 {
+"id": "yps",
+      "image": "https://drive.usercontent.google.com/download?id=1lAmT3ePg3nwAhtQ2j8rHIuzgftJVn7TI&export=download",
+      "title": "YPS လက်ကျန်ငွေ",
+      "encrypted": false,
+      "action_type": "act",
+      "action_target": "rtwo:long",
+      "v": 1
+    },
+{
       "id": "b02",
       "image": "https://drive.usercontent.google.com/download?id=141a1fJjgrvcrOtwoS5IT6rtP1K_bWTno&export=download",
       "encrypted": false,
-      "title": "အကူအညီ",
+      "title": "အကူအညီလိုလား",
       "action_type": "help",
       "action_target": "banner_news",
       "v": 2
@@ -246,7 +255,7 @@
       "id": "b3",
       "image": "https://drive.usercontent.google.com/download?id=1zzEnuxbVHfTOTUS8v5mM_R3uGtMVTBub&export=download",
       "encrypted": false,
-      "title": "ပညတ်ဖတ်စရာများ",
+      "title": "နှုတ်တစ်ရာ စာတစ်လုံး",
       "action_type": "act",
       "action_target": "rthree:1"
     },
