@@ -310,6 +310,7 @@
   ],
 
   "files": [
+    { "name": "misc/strings.json", "encrypted": false, "v": 1 },
     {
       "name": "docs/hypno_mm.md",
       "encrypted": true,
