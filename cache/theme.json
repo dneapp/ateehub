@@ -67,6 +67,32 @@
     "buttonGradient": true
   },
   "events": [
+        {
+      "name": "happynewyear",
+      "from": "12-31",
+      "until": "01-1",
+      "enabled": false,
+      "graceDays": 0,
+      "repeat": "yearly",
+      "forceOnboard": false,
+      "colors": {
+        "blue": "#C62828",
+        "accent": "#2E7D32",
+        "buttonGradient": true
+      },
+      "screens": {
+        "onboard": {
+          "bg": "https://drive.usercontent.google.com/download?id=1CINwYxakcz7mzBt-iI3b3_U_i5W6zGvw&export=download",
+          "type": "video",
+          "scrim": 50
+        },
+        "home": {
+          "bg": "https://drive.usercontent.google.com/download?id=1CINwYxakcz7mzBt-iI3b3_U_i5W6zGvw&export=download",
+          "type": "video",
+          "scrim": 65
+        }
+      }
+    },
     {
       "name": "christmas",
       "from": "12-24",
