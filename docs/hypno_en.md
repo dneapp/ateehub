@@ -1,11 +1,11 @@
 ====
-The Ultimate Aᵗᵉᵉlgo Guide
+The Ultimate Guide
 Hypnosis
 ====
 
 🧠 Hypnosis
 
-**The Ultimate Aᵗᵉᵉlgo Guide**
+**The Ultimate Guide**
 
 21 Questions and Answers About Hypnosis
 
